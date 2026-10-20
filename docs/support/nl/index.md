@@ -1,8 +1,8 @@
 # GeoSweeper-ondersteuning
 
-**Laatst bijgewerkt:** 4 oktober 2026
+**Laatst bijgewerkt:** 20 oktober 2026
 
-GeoSweeper is een klassieke Mijnenveger die wordt gespeeld op borden die zijn uitgesneden in de echte vorm van 204 landen, plus twee andere werelden: de **Classic**-modus, vrije Mijnenveger op elke bordgrootte en moeilijkheidsgraad, en **Infinite Tower**, een eindeloze klim. Het speelt volledig offline, bewaart je voortgang alleen op je apparaat en vraagt ​​om geen account en geen persoonlijke informatie - zie het [Privacybeleid](../../privacy/nl/) voor alle details.
+GeoSweeper is een klassieke Mijnenveger die wordt gespeeld op borden die zijn uitgesneden in de echte vorm van 204 landen, op een Normal-kaart of een Expert-kaart, plus twee andere werelden: de **Classic**-modus, vrije Mijnenveger op elke bordgrootte en moeilijkheidsgraad, en **Infinite Tower**, een eindeloze klim. Het speelt volledig offline, bewaart je voortgang alleen op je apparaat en vraagt ​​om geen account en geen persoonlijke informatie - zie het [Privacybeleid](../../privacy/nl/) voor alle details.
 
 <a id="contact"></a>
 ## Contactpersoon
@@ -11,14 +11,14 @@ Schrijf naar **ivnsjdev@gmail.com** en we antwoorden binnen 2 tot 3 werkdagen. O
 
 - uw apparaatmodel en iOS-versie (**Settings → Algemeen → Info**)
 - de GeoSweeper-versie, weergegeven onderaan **Settings → Info**
-- in welk scherm of welke modus u zich bevond: een specifiek land, een niveau of Infinite Tower
+- in welk scherm of welke modus u zich bevond: een specifiek land op Normal of Expert, de Classic-modus of Infinite Tower
 - wat je verwachtte dat er zou gebeuren, en wat er in plaats daarvan gebeurde
 
 ## Veelgestelde vragen
 
 ### Wat is inbegrepen
 
-GeoSweeper heeft drie werelden. De **Globe** bestaat uit 204 landen, elk een Mijnenvegerbord dat is uitgesneden volgens de werkelijke contouren van dat land, gegroepeerd in vier op grootte gebaseerde niveaus: **Beginner**, **Intermediate**, **Expert** en **Mega**. **Classic** is een tweede wereld: vrije Mijnenveger op een eenvoudig rechthoekig bord, waar je zelf de bordgrootte kiest en een van vijf moeilijkheidsgraden, van **Easy** tot **Insane**, met een **History** van je voltooide spellen. **Infinite Tower** is een derde, aparte wereld: een eindeloze klim, rij voor rij, zonder kaart. Settings omvat het bordthema (**Country themes**, **Classic** of **Neon**), kaartstijl (**Globe** of **Flat**), explosie-effect (**Shockwave**, **Embers** of **Chain**), explosiegeluid, geluid en haptiek, en uw weergavetaal. **Your Record** toont overwinningen, verliezen, winstpercentages en beste tijden, per niveau en per land. Met **Countries** kunt u door elk land bladeren en zoeken, gefilterd op voltooid of resterend.
+GeoSweeper heeft drie werelden. De **Globe** bestaat uit 204 landen, elk een Mijnenvegerbord dat is uitgesneden volgens de werkelijke contouren van dat land, gespeeld op een van twee kaarten waartussen je bovenaan het scherm wisselt: **Normal**, waar elk land hetzelfde lichte aandeel mijnen heeft en geen enkel bord ooit een gok vereist, en **Expert**, waar landen zijn gegroepeerd in vier op grootte gebaseerde niveaus: **Beginner**, **Intermediate**, **Expert** en **Mega**. **Classic** is een tweede wereld: vrije Mijnenveger op een eenvoudig rechthoekig bord, waar je zelf de bordgrootte kiest en een van vijf moeilijkheidsgraden, van **Easy** tot **Insane**, met een **History** van je voltooide spellen. **Infinite Tower** is een derde, aparte wereld: een eindeloze klim, rij voor rij, zonder kaart. Settings omvat het bordthema (**Country themes**, **Classic** of **Neon**), kaartstijl (**Globe** of **Flat**), explosie-effect (**Shockwave**, **Embers** of **Chain**), explosiegeluid, geluid en haptiek, en uw weergavetaal. **Your Record** toont overwinningen, verliezen, winstpercentages en beste tijden voor de kaart waarop je speelt: per land, en op Expert ook per niveau. Met **Countries** kunt u door elk land bladeren en zoeken, gefilterd op voltooid of resterend.
 
 ### Apparaten en oriëntaties
 
@@ -26,11 +26,11 @@ GeoSweeper heeft iOS 17 of hoger nodig en draait op iPhone en iPad, in portret e
 
 ### Wat kost het?
 
-Elk van de drie werelden heeft een eigen gratis proefperiode. De eerste 10 landen waarin je speelt, van elk niveau, inclusief Beginner, zijn gratis – en als je eenmaal in een land hebt gespeeld, blijft het voorgoed herspeelbaar, zelfs nadat die proefperiode is verstreken. De **Classic**-modus geeft je op dezelfde manier 10 gratis spellen. De eerste 10 rijen van Infinite Tower zijn ook gratis. Alles buiten deze punten is een afzonderlijke, eenmalige aankoop: niets in GeoSweeper wordt automatisch verlengd of gefactureerd, en niets dat u niet hebt gekocht, wordt ooit gefactureerd zonder eerst een aankoopbevestiging van Apple.
+Elk van de drie werelden heeft een eigen gratis proefperiode. De eerste 10 landen waarin je speelt, op een van beide kaarten en van elk niveau, inclusief Beginner, zijn gratis – en als je eenmaal in een land hebt gespeeld, blijft het voorgoed herspeelbaar, op beide kaarten, zelfs nadat die proefperiode is verstreken. Hetzelfde land spelen op Normal en op Expert telt één keer. De **Classic**-modus geeft je op dezelfde manier 10 gratis spellen. De eerste 10 rijen van Infinite Tower zijn ook gratis. Alles buiten deze punten is een afzonderlijke, eenmalige aankoop: niets in GeoSweeper wordt automatisch verlengd of gefactureerd, en niets dat u niet hebt gekocht, wordt ooit gefactureerd zonder eerst een aankoopbevestiging van Apple.
 
 ### De rest van de kaart ontgrendelen
 
-**All Countries** is een eenmalige aankoop die de niveaus Intermediate, Expert en Mega permanent ontgrendelt voor elk land. Het wordt niet verlengd en is geen abonnement; je koopt het één keer en het is van jou.
+**All Countries** is een eenmalige aankoop die elk land permanent ontgrendelt, op zowel de Normal- als de Expert-kaart, zodra je 10 gratis landen op zijn. Het wordt niet verlengd en is geen abonnement; je koopt het één keer en het is van jou.
 
 ### De Classic-modus ontgrendelen
 
@@ -46,7 +46,7 @@ Tik op **Restore Purchases** in Settings. Hiermee wordt opnieuw gecontroleerd wa
 
 ### Wordt door het opnieuw installeren alles gereset wat ik heb gekocht?
 
-Nee. Aankopen zijn gekoppeld aan uw Apple Account, niet aan de lokale bestanden van de app, dus Restore Purchases brengt ze terug bij een nieuwe installatie. Uw gegevens per land en de Infinite Tower-voortgang zijn daarentegen lokaal op het apparaat. Door opnieuw te installeren worden deze gewist, op dezelfde manier als wanneer u een bestand verwijdert.
+Nee. Aankopen zijn gekoppeld aan uw Apple Account, niet aan de lokale bestanden van de app, dus Restore Purchases brengt ze terug bij een nieuwe installatie. Uw gegevens per land op elke kaart en uw Infinite Tower-voortgang zijn daarentegen lokaal op het apparaat. Door opnieuw te installeren worden deze gewist, op dezelfde manier als wanneer u een bestand verwijdert.
 
 ### Terugbetalingen
 
@@ -60,9 +60,13 @@ GeoSweeper slaat uw instellingen en voortgang alleen op uw apparaat op. Het heef
 
 GeoSweeper heeft een leeftijdsclassificatie voor het algemene publiek. Er is geen chat, geen delen, geen sociale functie en nergens in de app reclame.
 
+### Normal en Expert
+
+De kaart is er in twee moeilijkheidsgraden, en met de schakelaar bovenaan de kaart wissel je er op elk moment tussen. Op beide is het bord van een land zo groot als het land waaruit het is gesneden, dus Rusland is nog steeds een breed veld en Andorra een handvol tegels. **Normal** geeft elk land hetzelfde lichte aandeel mijnen, zodat alleen de grootte verandert, en elk Normal-bord kan alleen door logica worden gewist. **Expert** is de kaart zoals die oorspronkelijk werd uitgebracht: het aantal mijnen stijgt met het niveau van het land, dus de grootste landen zijn ook het dichtst bemijnd. Elke kaart houdt zijn eigen voortgang bij: een overwinning op Normal laat een land alleen op de Normal-kaart oplichten, en je Expert-record blijft onaangetast. Nieuwe spelers beginnen op Normal, bij een klein land in de buurt van hun eigen land; als je speelde voordat Normal bestond, blijf je op Expert tot je overschakelt.
+
 ### Hoe landvormen en moeilijkheidsgraden werken
 
-Het bord van elk land wordt gegenereerd op basis van de werkelijke omtrek ervan: tegels bestaan alleen waar het land aanwezig is, kustlijnen buigen het bord en de kleinste eilanden komen al open als landschap. Het niveau (Beginner, Intermediate, Expert of Mega) wordt bepaald door de grootte van het land en niet door u gekozen. Bijna elk bord wordt gecontroleerd door een oplosser, zodat het alleen door logica kan worden gewist, en je eerste tik opent altijd naar veilig terrein - er wacht nooit een mijn onder.
+Het bord van elk land wordt gegenereerd op basis van de werkelijke omtrek ervan: tegels bestaan alleen waar het land aanwezig is, kustlijnen buigen het bord en de kleinste eilanden komen al open als landschap. Het niveau (Beginner, Intermediate, Expert of Mega) wordt bepaald door de grootte van het land en niet door u gekozen. Elk Normal-bord, en bijna elk Expert-bord, wordt gecontroleerd door een oplosser, zodat het alleen door logica kan worden gewist, en je eerste tik opent altijd naar veilig terrein - er wacht nooit een mijn onder.
 
 ### Hoe de Classic-modus werkt
 
@@ -82,7 +86,7 @@ Geluid en haptiek hebben elk hun eigen schakelaar in de Settings, onafhankelijk 
 
 ### Opnieuw installeren en gegevensverlies
 
-Als u GeoSweeper verwijdert, worden uw instellingen, uw gegevens per land, uw geschiedenis van de Classic-modus en uw Infinite Tower-voortgang van dat apparaat verwijderd. Er is geen serverkopie om achteraf te herstellen. Aankopen vormen een uitzondering: ze zijn gekoppeld aan uw Apple Account en komen terug met **Restore Purchases** op elk apparaat waarop u bent aangemeld, opnieuw geïnstalleerd of niet.
+Als u GeoSweeper verwijdert, worden uw instellingen, uw gegevens per land op beide kaarten, uw geschiedenis van de Classic-modus en uw Infinite Tower-voortgang van dat apparaat verwijderd. Er is geen serverkopie om achteraf te herstellen. Aankopen vormen een uitzondering: ze zijn gekoppeld aan uw Apple Account en komen terug met **Restore Purchases** op elk apparaat waarop u bent aangemeld, opnieuw geïnstalleerd of niet.
 
 ## Bugs en functieverzoeken
 

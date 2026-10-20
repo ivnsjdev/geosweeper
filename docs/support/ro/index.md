@@ -1,8 +1,8 @@
 # Suport GeoSweeper
 
-**Ultima actualizare:** 4 octombrie 2026
+**Ultima actualizare:** 20 octombrie 2026
 
-GeoSweeper este Minesweeper-ul clasic jucat pe table tăiate după forma reală a 204 țări, plus încă două lumi: modul Classic, Minesweeper liber pe orice mărime de tablă și dificultate, și Infinite Tower, o urcare nesfârșită. Funcționează complet offline, îți păstrează progresul doar pe dispozitiv și nu cere niciun cont și nicio informație personală — vezi [Politica de Confidențialitate](../../privacy/ro/) pentru detalii complete.
+GeoSweeper este Minesweeper-ul clasic jucat pe table tăiate după forma reală a 204 țări, pe o hartă Normal sau pe una Expert, plus încă două lumi: modul Classic, Minesweeper liber pe orice mărime de tablă și dificultate, și Infinite Tower, o urcare nesfârșită. Funcționează complet offline, îți păstrează progresul doar pe dispozitiv și nu cere niciun cont și nicio informație personală — vezi [Politica de Confidențialitate](../../privacy/ro/) pentru detalii complete.
 
 <a id="contact"></a>
 ## Contact
@@ -11,14 +11,14 @@ Scrie la **ivnsjdev@gmail.com** și îți vom răspunde în 2–3 zile lucrătoa
 
 - modelul dispozitivului tău și versiunea iOS (**Setări → General → Despre**)
 - versiunea GeoSweeper, afișată în partea de jos a **Setări → Despre**
-- pe ce ecran sau în ce mod te aflai — o anumită țară, un nivel sau Infinite Tower
+- pe ce ecran sau în ce mod te aflai — o anumită țară pe Normal sau Expert, modul Classic sau Infinite Tower
 - la ce te așteptai să se întâmple și ce s-a întâmplat în schimb
 
 ## Întrebări frecvente
 
 ### Ce este inclus
 
-GeoSweeper are trei lumi. **Globe** are 204 țări, fiecare o tablă de Minesweeper tăiată după conturul real al acelei țări, grupate în patru niveluri bazate pe mărime: **Beginner**, **Intermediate**, **Expert** și **Mega**. **Classic** este o a doua lume: Minesweeper liber pe o tablă dreptunghiulară simplă, unde alegi singur mărimea tablei și una dintre cele cinci dificultăți, de la **Easy** la **Insane**, cu un **History** al jocurilor tale finalizate. **Infinite Tower** este o a treia lume, separată: o urcare nesfârșită, un rând pe rând, fără hartă. Setările acoperă tema tablei (**Country themes**, **Classic** sau **Neon**), stilul hărții (**Globe** sau **Flat**), efectul de explozie (**Shockwave**, **Embers** sau **Chain**), sunetul de explozie, sunetul și vibrațiile, și limba de afișare. **Your Record** arată victorii, înfrângeri, procentaj de victorii și cele mai bune timpi, pe nivel și pe țară. **Countries** îți permite să răsfoiești și să cauți fiecare țară, filtrată după cele finalizate sau rămase.
+GeoSweeper are trei lumi. **Globe** are 204 țări, fiecare o tablă de Minesweeper tăiată după conturul real al acelei țări, jucate pe una dintre cele două hărți între care comuți din partea de sus a ecranului: **Normal**, unde fiecare țară are aceeași proporție redusă de mine și nicio tablă nu necesită vreodată ghicire, și **Expert**, unde țările sunt grupate în patru niveluri bazate pe mărime: **Beginner**, **Intermediate**, **Expert** și **Mega**. **Classic** este o a doua lume: Minesweeper liber pe o tablă dreptunghiulară simplă, unde alegi singur mărimea tablei și una dintre cele cinci dificultăți, de la **Easy** la **Insane**, cu un **History** al jocurilor tale finalizate. **Infinite Tower** este o a treia lume, separată: o urcare nesfârșită, un rând pe rând, fără hartă. Setările acoperă tema tablei (**Country themes**, **Classic** sau **Neon**), stilul hărții (**Globe** sau **Flat**), efectul de explozie (**Shockwave**, **Embers** sau **Chain**), sunetul de explozie, sunetul și vibrațiile, și limba de afișare. **Your Record** arată victorii, înfrângeri, procentaj de victorii și cele mai bune timpi pentru harta pe care te afli — pe țară și, pe Expert, și pe nivel. **Countries** îți permite să răsfoiești și să cauți fiecare țară, filtrată după cele finalizate sau rămase.
 
 ### Dispozitive și orientări
 
@@ -26,11 +26,11 @@ GeoSweeper necesită iOS 17 sau o versiune mai nouă și rulează pe iPhone și 
 
 ### Cât costă?
 
-Fiecare dintre cele trei lumi are propria perioadă de probă gratuită. Primele 10 țări pe care le joci, din orice nivel, inclusiv Beginner, sunt gratuite — și odată ce ai jucat o țară, aceasta rămâne rejucabilă pentru totdeauna, chiar și după ce acea perioadă de probă este consumată. Modul Classic îți oferă 10 jocuri gratuite în același fel. Și primele 10 rânduri ale Infinite Tower sunt gratuite. Tot ce depășește aceste puncte este o achiziție separată, unică — nimic din GeoSweeper nu se reînnoiește sau nu se facturează automat, și nimic ce nu ai cumpărat nu este facturat vreodată fără o confirmare de achiziție din partea Apple mai întâi.
+Fiecare dintre cele trei lumi are propria perioadă de probă gratuită. Primele 10 țări pe care le joci, pe oricare dintre hărți și din orice nivel, inclusiv Beginner, sunt gratuite — și odată ce ai jucat o țară, aceasta rămâne rejucabilă pentru totdeauna, pe ambele hărți, chiar și după ce acea perioadă de probă este consumată. Dacă joci aceeași țară pe Normal și pe Expert, ea se numără o singură dată. Modul Classic îți oferă 10 jocuri gratuite în același fel. Și primele 10 rânduri ale Infinite Tower sunt gratuite. Tot ce depășește aceste puncte este o achiziție separată, unică — nimic din GeoSweeper nu se reînnoiește sau nu se facturează automat, și nimic ce nu ai cumpărat nu este facturat vreodată fără o confirmare de achiziție din partea Apple mai întâi.
 
 ### Deblocarea restului hărții
 
-**All Countries** este o singură achiziție unică ce deblochează permanent nivelurile Intermediate, Expert și Mega pentru fiecare țară. Nu se reînnoiește și nu este un abonament — o cumperi o dată și este a ta.
+**All Countries** este o singură achiziție unică ce deblochează permanent fiecare țară, atât pe harta Normal, cât și pe harta Expert, odată ce cele 10 țări gratuite sunt consumate. Nu se reînnoiește și nu este un abonament — o cumperi o dată și este a ta.
 
 ### Deblocarea modului Classic
 
@@ -46,7 +46,7 @@ Atinge **Restore Purchases** din Setări. Aceasta reverifică ce deține contul 
 
 ### Reinstalarea resetează ceva ce am cumpărat?
 
-Nu. Achizițiile sunt legate de contul tău Apple, nu de fișierele locale ale aplicației, așa că Restore Purchases le readuce la o instalare nouă. Recordul tău pe țară și progresul din Infinite Tower, pe de altă parte, sunt locale dispozitivului — reinstalarea le șterge, la fel cum ar șterge orice fișier.
+Nu. Achizițiile sunt legate de contul tău Apple, nu de fișierele locale ale aplicației, așa că Restore Purchases le readuce la o instalare nouă. Recordul tău pe țară de pe fiecare hartă și progresul tău din Infinite Tower, pe de altă parte, sunt locale dispozitivului — reinstalarea le șterge, la fel cum ar șterge orice fișier.
 
 ### Rambursări
 
@@ -60,9 +60,13 @@ GeoSweeper îți stochează setările și progresul doar pe dispozitiv. Nu are c
 
 GeoSweeper are o clasificare de vârstă pentru publicul general. Nu există chat, partajare, funcție socială sau publicitate nicăieri în aplicație.
 
+### Normal și Expert
+
+Harta vine în două dificultăți, iar comutatorul din partea de sus a hărții te mută de la una la alta oricând. Pe amândouă, tabla unei țări este la fel de mare ca teritoriul din care este tăiată, așa că Rusia rămâne un câmp larg, iar Andorra doar o mână de pătrate. **Normal** îi dă fiecărei țări aceeași proporție redusă de mine, astfel încât se schimbă doar mărimea, iar fiecare tablă Normal poate fi rezolvată doar prin logică. **Expert** este harta așa cum a fost lansată inițial: minele cresc odată cu nivelul țării, așa că cele mai mari țări sunt și cele mai dens minate. Fiecare hartă își păstrează propriul progres — o victorie pe Normal aprinde o țară doar pe harta Normal, iar recordul tău de pe Expert rămâne neatins. Jucătorii noi încep pe Normal, la o țară mică din apropierea propriei țări; dacă ai jucat înainte să existe Normal, rămâi pe Expert până când schimbi.
+
 ### Cum funcționează formele țărilor și dificultatea
 
-Tabla fiecărei țări este generată din conturul ei real — pătratele există doar unde există pământ, coastele curbează tabla, iar cele mai mici insule vin deja deschise, ca decor. Nivelul (Beginner, Intermediate, Expert sau Mega) este stabilit de mărimea țării, nu ales de tine. Aproape fiecare tablă este verificată de un solver, astfel încât să poată fi rezolvată doar prin logică, iar prima ta atingere se deschide întotdeauna pe teren sigur — o mină nu te așteaptă niciodată dedesubt.
+Tabla fiecărei țări este generată din conturul ei real — pătratele există doar unde există pământ, coastele curbează tabla, iar cele mai mici insule vin deja deschise, ca decor. Nivelul (Beginner, Intermediate, Expert sau Mega) este stabilit de mărimea țării, nu ales de tine. Fiecare tablă Normal, și aproape fiecare tablă Expert, este verificată de un solver, astfel încât să poată fi rezolvată doar prin logică, iar prima ta atingere se deschide întotdeauna pe teren sigur — o mină nu te așteaptă niciodată dedesubt.
 
 ### Cum funcționează modul Classic
 
@@ -82,7 +86,7 @@ Sunetul și vibrațiile au fiecare propriul comutator în Setări, independent d
 
 ### Reinstalare și pierderea datelor
 
-Ștergerea GeoSweeper elimină setările tale, recordul tău pe țară, istoricul modului Classic și progresul tău din Infinite Tower de pe acel dispozitiv — nu există o copie pe server de unde să le restaurezi ulterior. Achizițiile sunt excepția: sunt legate de contul tău Apple și revin cu **Restore Purchases** pe orice dispozitiv conectat la el, reinstalare sau nu.
+Ștergerea GeoSweeper elimină setările tale, recordul tău pe țară de pe ambele hărți, istoricul modului Classic și progresul tău din Infinite Tower de pe acel dispozitiv — nu există o copie pe server de unde să le restaurezi ulterior. Achizițiile sunt excepția: sunt legate de contul tău Apple și revin cu **Restore Purchases** pe orice dispozitiv conectat la el, reinstalare sau nu.
 
 ## Erori și cereri de funcții
 

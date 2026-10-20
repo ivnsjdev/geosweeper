@@ -2,7 +2,7 @@
 
 **Gäller från:** 26 september 2026
 
-**Senast uppdaterad:** 4 oktober 2026
+**Senast uppdaterad:** 20 oktober 2026
 
 ## Kortversionen
 
@@ -27,11 +27,11 @@ SQLite-databas.
 
 | Vad | Primär lagring | Skickas automatiskt till oss? |
 |---|---|---|
-| Visningsinställningar — brädtema, neonfärg, explosionseffekt, smällljud, kartprojektion (Globe eller Flat), ljud och haptik på/av | `UserDefaults` | Nej |
+| Visningsinställningar — brädtema, neonfärg, explosionseffekt, smällljud, kartprojektion (Globe eller Flat), kartsvårighetsgrad (Normal eller Expert), ljud och haptik på/av | `UserDefaults` | Nej |
 | Språk du har valt i appen | `UserDefaults` | Nej |
 | Bokföring för betygspåminnelser — datumen då GeoSweeper har bett iOS visa den inbyggda betygsrutan, och vilken milstolpe som utlöste den senaste | `UserDefaults` | Nej |
 | Räknare för gratisspel — hur många av dina 10 gratis kartländer och 10 gratis Classic-spel du har använt | `UserDefaults` | Nej |
-| Rekord per land — vinster, förluster, bästa tid, och när du låste upp det, för varje land du har spelat | En JSON-fil (`progress.json`) i appens Application Support-mapp | Nej |
+| Rekord per land — vinster, förluster, bästa tid, och när du låste upp det, för varje land du har spelat, sparat separat för varje karta | Två JSON-filer i appens Application Support-mapp: `progress.json` för Expert och `progress-normal.json` för Normal | Nej |
 | Classic-lägeshistorik — brädstorlek, svårighetsgrad, minantal, tid, och vinst eller förlust för varje avslutat Classic-spel | En JSON-fil (`Classic/history.json`) i appens Application Support-mapp | Nej |
 | Infinite Tower-framsteg — raden du har nått, din sparade vy, och vilka rader du har klarat | En lokal SQLite-databas | Nej |
 
@@ -53,18 +53,19 @@ synkronisera från.
 ## Sådant som medvetet inte sparas
 
 Brädet du håller på med — varje ruta du har öppnat, varje flagga du har placerat — finns
-bara i minnet medan du spelar. Detta gäller i alla tre världarna: kartan, Classic-läget och
-Infinite Tower. Stäng appen mitt i ett spel och det brädet är borta; det skrivs aldrig till
-disk, och det finns ingen autosparfunktion att återuppta ett oavslutat bräde från. Bara ett
-*avslutat* spel (en vinst eller en förlust) uppdaterar rekordet per land eller
-Classic-historiken som beskrivs ovan.
+bara i minnet medan du spelar. Detta gäller i alla tre världarna: kartan (Normal eller
+Expert), Classic-läget och Infinite Tower. Stäng appen mitt i ett spel och det brädet är
+borta; det skrivs aldrig till disk, och det finns ingen autosparfunktion att återuppta ett
+oavslutat bräde från. Bara ett *avslutat* spel (en vinst eller en förlust) uppdaterar
+rekordet per land eller Classic-historiken som beskrivs ovan.
 
 ## Det enda som låter som det inte är lokalt
 
-Kartan öppnas på ditt eget land första gången du startar appen. Det kommer från enhetens
-**regioninställning** (landet kopplat till ditt språk och din lokal, samma som iOS använder
-för att välja tangentbord och kalender) — inte från GPS, Wi-Fi eller någon annan form av
-platsspårning. GeoSweeper begär ingen platsåtkomst och skulle inte kunna läsa dina
+Första gången du startar appen öppnas kartan nära ditt eget land — på det, eller på ett
+litet land i närheten, så att det första brädet går snabbt. Det kommer från enhetens
+**regioninställning** (landet kopplat till ditt språk och din lokal, samma som iOS
+använder för att välja tangentbord och kalender) — inte från GPS, Wi-Fi eller någon annan
+form av platsspårning. GeoSweeper begär ingen platsåtkomst och skulle inte kunna läsa dina
 koordinater ens om appen ville.
 
 ## Behörigheter
@@ -77,15 +78,15 @@ behörighetsruta av något slag kommer någonsin att visas. Detta stämmer exakt
 ## Köp
 
 GeoSweeper är gratis att ladda ner, och var och en av dess tre världar har sin egen gratis
-provperiod. Dina första 10 länder på kartan — vilken nivå som helst, Beginner inräknat — är
-gratis att spela, och när du väl har spelat ett land förblir det spelbart för gott, även
-efter att den provperioden är förbrukad. Classic-läget ger dig 10 gratis spel på samma sätt.
-Infinite Tower är gratis upp till rad 10. Utöver dessa gränser finns det tre oberoende köp,
-alla engångsköp, icke-förbrukningsbara, och erbjuds genom Apples StoreKit och hanteras helt
-av Apple:
+provperiod. Dina första 10 länder — på vilken av kartorna som helst, vilken nivå som
+helst, Beginner inräknat — är gratis att spela, och när du väl har spelat ett land förblir
+det spelbart för gott, på båda kartorna, även efter att den provperioden är förbrukad.
+Classic-läget ger dig 10 gratis spel på samma sätt. Infinite Tower är gratis
+upp till rad 10. Utöver dessa gränser finns det tre oberoende köp, alla engångsköp,
+icke-förbrukningsbara, och erbjuds genom Apples StoreKit och hanteras helt av Apple:
 
-- **All Countries** — ett engångsköp, icke-förbrukningsbart, som permanent låser upp
-  nivåerna Intermediate, Expert och Mega för alla 204 länder. Inget av detta förnyas.
+- **All Countries** — ett engångsköp, icke-förbrukningsbart, som permanent låser upp alla
+  204 länder på både Normal- och Expert-kartan. Inget av detta förnyas.
 - **Classic Lifetime** — ett engångsköp, icke-förbrukningsbart, som permanent låser upp
   obegränsade Classic-spel när dina 10 gratis är förbrukade. Inget av detta förnyas.
 - **Infinite Tower Lifetime** — ett engångsköp, icke-förbrukningsbart, som permanent låser
@@ -144,12 +145,13 @@ på App Store.
 
 ## Bevarande och radering
 
-Att radera appen raderar varje fil den lagrat på din enhet — inställningar, ditt rekord per
-land, Classic-historiken och dina Infinite Tower-framsteg — omedelbart och fullständigt,
-eftersom det aldrig fanns en serverkopia för oss att behålla eller radera på vår sida. En iCloud-säkerhetskopia
-som gjorts före raderingen kan fortfarande innehålla en kopia; den säkerhetskopian står helt
-under din kontroll via **Settings → ditt namn → iCloud → Hantera lagringsutrymme för
-kontot** på din enhet. Supportmejl sparas och raderas separat, som beskrivits ovan.
+Att radera appen raderar varje fil den lagrat på din enhet — inställningar, ditt rekord
+per land på båda kartorna, Classic-historiken och dina Infinite Tower-framsteg —
+omedelbart och fullständigt, eftersom det aldrig fanns en serverkopia för oss att behålla
+eller radera på vår sida. En iCloud-säkerhetskopia som gjorts före raderingen kan
+fortfarande innehålla en kopia; den säkerhetskopian står helt under din kontroll via
+**Settings → ditt namn → iCloud → Hantera lagringsutrymme för kontot** på din enhet.
+Supportmejl sparas och raderas separat, som beskrivits ovan.
 
 ## Dina rättigheter
 

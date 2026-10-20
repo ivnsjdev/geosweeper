@@ -2,7 +2,7 @@
 
 **Hatálybalépés dátuma:** 2026. szeptember 26
 
-**Utolsó frissítés:** 2026. október 4
+**Utolsó frissítés:** 2026. október 20
 
 ## A rövid változat
 
@@ -18,11 +18,11 @@ Az alábbiakban felsoroltak csak az Ön eszközén élnek, a három hely egyiké
 
 | Milyen | Elsődleges tárolás | Automatikusan elküldve nekünk? |
 |---|---|---|
-| Megjelenítési beállítások – táblatéma, neonszín, robbanáshatás, robbanáshang, térképvetítés (földgömb vagy lapos), hang és tapintás be/ki | `UserDefaults` | Nem |
+| Megjelenítési beállítások – táblatéma, neonszín, robbanáshatás, robbanáshang, térképvetítés (földgömb vagy lapos), térkép nehézsége (Normal vagy Expert), hang és tapintás be/ki | `UserDefaults` | Nem |
 | Language, amelyet az alkalmazásban választott | `UserDefaults` | Nem |
 | Értékelési kérdőíves könyvelés – az GeoSweeper a natív értékelési lap megjelenítésére kért iOS dátumok, és hogy melyik mérföldkő váltotta ki az utolsót | `UserDefaults` | Nem |
 | Ingyenes játékok számlálói – hányat használt fel a térkép 10 ingyenes országából és a 10 ingyenes Classic játékból | `UserDefaults` | Nem |
-| Országonkénti rekord – győzelmek, vereségek, legjobb idő, és amikor feloldottad, minden országban, ahol játszottál | JSON-fájl ("progress.json") az alkalmazás Alkalmazástámogatás mappájában | Nem |
+| Országonkénti rekord – győzelmek, vereségek, legjobb idő, és amikor feloldottad, minden országban, ahol játszottál, térképenként külön vezetve | Két JSON-fájl az alkalmazás Alkalmazástámogatás mappájában: `progress.json` az Expert, `progress-normal.json` a Normal térképhez | Nem |
 | Classic mód előzményei – minden befejezett Classic játék táblamérete, nehézsége, aknaszáma, ideje és győzelme vagy veresége | JSON-fájl (`Classic/history.json`) az alkalmazás Alkalmazástámogatás mappájában | Nem |
 | Infinite Tower előrehaladás — az elért sor, a mentett nézetablak és a törölt sorok | Egy helyi SQLite adatbázis | Nem |
 
@@ -34,11 +34,11 @@ Az GeoSweeper soha nem kér nevet, e-mail címet, telefonszámot, születési d�
 
 ## Bármi, ami szándékosan nem maradt fenn
 
-A tábla, amelynek a közepén állsz – minden lapkát, amit kinyitottál, minden zászlót, amit lehelyeztél – játék közben csak a memória tárolja. Ez mindhárom világra igaz: a térképre, a Classic módra és az Infinite Towerre. Zárja be az alkalmazást játék közben, és a tábla eltűnik; soha nem írják lemezre, és nincs automatikus mentés a befejezetlen tábla folytatásához. Csak egy *befejezett* játék (győzelem vagy vereség) frissíti a fent leírt országonkénti rekordot vagy a Classic előzményeket.
+A tábla, amelynek a közepén állsz – minden lapkát, amit kinyitottál, minden zászlót, amit lehelyeztél – játék közben csak a memória tárolja. Ez mindhárom világra igaz: a térképre (Normal vagy Expert), a Classic módra és az Infinite Towerre. Zárja be az alkalmazást játék közben, és a tábla eltűnik; soha nem írják lemezre, és nincs automatikus mentés a befejezetlen tábla folytatásához. Csak egy *befejezett* játék (győzelem vagy vereség) frissíti a fent leírt országonkénti rekordot vagy a Classic előzményeket.
 
 ## Az egyetlen dolog, ami úgy hangzik, mintha nem helyi lenne
 
-A térkép a saját országában nyílik meg az alkalmazás első indításakor. Ez az eszköz **régióbeállításából** (az Ön nyelvéhez és területéhez kötött ország, ugyanaz, amelyet az iOS használ a billentyűzet és a naptár kiválasztásához) – nem a GPS-ből, Wi-Fi-ből vagy bármilyen más helymeghatározási módból. Az GeoSweeper nem kér hozzáférést a helyhez, és akkor sem tudta leolvasni a koordinátáit, ha akarná.
+Az alkalmazás első indításakor a térkép a saját országa közelében nyílik meg – magán az országon vagy egy közeli kis országon, hogy az első tábla gyors legyen. Ez az eszköz **régióbeállításából** (az Ön nyelvéhez és területéhez kötött ország, ugyanaz, amelyet az iOS használ a billentyűzet és a naptár kiválasztásához) – nem a GPS-ből, Wi-Fi-ből vagy bármilyen más helymeghatározási módból. Az GeoSweeper nem kér hozzáférést a helyhez, és akkor sem tudta leolvasni a koordinátáit, ha akarná.
 
 ## Engedélyek
 
@@ -46,10 +46,10 @@ Az GeoSweeper semmilyen rendszerengedélyt nem kér. Soha nem kéri a kamerát, 
 
 ## Vásárlások
 
-Az GeoSweeper ingyenesen letölthető, és mindhárom világ saját ingyenes próbaidőszakkal rendelkezik. A térkép első 10 országában – bármilyen szinten, beleértve az Beginner-et is – ingyenesen játszhatsz, és ha már játszottál egy országgal, az örökre újrajátszható marad, még e próbaidőszak elteltével is. A Classic mód ugyanígy 10 ingyenes játékot ad. Az Infinite Tower a 10. sorig ingyenes. Ezeken a pontokon kívül van még három független vásárlás, mind egyszeri, nem fogyasztható, és az Apple StoreKit-en keresztül kínálja, és teljes egészében az Apple feldolgozza:
+Az GeoSweeper ingyenesen letölthető, és mindhárom világ saját ingyenes próbaidőszakkal rendelkezik. Az első 10 országban – bármelyik térképen, bármilyen szinten, beleértve az Beginner-et is – ingyenesen játszhatsz, és ha már játszottál egy országgal, az örökre újrajátszható marad, mindkét térképen, még e próbaidőszak elteltével is. A Classic mód ugyanígy 10 ingyenes játékot ad. Az Infinite Tower a 10. sorig ingyenes. Ezeken a pontokon kívül van még három független vásárlás, mind egyszeri, nem fogyasztható, és az Apple StoreKit-en keresztül kínálja, és teljes egészében az Apple feldolgozza:
 
 - **All Countries** – egyszeri, nem fogyóeszköz vásárlás, amely véglegesen feloldja a
-  Intermediate, Expert és Mega szintek mind a 204 országban. Ezzel kapcsolatban semmi sem újul meg.
+  204 ország mindegyikét a Normal és az Expert térképen egyaránt. Ezzel kapcsolatban semmi sem újul meg.
 - **Classic Lifetime** – egyszeri, nem fogyóeszköz vásárlás, amely véglegesen feloldja a
   korlátlan Classic játékokat, miután a 10 ingyenes játékod elfogyott. Ezzel kapcsolatban semmi sem újul meg.
 - **Infinite Tower Lifetime** – egyszeri, nem elfogyasztható vásárlás, amely véglegesen feloldja
@@ -85,7 +85,7 @@ Ez megegyezik az „Data Not Collected (nem gyűjtött adatok)” címkével, am
 
 ## Megőrzés és törlés
 
-Az alkalmazás törlésével az eszközén tárolt minden fájl – beállítások, országonkénti rekordok, Classic előzmények és Infinite Tower előrehaladása – azonnal és teljesen törlődik, mert soha nem volt szervermásolat, amelyet megtarthatnánk vagy törölhettünk volna. A törlés előtt készített iCloud eszköz biztonsági másolata továbbra is tartalmazhat másolatot; hogy a biztonsági mentés teljes mértékben az Ön ellenőrzése alatt áll az eszközén található **Settings → az Ön neve → iCloud → Fióktárhely kezelése** segítségével. A támogatási e-maileket a fent leírtak szerint külön őrizzük meg és töröljük.
+Az alkalmazás törlésével az eszközén tárolt minden fájl – beállítások, országonkénti rekordok mindkét térképen, Classic előzmények és Infinite Tower előrehaladása – azonnal és teljesen törlődik, mert soha nem volt szervermásolat, amelyet megtarthatnánk vagy törölhettünk volna. A törlés előtt készített iCloud eszköz biztonsági másolata továbbra is tartalmazhat másolatot; hogy a biztonsági mentés teljes mértékben az Ön ellenőrzése alatt áll az eszközén található **Settings → az Ön neve → iCloud → Fióktárhely kezelése** segítségével. A támogatási e-maileket a fent leírtak szerint külön őrizzük meg és töröljük.
 
 ## Az Ön jogai
 

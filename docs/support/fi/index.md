@@ -1,8 +1,8 @@
 # GeoSweeper tuki
 
-**Viimeksi päivitetty:** 4. lokakuuta 2026
+**Viimeksi päivitetty:** 20. lokakuuta 2026
 
-GeoSweeper on klassinen Miinaharava, jota pelataan 204 maan todelliseen muotoon leikatuilla laudoilla, sekä kaksi muuta maailmaa: Classic-tila, vapaamuotoinen Miinaharava millä tahansa laudan koolla ja vaikeustasolla, ja Infinite Tower, loputon kiipeily. Se toistaa täysin offline-tilassa, pitää edistymisesi vain laitteellasi ja ei pyydä tiliä tai henkilökohtaisia ​​tietoja – katso [tietosuojakäytännöstä](../../privacy/fi/) kaikki tiedot.
+GeoSweeper on klassinen Miinaharava, jota pelataan 204 maan todelliseen muotoon leikatuilla laudoilla Normal- tai Expert-kartalla, sekä kaksi muuta maailmaa: Classic-tila, vapaamuotoinen Miinaharava millä tahansa laudan koolla ja vaikeustasolla, ja Infinite Tower, loputon kiipeily. Se toistaa täysin offline-tilassa, pitää edistymisesi vain laitteellasi ja ei pyydä tiliä tai henkilökohtaisia ​​tietoja – katso [tietosuojakäytännöstä](../../privacy/fi/) kaikki tiedot.
 
 <a id="contact"></a>
 ## Ota yhteyttä
@@ -11,14 +11,14 @@ Kirjoita numeroon **ivnsjdev@gmail.com**, niin vastaamme 2–3 arkipäivän kulu
 
 - laitteesi malli ja iOS-versio (**Settings → Yleistä → Tietoja**)
 - GeoSweeper-versio, joka näkyy **Settings → Tietoja** alaosassa
-- missä näytössä tai tilassa olit - tietty maa, taso vai Infinite Tower
+- missä näytössä tai tilassa olit - tietty maa Normal- tai Expert-kartalla, Classic-tila vai Infinite Tower
 - mitä odotit tapahtuvan ja mitä tapahtui sen sijaan
 
 ## Usein kysyttyjä kysymyksiä
 
 ### Mitä sisältyy
 
-GeoSweeper:ssä on kolme maailmaa. **Globe** on 204 maata, joista jokainen on maan todellisen ääriviivan mukaan leikattu Miinaharava-kortti, joka on ryhmitelty neljään kokoon perustuvaan tasoon: **Beginner**, **Intermediate**, **Expert** ja **Mega**. **Classic** on toinen maailma: vapaamuotoinen Miinaharava tavallisella suorakulmaisella laudalla, jossa valitset itse laudan koon ja yhden viidestä vaikeustasosta, **Easy**:stä **Insane**:een, ja johon kuuluu valmiiden peliesi **History**. **Infinite Tower** on kolmas, erillinen maailma: loputon kiipeily, rivi kerrallaan, ilman karttaa. Settings-valikossa voit valita pelilaudan teeman (**Country themes**, **Classic** tai **Neon**), karttatyylin (**Globe** tai **Flat**), räjähdystehosteen (**Shockwave**, **Embers** tai **Chain**), räjähdysäänen, äänet ja tuntopalautteen sekä näyttökielen. **Your Record** näyttää voitot, tappiot, voittoprosentin ja parhaat ajat tasoittain ja maittain. **Countries** antaa sinun selata ja etsiä jokaista maata valmiiden tai jäljellä olevien maiden mukaan.
+GeoSweeper:ssä on kolme maailmaa. **Globe** on 204 maata, joista jokainen on maan todellisen ääriviivan mukaan leikattu Miinaharava-lauta, ja niitä pelataan toisella kahdesta kartasta, joiden välillä vaihdat näytön yläreunasta: **Normal**, jossa jokaisella maalla on sama kevyt miinaosuus eikä mikään lauta koskaan vaadi arvaamista, ja **Expert**, jossa maat on ryhmitelty neljään kokoon perustuvaan tasoon: **Beginner**, **Intermediate**, **Expert** ja **Mega**. **Classic** on toinen maailma: vapaamuotoinen Miinaharava tavallisella suorakulmaisella laudalla, jossa valitset itse laudan koon ja yhden viidestä vaikeustasosta, **Easy**:stä **Insane**:een, ja johon kuuluu valmiiden peliesi **History**. **Infinite Tower** on kolmas, erillinen maailma: loputon kiipeily, rivi kerrallaan, ilman karttaa. Settings-valikossa voit valita pelilaudan teeman (**Country themes**, **Classic** tai **Neon**), karttatyylin (**Globe** tai **Flat**), räjähdystehosteen (**Shockwave**, **Embers** tai **Chain**), räjähdysäänen, äänet ja tuntopalautteen sekä näyttökielen. **Your Record** näyttää voitot, tappiot, voittoprosentin ja parhaat ajat sille kartalle, jolla olet – maittain, ja Expert-kartalla myös tasoittain. **Countries** antaa sinun selata ja etsiä jokaista maata valmiiden tai jäljellä olevien maiden mukaan.
 
 ### Laitteet ja suunnat
 
@@ -26,11 +26,11 @@ GeoSweeper tarvitsee iOS 17:n tai uudemman ja toimii iPhone:ssä ja iPadissa pys
 
 ### Mitä se maksaa?
 
-Jokaisella kolmesta maailmasta on oma ilmainen kokeilujaksonsa. Ensimmäiset 10 maata, joissa pelaat, mistä tahansa tasosta, mukaan lukien Beginner, ovat ilmaisia ​​– ja kun olet pelannut maata, se pysyy toistettavissa ikuisesti, vaikka tämä kokeilujakso on kulunut. Classic-tila antaa sinulle 10 ilmaista peliä samalla tavalla. Myös Infinite Tower:n ensimmäiset 10 riviä ovat ilmaisia. Kaikki näiden pisteiden lisäksi on erillinen kertaostos – mikään GeoSweeper:ssä ei uusiudu tai laskuta automaattisesti, ja mitään ostamatonta ei koskaan laskuteta ilman Applen ostovahvistusta.
+Jokaisella kolmesta maailmasta on oma ilmainen kokeilujaksonsa. Ensimmäiset 10 maata, joissa pelaat, kummalla tahansa kartalla ja mistä tahansa tasosta, mukaan lukien Beginner, ovat ilmaisia ​​– ja kun olet pelannut maata, se pysyy toistettavissa ikuisesti, molemmilla kartoilla, vaikka tämä kokeilujakso on kulunut. Saman maan pelaaminen sekä Normal- että Expert-kartalla lasketaan yhdeksi. Classic-tila antaa sinulle 10 ilmaista peliä samalla tavalla. Myös Infinite Tower:n ensimmäiset 10 riviä ovat ilmaisia. Kaikki näiden pisteiden lisäksi on erillinen kertaostos – mikään GeoSweeper:ssä ei uusiudu tai laskuta automaattisesti, ja mitään ostamatonta ei koskaan laskuteta ilman Applen ostovahvistusta.
 
 ### Kartan muun osan lukituksen avaaminen
 
-**All Countries** on kertaostos, joka avaa pysyvästi Intermediate-, Expert- ja Mega-tasot jokaisessa maassa. Se ei uusiudu, eikä se ole tilaus – ostat sen kerran ja se on sinun.
+**All Countries** on kertaostos, joka avaa pysyvästi jokaisen maan sekä Normal- että Expert-kartalla, kun 10 ilmaista maatasi on käytetty. Se ei uusiudu, eikä se ole tilaus – ostat sen kerran ja se on sinun.
 
 ### Classic-tilan lukituksen avaaminen
 
@@ -46,7 +46,7 @@ Napauta **Restore Purchases** Settings:ssä. Tämä tarkistaa uudelleen, mitä A
 
 ### Nollaako uudelleenasennus kaiken ostamani?
 
-Ei. Ostokset on sidottu Apple Account:ään, ei sovelluksen paikallisiin tiedostoihin, joten Restore Purchases tuo ne takaisin uuteen asennukseen. Maakohtaiset tietueesi ja Infinite Tower:n edistyminen ovat toisaalta laitteen paikallisia - uudelleenasennus tyhjentää ne samalla tavalla kuin minkä tahansa tiedoston poistaminen.
+Ei. Ostokset on sidottu Apple Account:ään, ei sovelluksen paikallisiin tiedostoihin, joten Restore Purchases tuo ne takaisin uuteen asennukseen. Maakohtaiset tietueesi kummallakin kartalla ja Infinite Tower:n edistyminen ovat toisaalta laitteen paikallisia - uudelleenasennus tyhjentää ne samalla tavalla kuin minkä tahansa tiedoston poistaminen.
 
 ### Hyvitykset
 
@@ -60,9 +60,13 @@ GeoSweeper tallentaa asetuksesi ja edistymisesi vain laitteellesi. Sillä ei ole
 
 GeoSweeper:llä on yleisen yleisön ikäluokitus. Sovelluksessa ei ole chattia, jakamista, sosiaalisia ominaisuuksia eikä mainoksia.
 
+### Normal ja Expert
+
+Kartasta on kaksi vaikeustasoa, ja kartan yläreunan kytkimellä voit vaihtaa niiden välillä milloin tahansa. Molemmissa maan lauta on yhtä suuri kuin maa, josta se on leikattu, joten Venäjä on edelleen laaja kenttä ja Andorra kourallinen ruutuja. **Normal** antaa jokaiselle maalle saman kevyen miinaosuuden, joten vain koko muuttuu, ja jokainen Normal-lauta voidaan tyhjentää pelkällä logiikalla. **Expert** on kartta sellaisena kuin se alun perin julkaistiin: miinojen määrä kasvaa maan tason mukaan, joten suurimmat maat ovat myös tiheimmin miinoitettuja. Kummallakin kartalla on oma edistymisensä – voitto Normal-kartalla sytyttää maan vain Normal-kartalla, eikä Expert-ennätyksesi muutu. Uudet pelaajat aloittavat Normal-kartalta, pienestä maasta oman maansa läheltä; jos pelasit ennen kuin Normal oli olemassa, pysyt Expert-kartalla, kunnes vaihdat.
+
 ### Kuinka maan muodot ja vaikeudet toimivat
 
-Kunkin maan taulu luodaan sen todellisesta ääriviivasta - laatat ovat olemassa vain siellä, missä maa on, rannikot taivuttavat lautaa ja pienimmät saaret avautuvat jo maisemina. Taso (Beginner, Intermediate, Expert tai Mega) määräytyy maan koon mukaan, etkä ole itse valinnut sitä. Ratkaisija tarkistaa lähes jokaisen laudan, joten se voidaan tyhjentää pelkällä logiikalla, ja ensimmäinen napauksesi avautuu aina turvalliselle maalle – kaivos ei koskaan odota sen alla.
+Kunkin maan taulu luodaan sen todellisesta ääriviivasta - laatat ovat olemassa vain siellä, missä maa on, rannikot taivuttavat lautaa ja pienimmät saaret avautuvat jo maisemina. Taso (Beginner, Intermediate, Expert tai Mega) määräytyy maan koon mukaan, etkä ole itse valinnut sitä. Ratkaisija tarkistaa jokaisen Normal-laudan ja lähes jokaisen Expert-laudan, joten ne voidaan tyhjentää pelkällä logiikalla, ja ensimmäinen napauksesi avautuu aina turvalliselle maalle – kaivos ei koskaan odota sen alla.
 
 ### Kuinka Classic-tila toimii
 
@@ -82,7 +86,7 @@ Aktiivisesti ratkaisemasi taulu – jokainen laatta ja lippu – on olemassa vai
 
 ### Uudelleenasennus ja tietojen häviäminen
 
-GeoSweeper:n poistaminen poistaa asetuksesi, maakohtaisen tietueen, Classic-tilan historian ja Infinite Tower:n edistymisen kyseiseltä laitteelta – palvelinkopiota ei ole palautettavissa myöhemmin. Ostokset ovat poikkeuksia: ne on sidottu Apple Account:ään, ja ne tulevat takaisin **Restore Purchases**:lla millä tahansa siihen kirjautuneella laitteella, asenna ne uudelleen tai et.
+GeoSweeper:n poistaminen poistaa asetuksesi, maakohtaisen tietueesi molemmilla kartoilla, Classic-tilan historian ja Infinite Tower:n edistymisen kyseiseltä laitteelta – palvelinkopiota ei ole palautettavissa myöhemmin. Ostokset ovat poikkeuksia: ne on sidottu Apple Account:ään, ja ne tulevat takaisin **Restore Purchases**:lla millä tahansa siihen kirjautuneella laitteella, asenna ne uudelleen tai et.
 
 ## Virheet ja ominaisuuspyynnöt
 

@@ -2,7 +2,7 @@
 
 **Date d'entrée en vigueur :** 26 septembre 2026
 
-**Dernière mise à jour :** 4 octobre 2026
+**Dernière mise à jour :** 20 octobre 2026
 
 ## En bref
 
@@ -28,11 +28,11 @@ Support propre à l'application, ou une base de données SQLite locale.
 
 | Quoi | Stockage principal | Envoyé automatiquement chez nous ? |
 |---|---|---|
-| Réglages d'affichage — thème du plateau, couleur néon, effet d'explosion, son d'impact, projection de la carte (**Globe** ou **Flat**), son et retours haptiques activés/désactivés | `UserDefaults` | Non |
+| Réglages d'affichage — thème du plateau, couleur néon, effet d'explosion, son d'impact, projection de la carte (**Globe** ou **Flat**), difficulté de la carte (**Normal** ou **Expert**), son et retours haptiques activés/désactivés | `UserDefaults` | Non |
 | Langue choisie dans l'application | `UserDefaults` | Non |
 | Suivi de l'invite de notation — les dates auxquelles GeoSweeper a demandé à iOS d'afficher la feuille de notation native, et quel jalon a déclenché la dernière | `UserDefaults` | Non |
 | Compteurs de parties gratuites — combien de vos 10 pays gratuits de la carte et de vos 10 parties gratuites de **Classic** vous avez utilisés | `UserDefaults` | Non |
-| Record par pays — victoires, défaites, meilleur temps, et date de déblocage, pour chaque pays auquel vous avez joué | Un fichier JSON (`progress.json`) dans le dossier Application Support de l'application | Non |
+| Record par pays — victoires, défaites, meilleur temps, et date de déblocage, pour chaque pays auquel vous avez joué, conservé séparément pour chaque carte | Deux fichiers JSON dans le dossier Application Support de l'application : `progress.json` pour **Expert** et `progress-normal.json` pour **Normal** | Non |
 | Historique du mode **Classic** — la taille du plateau, la difficulté, le nombre de mines, le temps et la victoire ou défaite de chaque partie de Classic terminée | Un fichier JSON (`Classic/history.json`) dans le dossier Application Support de l'application | Non |
 | Progression d'**Infinite Tower** — la ligne atteinte, votre vue enregistrée, et les lignes franchies | Une base de données SQLite locale | Non |
 
@@ -55,15 +55,16 @@ serveur avec laquelle se synchroniser.
 ## Ce qui n'est volontairement pas conservé
 
 Le plateau en cours de partie — chaque case ouverte, chaque drapeau posé — n'est conservé qu'en
-mémoire pendant que vous jouez. C'est vrai dans les trois mondes : la carte, le mode **Classic**
-et **Infinite Tower**. Fermez l'application en pleine partie et ce plateau disparaît ; il n'est
+mémoire pendant que vous jouez. C'est vrai dans les trois mondes : la carte (**Normal** ou
+**Expert**), le mode **Classic** et **Infinite Tower**. Fermez l'application en pleine partie et ce plateau disparaît ; il n'est
 jamais écrit sur le disque, et il n'existe aucune sauvegarde automatique pour reprendre un
 plateau inachevé. Seule une partie *terminée* (une victoire ou une défaite) met à jour le record
 par pays ou l'historique de Classic décrits ci-dessus.
 
 ## La seule chose qui a l'air de ne pas être locale
 
-La carte s'ouvre sur votre propre pays la première fois que vous lancez l'application. Cela
+La première fois que vous lancez l'application, la carte s'ouvre près de votre propre pays —
+sur celui-ci, ou sur un petit pays voisin, pour que le premier plateau soit rapide. Cela
 provient du **réglage régional** de votre appareil (le pays associé à votre langue et à vos
 paramètres régionaux, le même qu'iOS utilise pour choisir un clavier et un calendrier) — pas du
 GPS, du Wi-Fi, ni d'aucune autre forme de suivi de localisation. GeoSweeper ne demande aucun
@@ -80,15 +81,15 @@ d'autorisation d'aucune sorte n'apparaîtra jamais. Cela correspond exactement a
 ## Achats
 
 GeoSweeper est gratuit à télécharger, et chacun de ses trois mondes a son propre essai
-gratuit. Vos 10 premiers pays de la carte — de n'importe quel niveau, y compris **Beginner** —
-sont gratuits à jouer, et une fois qu'un pays a été joué, il reste rejouable pour de bon, même
-après épuisement de cet essai. Le mode **Classic** vous offre 10 parties gratuites de la même
+gratuit. Vos 10 premiers pays — sur l'une ou l'autre carte, de n'importe quel niveau, y compris
+**Beginner** — sont gratuits à jouer, et une fois qu'un pays a été joué, il reste rejouable
+pour de bon, sur les deux cartes, même après épuisement de cet essai. Le mode **Classic** vous offre 10 parties gratuites de la même
 façon. **Infinite Tower** est gratuit jusqu'à la ligne 10. Au-delà de ces points, il existe
 trois achats indépendants, tous uniques, non consommables, proposés via StoreKit d'Apple et
 traités entièrement par Apple :
 
 - **All Countries** — un achat unique et non consommable qui débloque de façon permanente les
-  niveaux **Intermediate**, **Expert** et **Mega** pour les 204 pays. Rien de tout cela ne se
+  204 pays sur la carte **Normal** comme sur la carte **Expert**. Rien de tout cela ne se
   renouvelle.
 - **Classic Lifetime** — un achat unique et non consommable qui débloque de façon permanente
   les parties illimitées de Classic une fois vos 10 parties gratuites épuisées. Rien de tout
@@ -155,9 +156,9 @@ porte sur l'App Store.
 ## Conservation et suppression
 
 Supprimer l'application supprime tous les fichiers qu'elle a stockés sur votre appareil —
-réglages, votre record par pays, votre historique du mode Classic et votre progression dans
-Infinite Tower — immédiatement et entièrement, puisqu'il n'y a jamais eu de copie sur un
-serveur que nous pourrions conserver ou
+réglages, votre record par pays sur les deux cartes, votre historique du mode Classic et votre
+progression dans Infinite Tower — immédiatement et entièrement, puisqu'il n'y a jamais eu de
+copie sur un serveur que nous pourrions conserver ou
 supprimer de notre côté. Une sauvegarde iCloud effectuée avant la suppression peut encore en
 contenir une copie ; cette sauvegarde reste entièrement sous votre contrôle via **Settings →
 votre nom → iCloud → Gérer le stockage du compte** sur votre appareil. Les e-mails de support

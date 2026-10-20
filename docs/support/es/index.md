@@ -1,11 +1,11 @@
 # Soporte de GeoSweeper
 
-**Última actualización:** 4 de octubre de 2026
+**Última actualización:** 20 de octubre de 2026
 
 GeoSweeper es el clásico Buscaminas jugado en tableros recortados con la forma real de 204
-países, más dos mundos adicionales: el modo **Classic**, Buscaminas libre en cualquier tamaño
-de tablero y dificultad, e **Infinite Tower**, una subida interminable. Funciona completamente
-sin conexión, guarda tu progreso solo en tu dispositivo, y no pide ninguna cuenta ni ninguna
+países, en un mapa **Normal** o en uno **Expert**, más dos mundos adicionales: el modo
+**Classic**, Buscaminas libre en cualquier tamaño de tablero y dificultad, e **Infinite
+Tower**, una subida interminable. Funciona completamente sin conexión, guarda tu progreso solo en tu dispositivo, y no pide ninguna cuenta ni ninguna
 información personal — consulta la [Política de Privacidad](../../privacy/es/) para todos los
 detalles.
 
@@ -17,7 +17,8 @@ obtener una respuesta útil desde el primer mensaje, incluye:
 
 - tu modelo de dispositivo y versión de iOS (**Settings → General → About**)
 - la versión de GeoSweeper, que aparece al final de **Settings → About**
-- en qué pantalla o modo estabas — un país concreto, un nivel, o Infinite Tower
+- en qué pantalla o modo estabas — un país concreto en Normal o en Expert, el modo Classic, o
+  Infinite Tower
 - qué esperabas que ocurriera, y qué ocurrió en su lugar
 
 ## Preguntas frecuentes
@@ -25,8 +26,11 @@ obtener una respuesta útil desde el primer mensaje, incluye:
 ### Qué incluye
 
 GeoSweeper tiene tres mundos. **Globe** son 204 países, cada uno un tablero de Buscaminas
-recortado con el contorno real de ese país, agrupados en cuatro niveles según su tamaño:
-**Beginner**, **Intermediate**, **Expert** y **Mega**. **Classic** es un segundo mundo:
+recortado con el contorno real de ese país, jugados en uno de dos mapas entre los que cambias
+en la parte superior de la pantalla: **Normal**, donde todos los países tienen la misma
+proporción baja de minas y ningún tablero exige nunca adivinar, y **Expert**, donde los
+países se agrupan en cuatro niveles según su tamaño: **Beginner**, **Intermediate**,
+**Expert** y **Mega**. **Classic** es un segundo mundo:
 Buscaminas libre en un tablero rectangular sencillo, donde eliges tú mismo el tamaño del
 tablero y una de cinco dificultades, de **Easy** a **Insane**, con un **History** de tus
 partidas terminadas. **Infinite Tower** es un tercer mundo, independiente: una subida
@@ -34,8 +38,8 @@ interminable, una fila a la vez, sin mapa. Settings incluye el tema
 del tablero (**Country themes**, **Classic**, o **Neon**), el estilo del mapa (**Globe** o
 **Flat**), el efecto de explosión (**Shockwave**, **Embers**, o **Chain**), el sonido de
 impacto, el sonido y los hápticos, y tu idioma de visualización. **Your Record** muestra
-victorias, derrotas, porcentaje de victorias y mejores tiempos, por nivel y por país.
-**Countries** te permite explorar y buscar cada país, filtrado por completados o pendientes.
+victorias, derrotas, porcentaje de victorias y mejores tiempos del mapa en el que estás — por
+país, y en Expert también por nivel. **Countries** te permite explorar y buscar cada país, filtrado por completados o pendientes.
 
 ### Dispositivos y orientaciones
 
@@ -45,18 +49,19 @@ horizontal.
 ### ¿Cuánto cuesta?
 
 Cada uno de los tres mundos tiene su propia prueba gratuita. Los primeros 10 países que
-juegas, de cualquier nivel incluido **Beginner**, son gratis — y una vez que has jugado un
-país queda disponible para siempre, incluso después de agotar esa prueba. El modo **Classic**
-te da 10 partidas gratuitas de la misma forma. Las primeras 10 filas de Infinite Tower también
+juegas, en cualquiera de los dos mapas y de cualquier nivel incluido **Beginner**, son gratis
+— y una vez que has jugado un país queda disponible para siempre, en ambos mapas, incluso
+después de agotar esa prueba. Jugar el mismo país en Normal y en Expert cuenta una sola vez.
+El modo **Classic** te da 10 partidas gratuitas de la misma forma. Las primeras 10 filas de Infinite Tower también
 son gratis. Todo lo que va más allá de esos puntos es una compra independiente y de pago
 único — nada en GeoSweeper se renueva ni se cobra automáticamente, y nada que no hayas
 comprado se cobra jamás sin una confirmación de compra de Apple primero.
 
 ### Desbloquear el resto del mapa
 
-**All Countries** es una única compra de pago único que desbloquea de forma permanente los
-niveles **Intermediate**, **Expert** y **Mega** para todos los países. No se renueva y no es
-una suscripción — la compras una vez y es tuya.
+**All Countries** es una única compra de pago único que desbloquea de forma permanente todos
+los países, tanto en el mapa **Normal** como en el mapa **Expert**, una vez agotados tus 10
+países gratuitos. No se renueva y no es una suscripción — la compras una vez y es tuya.
 
 ### Desbloquear el modo Classic
 
@@ -81,8 +86,9 @@ bloqueado, escríbenos con tu dispositivo y qué compra era.
 ### ¿Reinstalar reinicia algo que compré?
 
 No. Las compras están vinculadas a tu cuenta de Apple, no a los archivos locales de la app,
-así que Restore Purchases las recupera en una instalación nueva. Tu registro por país y tu
-progreso de Infinite Tower, en cambio, son locales al dispositivo — reinstalar los borra, igual que borraría cualquier archivo.
+así que Restore Purchases las recupera en una instalación nueva. Tu registro por país en cada
+mapa y tu progreso de Infinite Tower, en cambio, son locales al dispositivo — reinstalar los
+borra, igual que borraría cualquier archivo.
 
 ### Reembolsos
 
@@ -101,14 +107,28 @@ publicidad, ni análisis, ni código de terceros de ningún tipo. Todos los deta
 GeoSweeper lleva una clasificación de edad para público general. No hay chat, ni funciones
 para compartir, ni funciones sociales, ni publicidad en ningún lugar de la app.
 
+### Normal y Expert
+
+El mapa viene en dos dificultades, y el selector de la parte superior del mapa te permite
+pasar de una a otra en cualquier momento. En ambas, el tablero de un país es tan grande como
+la tierra de la que está recortado, así que Rusia sigue siendo un campo enorme y Andorra un
+puñado de casillas. **Normal** da a todos los países la misma proporción baja de minas, de
+modo que solo cambia el tamaño, y todo tablero Normal puede resolverse solo con lógica.
+**Expert** es el mapa tal como se lanzó originalmente: las minas aumentan con el nivel del
+país, así que los países más grandes son también los más densamente minados. Cada mapa
+guarda su propio progreso — una victoria en Normal ilumina un país solo en el mapa Normal, y
+tu registro de Expert no se toca. Los jugadores nuevos empiezan en Normal, en un país pequeño
+cercano al suyo; si jugabas antes de que existiera Normal, sigues en Expert hasta que
+cambies.
+
 ### Cómo funcionan las formas de los países y la dificultad
 
 El tablero de cada país se genera a partir de su contorno real — las casillas solo existen
 donde hay tierra, las costas curvan el tablero, y las islas más pequeñas ya aparecen abiertas
 como decoración. El nivel (Beginner, Intermediate, Expert o Mega) lo determina el tamaño del
-país, no tú. Casi todos los tableros se comprueban con un solucionador para que puedan
-resolverse solo con lógica, y tu primer toque siempre cae en terreno seguro — nunca hay una
-mina esperando debajo.
+país, no tú. Todo tablero Normal, y casi todo tablero Expert, se comprueba con un solucionador
+para que pueda resolverse solo con lógica, y tu primer toque siempre cae en terreno seguro —
+nunca hay una mina esperando debajo.
 
 ### Cómo funciona el modo Classic
 
@@ -148,8 +168,9 @@ teléfono después no moverá GeoSweeper de debajo de ti.
 
 ### Reinstalar y pérdida de datos
 
-Eliminar GeoSweeper elimina tus ajustes, tu registro por país, tu historial del modo Classic
-y tu progreso de Infinite Tower de ese dispositivo — no hay ninguna copia en un servidor desde la que restaurarlos después.
+Eliminar GeoSweeper elimina tus ajustes, tu registro por país en ambos mapas, tu historial del
+modo Classic y tu progreso de Infinite Tower de ese dispositivo — no hay ninguna copia en un
+servidor desde la que restaurarlos después.
 Las compras son la excepción: están vinculadas a tu cuenta de Apple y vuelven con **Restore
 Purchases** en cualquier dispositivo con la sesión iniciada en ella, sea una reinstalación o
 no.

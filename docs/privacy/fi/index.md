@@ -2,7 +2,7 @@
 
 **Voimaantulopäivä:** 26.9.2026
 
-**Viimeksi päivitetty:** 4. lokakuuta 2026
+**Viimeksi päivitetty:** 20. lokakuuta 2026
 
 ## Lyhyt versio
 
@@ -18,11 +18,11 @@ Kaikki alla oleva säilyy vain laitteessasi yhdessä kolmesta paikasta: UserDefa
 
 | Mitä | Ensisijainen varastointi | Lähetetäänkö meille automaattisesti? |
 |---|---|---|
-| Näyttöasetukset — tauluteema, neonväri, räjähdystehoste, räjähdysääni, karttaprojektio (maapallo tai tasainen), ääni ja haptiikka päälle/pois | `UserDefaults` | Ei |
+| Näyttöasetukset — tauluteema, neonväri, räjähdystehoste, räjähdysääni, karttaprojektio (maapallo tai tasainen), kartan vaikeustaso (Normal tai Expert), ääni ja haptiikka päälle/pois | `UserDefaults` | Ei |
 | Language, jonka olet valinnut sovelluksen sisällä | `UserDefaults` | Ei |
 | Luokituksen mukainen kirjanpito – päivämäärät, jotka GeoSweeper on pyytänyt iOS:ää näyttämään alkuperäisen luokitustaulukon ja mikä virstanpylväs laukaisi viimeisen | `UserDefaults` | Ei |
 | Ilmaispelilaskurit – kuinka monta kartan 10 ilmaisesta maastasi ja 10 ilmaisesta Classic-pelistäsi olet käyttänyt | `UserDefaults` | Ei |
-| Maakohtainen ennätys – voitot, tappiot, paras aika ja kun avasit sen, jokaisessa maassa, jossa olet pelannut | JSON-tiedosto (`progress.json`) sovelluksen Application Support -kansiossa | Ei |
+| Maakohtainen ennätys – voitot, tappiot, paras aika ja kun avasit sen, jokaisessa maassa, jossa olet pelannut, erikseen kummallekin kartalle | Kaksi JSON-tiedostoa sovelluksen Application Support -kansiossa: `progress.json` Expert-kartalle ja `progress-normal.json` Normal-kartalle | Ei |
 | Classic-tilan historia – kunkin päättyneen Classic-pelin laudan koko, vaikeustaso, miinamäärä, aika ja voitto tai tappio | JSON-tiedosto (`Classic/history.json`) sovelluksen Application Support -kansiossa | Ei |
 | Infinite Tower edistyminen — rivi, jonka olet saavuttanut, tallennettu näkymä ja tyhjentämäsi rivit | Paikallinen SQLite-tietokanta | Ei |
 
@@ -34,11 +34,11 @@ GeoSweeper ei koskaan kysy nimeä, sähköpostiosoitetta, puhelinnumeroa, syntym
 
 ## Kaikki, mitä ei tietoisesti säilynyt
 
-Lauta, jonka keskellä olet – jokainen avaamasi laatta, jokainen asettamasi lippu – säilyy vain muistissa pelatessasi. Tämä pätee kaikissa kolmessa maailmassa: kartalla, Classic-tilassa ja Infinite Tower:ssa. Sulje sovellus kesken pelin ja lauta on poissa. sitä ei koskaan kirjoiteta levylle, eikä siinä ole automaattista tallennusta keskeneräisen levyn jatkamiseksi. Vain *valmis* peli (voitto tai tappio) päivittää edellä kuvatun maakohtaisen ennätyksen tai Classic-historian.
+Lauta, jonka keskellä olet – jokainen avaamasi laatta, jokainen asettamasi lippu – säilyy vain muistissa pelatessasi. Tämä pätee kaikissa kolmessa maailmassa: kartalla (Normal tai Expert), Classic-tilassa ja Infinite Tower:ssa. Sulje sovellus kesken pelin ja lauta on poissa. sitä ei koskaan kirjoiteta levylle, eikä siinä ole automaattista tallennusta keskeneräisen levyn jatkamiseksi. Vain *valmis* peli (voitto tai tappio) päivittää edellä kuvatun maakohtaisen ennätyksen tai Classic-historian.
 
 ## Yksi asia, joka kuulostaa siltä, että se ei ole paikallinen
 
-Kartta avautuu omassa maassasi, kun käynnistät sovelluksen ensimmäisen kerran. Tämä tulee laitteesi **alueasetuksesta** (kieleesi ja alueellesi sidottu maa, jota iOS käyttää näppäimistön ja kalenterin valitsemiseen) – ei GPS:stä, Wi-Fi:stä tai muusta sijainnin seurannasta. GeoSweeper ei pyydä sijaintiin pääsyä eikä voinut lukea koordinaattejasi vaikka haluaisi.
+Kun käynnistät sovelluksen ensimmäisen kerran, kartta avautuu oman maasi lähelle – joko omaan maahasi tai pieneen lähellä olevaan maahan, jotta ensimmäinen lauta on nopea. Tämä tulee laitteesi **alueasetuksesta** (kieleesi ja alueellesi sidottu maa, jota iOS käyttää näppäimistön ja kalenterin valitsemiseen) – ei GPS:stä, Wi-Fi:stä tai muusta sijainnin seurannasta. GeoSweeper ei pyydä sijaintiin pääsyä eikä voinut lukea koordinaattejasi vaikka haluaisi.
 
 ## Luvat
 
@@ -46,10 +46,10 @@ GeoSweeper ei pyydä mitään järjestelmän käyttöoikeuksia. Se ei koskaan ky
 
 ## Ostokset
 
-GeoSweeper on ladattavissa ilmaiseksi, ja jokaisella sen kolmesta maailmasta on oma ilmainen kokeilujaksonsa. Ensimmäiset 10 maatasi kartalla – mikä tahansa taso, mukaan lukien Beginner – ovat ilmaisia, ja kun olet pelannut maata, se pysyy toistettavissa lopullisesti, jopa tämän kokeilujakson jälkeen. Classic-tila antaa sinulle 10 ilmaista peliä samalla tavalla. Infinite Tower on ilmainen riville 10 asti. Näiden pisteiden lisäksi on kolme erillistä ostoa, kaikki kertaluonteisia, ei-kulutustuotteita, jotka tarjotaan Applen StoreKit:n kautta ja jotka Apple käsittelee kokonaan:
+GeoSweeper on ladattavissa ilmaiseksi, ja jokaisella sen kolmesta maailmasta on oma ilmainen kokeilujaksonsa. Ensimmäiset 10 maatasi – kummalla tahansa kartalla, mikä tahansa taso, mukaan lukien Beginner – ovat ilmaisia, ja kun olet pelannut maata, se pysyy toistettavissa lopullisesti, molemmilla kartoilla, jopa tämän kokeilujakson jälkeen. Classic-tila antaa sinulle 10 ilmaista peliä samalla tavalla. Infinite Tower on ilmainen riville 10 asti. Näiden pisteiden lisäksi on kolme erillistä ostoa, kaikki kertaluonteisia, ei-kulutustuotteita, jotka tarjotaan Applen StoreKit:n kautta ja jotka Apple käsittelee kokonaan:
 
-- **All Countries** – kertaluonteinen, ei-kuluva ostos, joka avaa pysyvästi
-  Intermediate-, Expert- ja Mega-tasot kaikissa 204 maassa. Mikään tästä ei uusiudu.
+- **All Countries** – kertaluonteinen, ei-kuluva ostos, joka avaa pysyvästi kaikki 204
+  maata sekä Normal- että Expert-kartalla. Mikään tästä ei uusiudu.
 - **Classic Lifetime** – kertaluonteinen, ei-kuluva ostos, joka avaa pysyvästi
   rajattomat Classic-pelit, kun 10 ilmaista peliäsi on käytetty. Mikään tästä ei uusiudu.
 - **Infinite Tower Lifetime** – kertaluonteinen, ei-kuluva ostos, joka avaa lukituksen pysyvästi
@@ -85,7 +85,7 @@ Tämä vastaa "Data Not Collected (tietoja ei kerätä)" -merkkiä, jonka GeoSwe
 
 ## Säilyttäminen ja poistaminen
 
-Sovelluksen poistaminen poistaa kaikki laitteellesi tallennetut tiedostot – asetukset, maakohtaiset tietueesi, Classic-historian ja Infinite Tower:n edistyminen – välittömästi ja kokonaan, koska meillä ei koskaan ollut palvelinkopiota, jota voisimme säilyttää tai poistaa. Ennen poistamista tehty iCloud-laitteen varmuuskopio saattaa silti sisältää kopion; että varmuuskopiointi on täysin sinun hallinnassasi laitteesi **Settings → nimesi → iCloud → Hallinnoi tilin tallennustilaa** kautta. Tukiviestit säilytetään ja poistetaan erikseen yllä kuvatulla tavalla.
+Sovelluksen poistaminen poistaa kaikki laitteellesi tallennetut tiedostot – asetukset, maakohtaiset tietueesi molemmilla kartoilla, Classic-historian ja Infinite Tower:n edistyminen – välittömästi ja kokonaan, koska meillä ei koskaan ollut palvelinkopiota, jota voisimme säilyttää tai poistaa. Ennen poistamista tehty iCloud-laitteen varmuuskopio saattaa silti sisältää kopion; että varmuuskopiointi on täysin sinun hallinnassasi laitteesi **Settings → nimesi → iCloud → Hallinnoi tilin tallennustilaa** kautta. Tukiviestit säilytetään ja poistetaan erikseen yllä kuvatulla tavalla.
 
 ## Sinun oikeutesi
 

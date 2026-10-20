@@ -1,12 +1,13 @@
 # Support för GeoSweeper
 
-**Senast uppdaterad:** 4 oktober 2026
+**Senast uppdaterad:** 20 oktober 2026
 
 GeoSweeper är klassisk minröjning spelad på brädor skurna till den verkliga formen av 204
-länder, plus två världar till: Classic-läget, fri minröjning på vilken brädstorlek och
-svårighetsgrad som helst, och Infinite Tower, en oändlig klättring. Appen fungerar helt
-offline, sparar dina framsteg enbart på din enhet, och kräver inget konto och ingen personlig
-information — se [Integritetspolicyn](../../privacy/sv/) för alla detaljer.
+länder, på en Normal-karta eller en Expert-karta, plus två världar till: Classic-läget,
+fri minröjning på vilken brädstorlek och svårighetsgrad som helst, och Infinite Tower, en
+oändlig klättring. Appen fungerar helt offline, sparar dina framsteg enbart på din enhet,
+och kräver inget konto och ingen personlig information — se
+[Integritetspolicyn](../../privacy/sv/) för alla detaljer.
 
 <a id="contact"></a>
 ## Kontakt
@@ -16,7 +17,8 @@ användbart svar direkt, inkludera gärna:
 
 - din enhetsmodell och iOS-version (**Settings → Allmänt → Om**)
 - GeoSweeper-versionen, som visas längst ner på **Settings → Om**
-- vilken skärm eller vilket läge du var i — ett specifikt land, en nivå, eller Infinite Tower
+- vilken skärm eller vilket läge du var i — ett specifikt land på Normal eller Expert,
+  Classic-läget eller Infinite Tower
 - vad du förväntade dig skulle hända, och vad som hände istället
 
 ## Vanliga frågor
@@ -24,17 +26,19 @@ användbart svar direkt, inkludera gärna:
 ### Vad ingår
 
 GeoSweeper har tre världar. **Globe** är 204 länder, där varje land är en minröjningsbräde
-skuren till landets verkliga kontur, indelade i fyra storleksbaserade nivåer: **Beginner**,
-**Intermediate**, **Expert** och **Mega**. **Classic** är en andra värld: fri minröjning på
-ett enkelt rektangulärt bräde, där du själv väljer brädstorlek och en av fem svårighetsgrader,
-**Easy** till **Insane**, med en **History** över dina avslutade spel. **Infinite Tower** är
-en tredje, separat värld: en oändlig klättring, en rad i taget, utan karta. Settings omfattar
-brädtema (**Country
-themes**, **Classic** eller **Neon**), kartstil (**Globe** eller **Flat**), explosionseffekt
-(**Shockwave**, **Embers** eller **Chain**), smällljud, ljud och haptik, samt ditt
-visningsspråk. **Your Record** visar vinster, förluster, vinstandel och bästa tider, per
-nivå och per land. **Countries** låter dig bläddra bland och söka i varje land, filtrerat
-efter avklarat eller kvarvarande.
+skuren till landets verkliga kontur, spelade på en av två kartor som du växlar mellan
+högst upp på skärmen: **Normal**, där varje land har samma låga andel minor och inget
+bräde någonsin kräver en gissning, och **Expert**, där länderna är indelade i fyra
+storleksbaserade nivåer: **Beginner**, **Intermediate**, **Expert** och **Mega**.
+**Classic** är en andra värld: fri minröjning på ett enkelt rektangulärt bräde, där du
+själv väljer brädstorlek och en av fem svårighetsgrader, **Easy** till **Insane**, med en
+**History** över dina avslutade spel. **Infinite Tower** är en tredje, separat värld: en
+oändlig klättring, en rad i taget, utan karta. Settings omfattar brädtema (**Country
+themes**, **Classic** eller **Neon**), kartstil (**Globe** eller **Flat**),
+explosionseffekt (**Shockwave**, **Embers** eller **Chain**), smällljud, ljud och haptik,
+samt ditt visningsspråk. **Your Record** visar vinster, förluster, vinstandel och bästa
+tider för kartan du spelar på — per land, och på Expert även per nivå. **Countries** låter
+dig bläddra bland och söka i varje land, filtrerat efter avklarat eller kvarvarande.
 
 ### Enheter och orienteringar
 
@@ -44,18 +48,19 @@ läge.
 ### Vad kostar det?
 
 Var och en av de tre världarna har sin egen gratis provperiod. De första 10 länderna du
-spelar, från vilken nivå som helst inklusive Beginner, är gratis — och när du väl har spelat
-ett land förblir det spelbart för gott, även efter att den provperioden är förbrukad.
-Classic-läget ger dig 10 gratis spel på samma sätt. Infinite Towers första 10 rader är också
-gratis. Allt utöver dessa gränser är ett separat engångsköp — inget i GeoSweeper förnyas
-eller debiteras automatiskt, och ingenting du inte har köpt debiteras någonsin utan en
-köpbekräftelse från Apple först.
+spelar, på vilken av kartorna som helst och från vilken nivå som helst inklusive Beginner,
+är gratis — och när du väl har spelat ett land förblir det spelbart för gott, på båda
+kartorna, även efter att den provperioden är förbrukad. Att spela samma land på Normal och
+på Expert räknas en gång. Classic-läget ger dig 10 gratis spel på samma sätt. Infinite
+Towers första 10 rader är också gratis. Allt utöver dessa gränser är ett separat
+engångsköp — inget i GeoSweeper förnyas eller debiteras automatiskt, och ingenting du inte
+har köpt debiteras någonsin utan en köpbekräftelse från Apple först.
 
 ### Lås upp resten av kartan
 
-**All Countries** är ett enda engångsköp som permanent låser upp nivåerna Intermediate,
-Expert och Mega för varje land. Det förnyas inte och är ingen prenumeration — du köper det
-en gång och det är ditt.
+**All Countries** är ett enda engångsköp som permanent låser upp varje land, på både
+Normal- och Expert-kartan, när dina 10 gratis länder är förbrukade. Det förnyas inte och
+är ingen prenumeration — du köper det en gång och det är ditt.
 
 ### Lås upp Classic-läget
 
@@ -79,9 +84,9 @@ låst efteråt, skriv till oss med din enhet och vilket köp det gällde.
 ### Nollställer en ominstallation det jag köpt?
 
 Nej. Köp är kopplade till ditt Apple-konto, inte till appens lokala filer, så Restore
-Purchases hämtar tillbaka dem vid en ny installation. Ditt rekord per land och dina Infinite
-Tower-framsteg är däremot lokala på enheten — en ominstallation rensar dem, precis som att
-radera vilken fil som helst skulle göra.
+Purchases hämtar tillbaka dem vid en ny installation. Ditt rekord per land på varje karta
+och dina Infinite Tower-framsteg är däremot lokala på enheten — en ominstallation rensar
+dem, precis som att radera vilken fil som helst skulle göra.
 
 ### Återbetalningar
 
@@ -100,13 +105,26 @@ finns i [Integritetspolicyn](../../privacy/sv/).
 GeoSweeper har en åldersgräns för en allmän publik. Det finns ingen chatt, ingen delning,
 ingen social funktion och ingen reklam någonstans i appen.
 
+### Normal och Expert
+
+Kartan finns i två svårighetsgrader, och reglaget högst upp på kartan växlar mellan dem
+när som helst. På båda är ett lands bräde lika stort som landet det är skuret ur, så
+Ryssland är fortfarande ett vidsträckt fält och Andorra en handfull rutor. **Normal** ger
+varje land samma låga andel minor, så att bara storleken ändras, och varje Normal-bräde
+kan klaras med enbart logik. **Expert** är kartan som den först lanserades: minorna ökar
+med landets nivå, så de största länderna är också de tätast minerade. Varje karta har sina
+egna framsteg — en vinst på Normal tänder ett land enbart på Normal-kartan, och ditt
+Expert-rekord påverkas inte. Nya spelare börjar på Normal, på ett litet land nära sitt
+eget; om du spelade innan Normal fanns stannar du på Expert tills du byter.
+
 ### Så fungerar landformer och svårighetsgrad
 
 Varje lands bräde genereras från landets verkliga kontur — rutor finns bara där landmassan
 gör det, kustlinjer böjer brädet, och de minsta öarna kommer redan öppna som dekoration.
 Nivån (Beginner, Intermediate, Expert eller Mega) bestäms av landets storlek, inte av dig.
-Nästan varje bräde kontrolleras av en lösare så att det kan klaras med enbart logik, och
-ditt första tryck öppnar alltid säker mark — en mina väntar aldrig under det.
+Varje Normal-bräde, och nästan varje Expert-bräde, kontrolleras av en lösare så att det
+kan klaras med enbart logik, och ditt första tryck öppnar alltid säker mark — en mina
+väntar aldrig under det.
 
 ### Så fungerar Classic-läget
 
@@ -143,11 +161,11 @@ medvetet separat från enhetens systemspråk: när du väl har valt ett språk f
 
 ### Ominstallation och dataförlust
 
-Att radera GeoSweeper raderar dina inställningar, ditt rekord per land, din
-Classic-lägeshistorik och dina Infinite Tower-framsteg från den enheten — det finns ingen
-serverkopia att återställa från efteråt. Köp är undantaget: de är kopplade till ditt Apple-konto och kommer tillbaka med
-**Restore Purchases** på vilken enhet som helst som är inloggad med det, ominstallation
-eller inte.
+Att radera GeoSweeper raderar dina inställningar, ditt rekord per land på båda kartorna,
+din Classic-lägeshistorik och dina Infinite Tower-framsteg från den enheten — det finns
+ingen serverkopia att återställa från efteråt. Köp är undantaget: de är kopplade till ditt
+Apple-konto och kommer tillbaka med **Restore Purchases** på vilken enhet som helst som är
+inloggad med det, ominstallation eller inte.
 
 ## Buggar och funktionsförslag
 

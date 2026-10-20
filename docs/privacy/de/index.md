@@ -2,7 +2,7 @@
 
 **Datum des Inkrafttretens:** 26. September 2026
 
-**Letzte Aktualisierung:** 4. Oktober 2026
+**Letzte Aktualisierung:** 20. Oktober 2026
 
 ## Die Kurzversion
 
@@ -18,11 +18,11 @@ Alles unten befindet sich nur auf Ihrem Gerät, an einem von drei Orten: „User
 
 | Was | Primärspeicher | Automatisch an uns gesendet? |
 |---|---|---|
-| Display settings — board theme, neon color, explosion effect, blast sound, map projection (globe or flat), sound and haptics on/off | `UserDefaults` | Nein |
+| Anzeigeeinstellungen – Brettdesign, Neonfarbe, Explosionseffekt, Explosionsgeräusch, Kartenprojektion (Globus oder flach), Kartenschwierigkeit (Normal oder Expert), Ton und Haptik ein/aus | `UserDefaults` | Nein |
 | Language, das Sie in der App ausgewählt haben | `UserDefaults` | Nein |
 | Verwaltung der Bewertungsanfrage – die Daten, an denen GeoSweeper iOS gebeten hat, die native Bewertungsabfrage anzuzeigen, und welcher Meilenstein die letzte ausgelöst hat | `UserDefaults` | Nein |
 | Zähler für Gratisspiele – wie viele Ihrer 10 kostenlosen Kartenländer und Ihrer 10 kostenlosen **Classic**-Spiele Sie verbraucht haben | `UserDefaults` | Nein |
-| Rekord pro Land – Siege, Niederlagen, Bestzeit und wann Sie ihn freigeschaltet haben, für jedes Land, in dem Sie gespielt haben | A JSON file (`progress.json`) in the app's Application Support folder | Nein |
+| Rekord pro Land – Siege, Niederlagen, Bestzeit und wann Sie ihn freigeschaltet haben, für jedes Land, in dem Sie gespielt haben, getrennt für jede Karte geführt | Zwei JSON-Dateien im Application Support-Ordner der App: `progress.json` für Expert und `progress-normal.json` für Normal | Nein |
 | **Classic**-Verlauf – die Brettgröße, der Schwierigkeitsgrad, die Anzahl der Minen, die Zeit und Sieg oder Niederlage jedes abgeschlossenen Classic-Spiels | Eine JSON-Datei (`Classic/history.json`) im Application Support-Ordner der App | Nein |
 | Infinite Tower Fortschritt – die Zeile, die Sie erreicht haben, Ihr gespeichertes Ansichtsfenster und welche Zeilen Sie gelöscht haben | Eine lokale SQLite-Datenbank | Nein |
 
@@ -34,11 +34,11 @@ GeoSweeper fragt niemals nach einem Namen, einer E-Mail-Adresse, einer Telefonnu
 
 ## Alles wurde absichtlich nicht beharrt
 
-Das Spielfeld, auf dem Sie sich befinden – jedes geöffnete Plättchen, jede platzierte Flagge – wird nur im Arbeitsspeicher gehalten, während Sie spielen. Das gilt in allen drei Welten: der Karte, dem **Classic**-Modus und **Infinite Tower**. Wenn Sie die App mitten im Spiel schließen, ist das Spielbrett verschwunden. Es wird nie auf die Festplatte geschrieben und es gibt keine automatische Speicherung, um ein unvollendetes Board fortzusetzen. Nur ein *abgeschlossenes* Spiel (ein Sieg oder eine Niederlage) aktualisiert den oben beschriebenen Länderrekord oder den Classic-Verlauf.
+Das Spielfeld, auf dem Sie sich befinden – jedes geöffnete Plättchen, jede platzierte Flagge – wird nur im Arbeitsspeicher gehalten, während Sie spielen. Das gilt in allen drei Welten: der Karte (Normal oder Expert), dem **Classic**-Modus und **Infinite Tower**. Wenn Sie die App mitten im Spiel schließen, ist das Spielbrett verschwunden. Es wird nie auf die Festplatte geschrieben und es gibt keine automatische Speicherung, um ein unvollendetes Board fortzusetzen. Nur ein *abgeschlossenes* Spiel (ein Sieg oder eine Niederlage) aktualisiert den oben beschriebenen Länderrekord oder den Classic-Verlauf.
 
 ## Das Einzige, was sich anhört, als wäre es nicht lokal
 
-Beim ersten Start der App wird die Karte für Ihr eigenes Land geöffnet. Dies kommt von der **Regionseinstellung** Ihres Geräts (das Land, das an Ihre Sprache und Ihr Gebietsschema gebunden ist, dasselbe, das iOS verwendet, um eine Tastatur und einen Kalender auszuwählen) – nicht von GPS, WLAN oder einer anderen Form der Standortverfolgung. GeoSweeper fordert keinen Standortzugriff an und könnte Ihre Koordinaten selbst dann nicht auslesen, wenn es wollte.
+Beim ersten Start der App öffnet sich die Karte in der Nähe Ihres eigenen Landes – auf diesem oder auf einem kleinen Land in der Nähe, damit das erste Spielfeld schnell geht. Dies kommt von der **Regionseinstellung** Ihres Geräts (das Land, das an Ihre Sprache und Ihr Gebietsschema gebunden ist, dasselbe, das iOS verwendet, um eine Tastatur und einen Kalender auszuwählen) – nicht von GPS, WLAN oder einer anderen Form der Standortverfolgung. GeoSweeper fordert keinen Standortzugriff an und könnte Ihre Koordinaten selbst dann nicht auslesen, wenn es wollte.
 
 ## Berechtigungen
 
@@ -46,9 +46,9 @@ GeoSweeper fordert überhaupt keine Systemberechtigungen an. Es wird niemals nac
 
 ## Einkäufe
 
-GeoSweeper kann kostenlos heruntergeladen werden, und jede seiner drei Welten hat ihre eigene kostenlose Testversion. Ihre ersten 10 Länder auf der Karte – jede Stufe, einschließlich Beginner – können kostenlos gespielt werden, und sobald Sie ein Land gespielt haben, bleibt es dauerhaft wiederspielbar, auch nach Ablauf dieser Testversion. Der **Classic**-Modus gibt Ihnen auf dieselbe Weise 10 kostenlose Spiele. Infinite Tower ist bis Zeile 10 kostenlos. Über diese Punkte hinaus gibt es drei unabhängige Käufe, alle einmalig, nicht verbrauchbar, über Apples StoreKit angeboten und vollständig von Apple abgewickelt:
+GeoSweeper kann kostenlos heruntergeladen werden, und jede seiner drei Welten hat ihre eigene kostenlose Testversion. Ihre ersten 10 Länder – auf einer der beiden Karten, jede Stufe, einschließlich Beginner – können kostenlos gespielt werden, und sobald Sie ein Land gespielt haben, bleibt es dauerhaft wiederspielbar, auf beiden Karten, auch nach Ablauf dieser Testversion. Der **Classic**-Modus gibt Ihnen auf dieselbe Weise 10 kostenlose Spiele. Infinite Tower ist bis Zeile 10 kostenlos. Über diese Punkte hinaus gibt es drei unabhängige Käufe, alle einmalig, nicht verbrauchbar, über Apples StoreKit angeboten und vollständig von Apple abgewickelt:
 
-- **All Countries** – ein einmaliger, nicht verbrauchbarer Kauf, der die Stufen Intermediate, Expert und Mega in allen 204 Ländern dauerhaft freischaltet. Daran ändert sich nichts.
+- **All Countries** – ein einmaliger, nicht verbrauchbarer Kauf, der alle 204 Länder sowohl auf der Normal- als auch auf der Expert-Karte dauerhaft freischaltet. Daran ändert sich nichts.
 - **Classic Lifetime** – ein einmaliger, nicht verbrauchbarer Kauf, der unbegrenzte Classic-Spiele dauerhaft freischaltet, sobald Ihre 10 kostenlosen aufgebraucht sind. Daran ändert sich nichts.
 - **Infinite Tower Lifetime** – ein einmaliger, nicht verbrauchbarer Kauf, der das Weiterklettern über Zeile 10 hinaus dauerhaft freischaltet. Auch das wird nicht verlängert, und GeoSweeper bietet keinerlei Abonnement an.
 
@@ -82,7 +82,7 @@ Dies entspricht dem Etikett „Data Not Collected (keine Daten erfasst)“, das 
 
 ## Aufbewahrung und Löschung
 
-Durch das Löschen der App werden alle auf Ihrem Gerät gespeicherten Dateien – Einstellungen, Ihr länderspezifischer Datensatz, Ihr Classic-Verlauf und Ihr Infinite Tower-Fortschritt – sofort und vollständig gelöscht, da es nie eine Serverkopie gab, die wir behalten oder löschen konnten. An iCloud device backup made before deletion may still contain a copy; Dieses Backup unterliegt vollständig Ihrer Kontrolle über **Settings → Ihr Name → iCloud → Kontospeicher verwalten** auf Ihrem Gerät. Support-E-Mails werden wie oben beschrieben separat aufbewahrt und gelöscht.
+Durch das Löschen der App werden alle auf Ihrem Gerät gespeicherten Dateien – Einstellungen, Ihr länderspezifischer Datensatz auf beiden Karten, Ihr Classic-Verlauf und Ihr Infinite Tower-Fortschritt – sofort und vollständig gelöscht, da es nie eine Serverkopie gab, die wir behalten oder löschen konnten. An iCloud device backup made before deletion may still contain a copy; Dieses Backup unterliegt vollständig Ihrer Kontrolle über **Settings → Ihr Name → iCloud → Kontospeicher verwalten** auf Ihrem Gerät. Support-E-Mails werden wie oben beschrieben separat aufbewahrt und gelöscht.
 
 ## Ihre Rechte
 

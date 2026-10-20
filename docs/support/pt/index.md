@@ -1,8 +1,8 @@
 # Suporte do GeoSweeper
 
-**Última atualização:** 4 de outubro de 2026
+**Última atualização:** 20 de outubro de 2026
 
-O GeoSweeper é o clássico Campo Minado jogado em tabuleiros recortados na forma real de 204 países, mais dois outros mundos: o modo **Classic**, Campo Minado livre em qualquer tamanho de tabuleiro e dificuldade, e a **Infinite Tower**, uma escalada infinita. Ele funciona totalmente offline, mantém seu progresso apenas no seu dispositivo, e não pede conta nem informações pessoais — veja a [Política de Privacidade](../../privacy/pt/) para todos os detalhes.
+O GeoSweeper é o clássico Campo Minado jogado em tabuleiros recortados na forma real de 204 países, em um mapa **Normal** ou em um **Expert**, mais dois outros mundos: o modo **Classic**, Campo Minado livre em qualquer tamanho de tabuleiro e dificuldade, e a **Infinite Tower**, uma escalada infinita. Ele funciona totalmente offline, mantém seu progresso apenas no seu dispositivo, e não pede conta nem informações pessoais — veja a [Política de Privacidade](../../privacy/pt/) para todos os detalhes.
 
 <a id="contact"></a>
 ## Contato
@@ -11,14 +11,14 @@ Escreva para **ivnsjdev@gmail.com** e responderemos em 2 a 3 dias úteis. Para c
 
 - o modelo do seu dispositivo e a versão do iOS (**Ajustes → Geral → Sobre**)
 - a versão do GeoSweeper, mostrada na parte de baixo de **Settings → About**
-- em qual tela ou modo você estava — um país específico, um nível, ou a Infinite Tower
+- em qual tela ou modo você estava — um país específico no Normal ou no Expert, o modo Classic, ou a Infinite Tower
 - o que você esperava que acontecesse, e o que aconteceu no lugar disso
 
 ## Perguntas frequentes
 
 ### O que está incluído
 
-O GeoSweeper tem três mundos. O **Globe** tem 204 países, cada um um tabuleiro de Campo Minado recortado no contorno real daquele país, agrupados em quatro níveis por tamanho: **Beginner**, **Intermediate**, **Expert** e **Mega**. O **Classic** é um segundo mundo: Campo Minado livre em um tabuleiro retangular simples, onde você mesmo escolhe o tamanho do tabuleiro e uma de cinco dificuldades, de **Easy** a **Insane**, com um **History** dos seus jogos concluídos. A **Infinite Tower** é um terceiro mundo, separado: uma escalada infinita, uma fileira de cada vez, sem mapa. O Settings cobre o tema do tabuleiro (**Country themes**, **Classic** ou **Neon**), o estilo do mapa (**Globe** ou **Flat**), o efeito de explosão (**Shockwave**, **Embers** ou **Chain**), o som de explosão, som e resposta tátil, e seu idioma de exibição. O **Your Record** mostra vitórias, derrotas, taxa de vitórias e melhores tempos, por nível e por país. O **Countries** permite navegar e buscar qualquer país, filtrando por concluídos ou restantes.
+O GeoSweeper tem três mundos. O **Globe** tem 204 países, cada um um tabuleiro de Campo Minado recortado no contorno real daquele país, jogados em um de dois mapas que você alterna no topo da tela: **Normal**, em que todo país tem a mesma proporção baixa de minas e nenhum tabuleiro exige chute, e **Expert**, em que os países são agrupados em quatro níveis por tamanho: **Beginner**, **Intermediate**, **Expert** e **Mega**. O **Classic** é um segundo mundo: Campo Minado livre em um tabuleiro retangular simples, onde você mesmo escolhe o tamanho do tabuleiro e uma de cinco dificuldades, de **Easy** a **Insane**, com um **History** dos seus jogos concluídos. A **Infinite Tower** é um terceiro mundo, separado: uma escalada infinita, uma fileira de cada vez, sem mapa. O Settings cobre o tema do tabuleiro (**Country themes**, **Classic** ou **Neon**), o estilo do mapa (**Globe** ou **Flat**), o efeito de explosão (**Shockwave**, **Embers** ou **Chain**), o som de explosão, som e resposta tátil, e seu idioma de exibição. O **Your Record** mostra vitórias, derrotas, taxa de vitórias e melhores tempos do mapa em que você está — por país e, no Expert, também por nível. O **Countries** permite navegar e buscar qualquer país, filtrando por concluídos ou restantes.
 
 ### Dispositivos e orientações
 
@@ -26,11 +26,11 @@ O GeoSweeper precisa do iOS 17 ou mais recente e roda em iPhone e iPad, em retra
 
 ### Quanto custa?
 
-Cada um dos três mundos tem seu próprio período de teste gratuito. Os primeiros 10 países que você joga, de qualquer nível incluindo Beginner, são gratuitos — e depois que você joga um país, ele permanece jogável para sempre, mesmo depois que esse teste acabar. O modo **Classic** dá a você 10 jogos gratuitos da mesma forma. As primeiras 10 fileiras da Infinite Tower também são gratuitas. Tudo além desses pontos é uma compra única separada — nada no GeoSweeper renova ou cobra automaticamente, e nada que você não comprou é cobrado sem uma confirmação de compra da Apple primeiro.
+Cada um dos três mundos tem seu próprio período de teste gratuito. Os primeiros 10 países que você joga, em qualquer um dos dois mapas e de qualquer nível incluindo Beginner, são gratuitos — e depois que você joga um país, ele permanece jogável para sempre, nos dois mapas, mesmo depois que esse teste acabar. Jogar o mesmo país no Normal e no Expert conta uma vez só. O modo **Classic** dá a você 10 jogos gratuitos da mesma forma. As primeiras 10 fileiras da Infinite Tower também são gratuitas. Tudo além desses pontos é uma compra única separada — nada no GeoSweeper renova ou cobra automaticamente, e nada que você não comprou é cobrado sem uma confirmação de compra da Apple primeiro.
 
 ### Desbloqueando o resto do mapa
 
-O **All Countries** é uma única compra única que desbloqueia permanentemente os níveis Intermediate, Expert e Mega para todos os países. Não renova e não é uma assinatura — você compra uma vez e é seu.
+O **All Countries** é uma única compra única que desbloqueia permanentemente todos os países, tanto no mapa **Normal** quanto no mapa **Expert**, depois que seus 10 países gratuitos acabarem. Não renova e não é uma assinatura — você compra uma vez e é seu.
 
 ### Desbloqueando o modo Classic
 
@@ -46,7 +46,7 @@ Toque em **Restore Purchases** no Settings. Isso reverifica o que sua Apple Acco
 
 ### Reinstalar reseta algo que comprei?
 
-Não. As compras estão vinculadas à sua Apple Account, não aos arquivos locais do app, então o Restore Purchases as traz de volta em uma instalação nova. Já o seu recorde por país e o progresso da Infinite Tower são locais ao dispositivo — reinstalar apaga isso, do mesmo jeito que apagar qualquer arquivo apagaria.
+Não. As compras estão vinculadas à sua Apple Account, não aos arquivos locais do app, então o Restore Purchases as traz de volta em uma instalação nova. Já o seu recorde por país em cada mapa e o seu progresso na Infinite Tower são locais ao dispositivo — reinstalar apaga isso, do mesmo jeito que apagar qualquer arquivo apagaria.
 
 ### Reembolsos
 
@@ -60,9 +60,13 @@ O GeoSweeper armazena suas configurações e progresso apenas no seu dispositivo
 
 O GeoSweeper tem uma classificação etária para o público em geral. Não há chat, compartilhamento, recurso social nem publicidade em nenhum lugar do app.
 
+### Normal e Expert
+
+O mapa vem em duas dificuldades, e o seletor no topo do mapa alterna entre elas a qualquer momento. Nas duas, o tabuleiro de um país é tão grande quanto o território de onde ele é recortado, então a Rússia continua sendo um campo enorme e Andorra, um punhado de casas. O **Normal** dá a todo país a mesma proporção baixa de minas, de modo que só o tamanho muda, e todo tabuleiro do Normal pode ser resolvido só com lógica. O **Expert** é o mapa como foi lançado originalmente: as minas aumentam com o nível do país, então os maiores países também são os mais densamente minados. Cada mapa guarda seu próprio progresso — uma vitória no Normal acende um país só no mapa Normal, e seu recorde no Expert não é alterado. Novos jogadores começam no Normal, em um país pequeno perto do seu; se você jogava antes de o Normal existir, continua no Expert até trocar.
+
 ### Como funcionam os contornos dos países e a dificuldade
 
-O tabuleiro de cada país é gerado a partir do seu contorno real — as casas só existem onde há terra, as linhas costeiras moldam o tabuleiro, e as menores ilhas já vêm abertas, como cenário. O nível (Beginner, Intermediate, Expert ou Mega) é definido pelo tamanho do país, não escolhido por você. Quase todo tabuleiro é verificado por um solucionador para que possa ser resolvido só com lógica, e seu primeiro toque sempre cai em terreno seguro — uma mina nunca está esperando embaixo dele.
+O tabuleiro de cada país é gerado a partir do seu contorno real — as casas só existem onde há terra, as linhas costeiras moldam o tabuleiro, e as menores ilhas já vêm abertas, como cenário. O nível (Beginner, Intermediate, Expert ou Mega) é definido pelo tamanho do país, não escolhido por você. Todo tabuleiro do Normal, e quase todo tabuleiro do Expert, é verificado por um solucionador para que possa ser resolvido só com lógica, e seu primeiro toque sempre cai em terreno seguro — uma mina nunca está esperando embaixo dele.
 
 ### Como o modo Classic funciona
 
@@ -82,7 +86,7 @@ Som e resposta tátil têm cada um seu próprio interruptor no Settings, indepen
 
 ### Reinstalar e perda de dados
 
-Apagar o GeoSweeper apaga suas configurações, seu recorde por país, seu histórico do modo Classic e seu progresso na Infinite Tower daquele dispositivo — não há cópia em servidor para restaurar depois disso. As compras são a exceção: estão vinculadas à sua Apple Account e voltam com o **Restore Purchases** em qualquer dispositivo conectado a ela, reinstalação ou não.
+Apagar o GeoSweeper apaga suas configurações, seu recorde por país nos dois mapas, seu histórico do modo Classic e seu progresso na Infinite Tower daquele dispositivo — não há cópia em servidor para restaurar depois disso. As compras são a exceção: estão vinculadas à sua Apple Account e voltam com o **Restore Purchases** em qualquer dispositivo conectado a ela, reinstalação ou não.
 
 ## Bugs e pedidos de recursos
 

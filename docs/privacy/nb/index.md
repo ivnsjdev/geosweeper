@@ -2,7 +2,7 @@
 
 **Gjelder fra:** 26. september 2026
 
-**Sist oppdatert:** 4. oktober 2026
+**Sist oppdatert:** 20. oktober 2026
 
 ## Kortversjonen
 
@@ -27,11 +27,11 @@ SQLite-database.
 
 | Hva | Primær lagring | Sendes automatisk til oss? |
 |---|---|---|
-| Visningsinnstillinger — bretttema, nyonfarge, eksplosjonseffekt, smellyd, kartprojeksjon (Globe eller Flat), lyd og haptikk på/av | `UserDefaults` | Nei |
+| Visningsinnstillinger — bretttema, nyonfarge, eksplosjonseffekt, smellyd, kartprojeksjon (Globe eller Flat), kartvanskelighetsgrad (Normal eller Expert), lyd og haptikk på/av | `UserDefaults` | Nei |
 | Språk du har valgt i appen | `UserDefaults` | Nei |
 | Bokføring av vurderingspåminnelser — datoene GeoSweeper har bedt iOS vise den innebygde vurderingsboksen, og hvilken milepæl som utløste den siste | `UserDefaults` | Nei |
 | Tellere for gratisspill — hvor mange av dine 10 gratis kartland og 10 gratis Classic-spill du har brukt | `UserDefaults` | Nei |
-| Rekord per land — seire, tap, beste tid, og når du låste det opp, for hvert land du har spilt | En JSON-fil (`progress.json`) i appens Application Support-mappe | Nei |
+| Rekord per land — seire, tap, beste tid, og når du låste det opp, for hvert land du har spilt, lagret separat for hvert kart | To JSON-filer i appens Application Support-mappe: `progress.json` for Expert og `progress-normal.json` for Normal | Nei |
 | Classic-modushistorikk — brettstørrelsen, vanskelighetsgraden, mineantallet, tiden, og seier-eller-tap for hvert fullført Classic-spill | En JSON-fil (`Classic/history.json`) i appens Application Support-mappe | Nei |
 | Infinite Tower-fremgang — raden du har nådd, din lagrede visning, og hvilke rader du har klart | En lokal SQLite-database | Nei |
 
@@ -51,16 +51,17 @@ og det starter på nytt der, fordi det ikke finnes noen serverkopi noe sted å s
 
 ## Ting som bevisst ikke lagres
 
-Brettet du holder på med — hver rute du har åpnet, hvert flagg du har plassert — finnes bare
-i minnet mens du spiller. Dette gjelder i alle tre verdener: kartet, Classic-modus og
-Infinite Tower. Lukk appen midt i et spill, og det brettet er borte; det skrives aldri til
-disk, og det finnes ingen autolagringsfunksjon å gjenoppta et ufullført brett fra. Bare et
-*avsluttet* spill (en seier eller et tap) oppdaterer rekorden per land eller
-Classic-historikken som er beskrevet ovenfor.
+Brettet du holder på med — hver rute du har åpnet, hvert flagg du har plassert — finnes
+bare i minnet mens du spiller. Dette gjelder i alle tre verdener: kartet (Normal eller
+Expert), Classic-modus og Infinite Tower. Lukk appen midt i et spill, og det brettet er
+borte; det skrives aldri til disk, og det finnes ingen autolagringsfunksjon å gjenoppta et
+ufullført brett fra. Bare et *avsluttet* spill (en seier eller et tap) oppdaterer rekorden
+per land eller Classic-historikken som er beskrevet ovenfor.
 
 ## Det ene som høres ut som det ikke er lokalt
 
-Kartet åpner på ditt eget land første gang du starter appen. Dette kommer fra enhetens
+Første gang du starter appen, åpner kartet nær ditt eget land — på det, eller på et lite
+land i nærheten, slik at det første brettet går raskt. Dette kommer fra enhetens
 **regioninnstilling** (landet knyttet til språket og lokaliteten din, den samme som iOS
 bruker til å velge tastatur og kalender) — ikke fra GPS, Wi-Fi eller noen annen form for
 posisjonssporing. GeoSweeper ber ikke om posisjonstilgang og kunne ikke lest koordinatene
@@ -76,15 +77,15 @@ nøyaktig med appens `Info.plist`: det finnes ikke en eneste bruksbeskrivelse i 
 ## Kjøp
 
 GeoSweeper er gratis å laste ned, og hver av dens tre verdener har sin egen gratis
-prøveperiode. De første 10 landene dine på kartet — hvilket nivå som helst, Beginner
-inkludert — er gratis å spille, og når du først har spilt et land, forblir det spillbart for
-godt, selv etter at den prøveperioden er brukt opp. Classic-modus gir deg 10 gratis spill på
-samme måte. Infinite Tower er gratis opp til rad 10. Utover disse punktene finnes det tre
-uavhengige kjøp, alle engangskjøp, ikke-forbrukbare, og tilbys gjennom Apples StoreKit og
-behandles utelukkende av Apple:
+prøveperiode. De første 10 landene dine — på hvilket som helst av de to kartene, hvilket
+nivå som helst, Beginner inkludert — er gratis å spille, og når du først har spilt et
+land, forblir det spillbart for godt, på begge kartene, selv etter at den prøveperioden er
+brukt opp. Classic-modus gir deg 10 gratis spill på samme måte. Infinite Tower er gratis
+opp til rad 10. Utover disse punktene finnes det tre uavhengige kjøp, alle engangskjøp,
+ikke-forbrukbare, og tilbys gjennom Apples StoreKit og behandles utelukkende av Apple:
 
-- **All Countries** — et engangskjøp, ikke-forbrukbart, som permanent låser opp
-  Intermediate-, Expert- og Mega-nivåene for alle 204 land. Ingenting av dette fornyes.
+- **All Countries** — et engangskjøp, ikke-forbrukbart, som permanent låser opp alle 204
+  land på både Normal- og Expert-kartet. Ingenting av dette fornyes.
 - **Classic Lifetime** — et engangskjøp, ikke-forbrukbart, som permanent låser opp
   ubegrensede Classic-spill når dine 10 gratis er brukt opp. Ingenting av dette fornyes.
 - **Infinite Tower Lifetime** — et engangskjøp, ikke-forbrukbart, som permanent låser opp
@@ -143,12 +144,13 @@ App Store.
 
 ## Oppbevaring og sletting
 
-Å slette appen sletter hver fil den har lagret på enheten din — innstillinger, rekorden din
-per land, Classic-historikken og Infinite Tower-fremgangen din — umiddelbart og fullstendig, fordi det aldri fantes
-en serverkopi for oss å beholde eller slette på vår side. En iCloud-enhetsbackup som ble tatt
-før slettingen, kan fortsatt inneholde en kopi; den sikkerhetskopien er helt under din kontroll
-via **Settings → navnet ditt → iCloud → Administrer kontolagring** på enheten din. Support-
-e-poster oppbevares og slettes separat, som beskrevet ovenfor.
+Å slette appen sletter hver fil den har lagret på enheten din — innstillinger, rekorden
+din per land på begge kartene, Classic-historikken og Infinite Tower-fremgangen din —
+umiddelbart og fullstendig, fordi det aldri fantes en serverkopi for oss å beholde eller
+slette på vår side. En iCloud-enhetsbackup som ble tatt før slettingen, kan fortsatt
+inneholde en kopi; den sikkerhetskopien er helt under din kontroll via **Settings → navnet
+ditt → iCloud → Administrer kontolagring** på enheten din. Support-e-poster oppbevares og
+slettes separat, som beskrevet ovenfor.
 
 ## Dine rettigheter
 

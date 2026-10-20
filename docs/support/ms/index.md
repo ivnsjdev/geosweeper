@@ -1,8 +1,8 @@
 # Sokongan GeoSweeper
 
-**Terakhir dikemas kini:** 4 Oktober 2026
+**Terakhir dikemas kini:** 20 Oktober 2026
 
-GeoSweeper ialah Penyapu ranjau klasik yang dimainkan pada papan yang dipotong mengikut bentuk sebenar 204 negara, ditambah dua lagi dunia: mod Classic, Penyapu Ranjau bebas pada mana-mana saiz papan dan kesukaran, dan Infinite Tower, pendakian tanpa penghujung. Ia dimainkan sepenuhnya di luar talian, mengekalkan kemajuan anda hanya pada peranti anda dan tidak meminta akaun dan tiada maklumat peribadi — lihat [Dasar Privasi](../../privacy/ms/) untuk butiran penuh.
+GeoSweeper ialah Penyapu ranjau klasik yang dimainkan pada papan yang dipotong mengikut bentuk sebenar 204 negara, pada peta Normal atau peta Expert, ditambah dua lagi dunia: mod Classic, Penyapu Ranjau bebas pada mana-mana saiz papan dan kesukaran, dan Infinite Tower, pendakian tanpa penghujung. Ia dimainkan sepenuhnya di luar talian, mengekalkan kemajuan anda hanya pada peranti anda dan tidak meminta akaun dan tiada maklumat peribadi — lihat [Dasar Privasi](../../privacy/ms/) untuk butiran penuh.
 
 <a id="contact"></a>
 ## Hubungi
@@ -11,14 +11,14 @@ Tulis kepada **ivnsjdev@gmail.com** dan kami akan membalas dalam masa 2–3 hari
 
 - model peranti anda dan versi iOS (**Settings → Umum → Perihal**)
 - versi GeoSweeper, ditunjukkan di bahagian bawah **Settings → Perihal**
-- skrin atau mod mana anda berada — negara tertentu, peringkat atau Infinite Tower
+- skrin atau mod mana anda berada — negara tertentu pada Normal atau Expert, mod Classic atau Infinite Tower
 - apa yang anda jangkakan akan berlaku, dan apa yang berlaku sebaliknya
 
 ## Soalan lazim
 
 ### Apa yang disertakan
 
-GeoSweeper mempunyai tiga dunia. **Globe** ialah 204 negara, setiap satu papan Penyapu Ranjau dipotong mengikut garis besar negara itu, dikumpulkan kepada empat peringkat berdasarkan saiz: **Beginner**, **Intermediate**, **Expert** dan **Mega**. **Classic** ialah dunia kedua: Penyapu Ranjau bebas pada papan segi empat tepat biasa, di mana anda memilih sendiri saiz papan dan salah satu daripada lima kesukaran, **Easy** hingga **Insane**, dengan **History** permainan yang telah anda selesaikan. **Infinite Tower** ialah dunia ketiga yang berasingan: pendakian yang tidak berkesudahan, satu baris pada satu masa, tanpa peta. Dalam Settings, anda boleh memilih tema papan (**Country themes**, **Classic** atau **Neon**), gaya peta (**Globe** atau **Flat**), kesan letupan (**Shockwave**, **Embers** atau **Chain**), bunyi letupan, bunyi dan maklum balas haptik serta bahasa paparan anda. **Your Record** menunjukkan kemenangan, kekalahan, kadar kemenangan dan masa terbaik, mengikut peringkat dan negara. **Countries** membolehkan anda menyemak imbas dan mencari setiap negara, ditapis mengikut lengkap atau yang tinggal.
+GeoSweeper mempunyai tiga dunia. **Globe** ialah 204 negara, setiap satu papan Penyapu Ranjau dipotong mengikut garis besar negara itu, dimainkan pada salah satu daripada dua peta yang boleh anda tukar di bahagian atas skrin: **Normal**, di mana setiap negara mempunyai bahagian lombong ringan yang sama dan tiada papan yang pernah memerlukan tekaan, dan **Expert**, di mana negara-negara dikumpulkan kepada empat peringkat berdasarkan saiz: **Beginner**, **Intermediate**, **Expert** dan **Mega**. **Classic** ialah dunia kedua: Penyapu Ranjau bebas pada papan segi empat tepat biasa, di mana anda memilih sendiri saiz papan dan salah satu daripada lima kesukaran, **Easy** hingga **Insane**, dengan **History** permainan yang telah anda selesaikan. **Infinite Tower** ialah dunia ketiga yang berasingan: pendakian yang tidak berkesudahan, satu baris pada satu masa, tanpa peta. Dalam Settings, anda boleh memilih tema papan (**Country themes**, **Classic** atau **Neon**), gaya peta (**Globe** atau **Flat**), kesan letupan (**Shockwave**, **Embers** atau **Chain**), bunyi letupan, bunyi dan maklum balas haptik serta bahasa paparan anda. **Your Record** menunjukkan kemenangan, kekalahan, kadar kemenangan dan masa terbaik bagi peta yang sedang anda gunakan — mengikut negara, dan pada Expert juga mengikut peringkat. **Countries** membolehkan anda menyemak imbas dan mencari setiap negara, ditapis mengikut lengkap atau yang tinggal.
 
 ### Peranti dan orientasi
 
@@ -26,11 +26,11 @@ GeoSweeper memerlukan iOS 17 atau lebih baru dan berjalan pada iPhone dan iPad, 
 
 ### Berapakah kosnya?
 
-Setiap satu daripada tiga dunia mempunyai percubaan percuma tersendiri. 10 negara pertama yang anda mainkan, daripada mana-mana peringkat termasuk Beginner, adalah percuma — dan sebaik sahaja anda bermain sesebuah negara, negara itu kekal boleh dimainkan semula untuk selama-lamanya, walaupun selepas percubaan itu dibelanjakan. Mod Classic memberi anda 10 permainan percuma dengan cara yang sama. 10 baris pertama Infinite Tower adalah percuma juga. Segala-galanya di luar titik-titik tersebut adalah pembelian sekali sahaja yang berasingan — tiada dalam GeoSweeper yang diperbaharui atau dibilkan secara automatik, dan tiada apa yang anda belum beli pernah dibilkan tanpa pengesahan pembelian daripada Apple terlebih dahulu.
+Setiap satu daripada tiga dunia mempunyai percubaan percuma tersendiri. 10 negara pertama yang anda mainkan, pada mana-mana peta dan daripada mana-mana peringkat termasuk Beginner, adalah percuma — dan sebaik sahaja anda bermain sesebuah negara, negara itu kekal boleh dimainkan semula untuk selama-lamanya, pada kedua-dua peta, walaupun selepas percubaan itu dibelanjakan. Bermain negara yang sama pada Normal dan pada Expert dikira sekali sahaja. Mod Classic memberi anda 10 permainan percuma dengan cara yang sama. 10 baris pertama Infinite Tower adalah percuma juga. Segala-galanya di luar titik-titik tersebut adalah pembelian sekali sahaja yang berasingan — tiada dalam GeoSweeper yang diperbaharui atau dibilkan secara automatik, dan tiada apa yang anda belum beli pernah dibilkan tanpa pengesahan pembelian daripada Apple terlebih dahulu.
 
 ### Membuka kunci seluruh peta
 
-**All Countries** ialah pembelian sekali sahaja yang membuka kunci peringkat Intermediate, Expert dan Mega secara kekal untuk setiap negara. Ia tidak memperbaharui dan bukan langganan — anda membelinya sekali dan ia adalah milik anda.
+**All Countries** ialah pembelian sekali sahaja yang membuka kunci setiap negara secara kekal, pada kedua-dua peta Normal dan peta Expert, sebaik sahaja 10 negara percuma anda dibelanjakan. Ia tidak memperbaharui dan bukan langganan — anda membelinya sekali dan ia adalah milik anda.
 
 ### Membuka kunci mod Classic
 
@@ -46,7 +46,7 @@ Ketik **Restore Purchases** dalam Settings. Ini menyemak semula apa yang Apple A
 
 ### Adakah pemasangan semula menetapkan semula apa-apa yang saya beli?
 
-Tidak. Pembelian terikat pada Apple Account anda, bukan pada fail setempat apl, jadi Restore Purchases membawanya semula pada pemasangan baharu. Rekod setiap negara dan kemajuan Infinite Tower anda, sebaliknya, adalah setempat pada peranti — pemasangan semula memadamnya, dengan cara yang sama memadamkan mana-mana fail.
+Tidak. Pembelian terikat pada Apple Account anda, bukan pada fail setempat apl, jadi Restore Purchases membawanya semula pada pemasangan baharu. Rekod setiap negara anda pada setiap peta dan kemajuan Infinite Tower anda, sebaliknya, adalah setempat pada peranti — pemasangan semula memadamnya, dengan cara yang sama memadamkan mana-mana fail.
 
 ### Bayaran balik
 
@@ -60,9 +60,13 @@ GeoSweeper menyimpan tetapan dan kemajuan anda hanya pada peranti anda. Ia tidak
 
 GeoSweeper membawa penilaian umur khalayak umum. Tiada sembang, tiada perkongsian, tiada ciri sosial dan tiada pengiklanan di mana-mana dalam apl.
 
+### Normal dan Expert
+
+Peta hadir dalam dua kesukaran, dan suis di bahagian atas peta menukar antara keduanya pada bila-bila masa. Pada kedua-duanya, papan sesebuah negara adalah sebesar daratan tempat ia dipotong, jadi Rusia masih merupakan padang yang luas dan Andorra hanya segelintir jubin. **Normal** memberikan setiap negara bahagian lombong ringan yang sama, jadi hanya saiznya yang berubah, dan setiap papan Normal boleh dibersihkan dengan logik sahaja. **Expert** ialah peta seperti yang mula-mula dikeluarkan: lombong bertambah mengikut peringkat negara, jadi negara terbesar juga merupakan yang paling padat dilombong. Setiap peta menyimpan kemajuannya sendiri — kemenangan pada Normal hanya menyalakan negara pada peta Normal, dan rekod Expert anda tidak terusik. Pemain baharu bermula pada Normal, di negara kecil berhampiran negara mereka sendiri; jika anda telah bermain sebelum Normal wujud, anda kekal pada Expert sehingga anda menukarnya.
+
 ### Bagaimana bentuk negara dan kesukaran berfungsi
 
-Papan setiap negara dijana daripada garis besarnya yang sebenar — jubin hanya wujud di tempat yang ada, garis pantai membengkokkan papan dan pulau terkecil sudah terbuka sebagai pemandangan. Peringkat (Beginner, Intermediate, Expert atau Mega) ditetapkan mengikut saiz negara, bukan pilihan anda. Hampir setiap papan disemak oleh penyelesai supaya ia boleh dibersihkan dengan logik sahaja, dan ketikan pertama anda sentiasa terbuka ke tanah yang selamat — lombong tidak pernah menunggu di bawahnya.
+Papan setiap negara dijana daripada garis besarnya yang sebenar — jubin hanya wujud di tempat yang ada, garis pantai membengkokkan papan dan pulau terkecil sudah terbuka sebagai pemandangan. Peringkat (Beginner, Intermediate, Expert atau Mega) ditetapkan mengikut saiz negara, bukan pilihan anda. Setiap papan Normal, dan hampir setiap papan Expert, disemak oleh penyelesai supaya ia boleh dibersihkan dengan logik sahaja, dan ketikan pertama anda sentiasa terbuka ke tanah yang selamat — lombong tidak pernah menunggu di bawahnya.
 
 ### Bagaimana mod Classic berfungsi
 
@@ -82,7 +86,7 @@ Bunyi dan haptik masing-masing mempunyai suis mereka sendiri dalam Settings, beb
 
 ### Memasang semula dan kehilangan data
 
-Memadamkan GeoSweeper akan memadamkan tetapan anda, rekod setiap negara anda, sejarah mod Classic anda dan kemajuan Infinite Tower anda daripada peranti itu — tiada salinan pelayan untuk dipulihkan selepas itu. Pembelian adalah pengecualian: mereka terikat dengan Apple Account anda dan kembali dengan **Restore Purchases** pada mana-mana peranti yang dilog masuk ke dalamnya, pasang semula atau tidak.
+Memadamkan GeoSweeper akan memadamkan tetapan anda, rekod setiap negara anda pada kedua-dua peta, sejarah mod Classic anda dan kemajuan Infinite Tower anda daripada peranti itu — tiada salinan pelayan untuk dipulihkan selepas itu. Pembelian adalah pengecualian: mereka terikat dengan Apple Account anda dan kembali dengan **Restore Purchases** pada mana-mana peranti yang dilog masuk ke dalamnya, pasang semula atau tidak.
 
 ## Pepijat dan permintaan ciri
 
