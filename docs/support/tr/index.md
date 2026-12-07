@@ -1,101 +1,260 @@
 # GeoSweeper Desteği
 
-**Son güncelleme:** 20 Ekim 2026
+**Son güncelleme:** 8 Aralık 2026
 
-GeoSweeper, 204 ülkenin gerçek şekline göre kesilmiş tahtalarda, Normal ya da Expert haritasında oynanan klasik bir Mayın Tarlasıdır; ayrıca iki dünya daha içerir: herhangi bir pano boyutunda ve zorlukta serbest biçimli Mayın Tarlası olan Classic modu ve sonsuz bir tırmanış olan Infinite Tower. Tamamen çevrimdışı olarak oynanır, ilerlemenizi yalnızca cihazınızda tutar ve hiçbir hesap veya kişisel bilgi istemez. Tüm ayrıntılar için [Gizlilik Politikası](../../privacy/tr/)'a bakın.
+GeoSweeper, 204 ülkenin gerçek şekline göre kesilmiş tahtalarda, Normal ya da Expert
+haritasında oynanan klasik Mayın Tarlası'dır; buna ek olarak üç mod daha içerir:
+herhangi bir tahta boyutunda ve zorlukta serbest biçimli Mayın Tarlası olan Classic;
+sonsuz bir tırmanış olan Infinite Tower; ve mayınlardan kaçmak yerine onları sizin
+yerleştirdiğiniz Reverse Minesweeper. Tamamen çevrimdışı oynanır, ilerlemenizi yalnızca
+cihazınızda tutar ve hiçbir hesap veya kişisel bilgi istemez — tüm ayrıntılar için
+[Gizlilik Politikası](../../privacy/tr/) sayfasına bakın.
 
 <a id="contact"></a>
 ## İletişim
 
-**ivnsjdev@gmail.com** adresine yazın, 2-3 iş günü içinde yanıt vereceğiz. İlk yanıtta yararlı bir yanıt almak için şunları ekleyin:
+**ivnsjdev@gmail.com** adresine yazın, 2–3 iş günü içinde yanıt verelim. İlk yanıtta işe
+yarar bir cevap alabilmek için şunları ekleyin:
 
-- cihazınızın modeli ve iOS sürümünüz (**Settings → Genel → Hakkında**)
-- **Settings → Hakkında** bölümünün altında gösterilen GeoSweeper sürümü
-- hangi ekranda veya modda olduğunuzu (Normal ya da Expert'te belirli bir ülke, Classic modu veya Infinite Tower)
-- ne olmasını bekliyordunuz ve bunun yerine ne oldu?
+- cihazınızın modeli ve iOS sürümünüz (**Settings → General → About**)
+- **Settings → About** ekranının en altında gösterilen GeoSweeper sürümü
+- hangi modda olduğunuz — Normal veya Expert'te belirli bir ülke, Classic, Infinite
+  Tower (Normal veya Expert) ya da bir Reverse Minesweeper bulmacası
+- ne olmasını beklediğiniz ve bunun yerine ne olduğu
 
 ## Sıkça sorulan sorular
 
 ### Neler dahil
 
-GeoSweeper'in üç dünyası vardır. **Globe** 204 ülkeden oluşur ve her biri o ülkenin gerçek hatlarına göre kesilmiş bir Mayın Tarlası panosudur ve ekranın üst kısmından aralarında geçiş yaptığınız iki haritadan birinde oynanır: her ülkenin aynı hafif mayın oranına sahip olduğu ve hiçbir tahtanın asla tahmin gerektirmediği **Normal** ile ülkelerin boyuta dayalı dört katmana (**Beginner**, **Intermediate**, **Expert** ve **Mega**) ayrıldığı **Expert**. **Classic** ikinci bir dünyadır: sade dikdörtgen bir panoda serbest biçimli Mayın Tarlası; pano boyutunu kendiniz seçersiniz ve **Easy**'den **Insane**'e kadar beş zorluktan birini seçersiniz, tamamlanan oyunlarınızın bir **History**'si ile birlikte. **Infinite Tower** üçüncü, ayrı bir dünyadır: haritasız, sıra sıra yapılan sonsuz bir tırmanış. Settings, pano temasını (**Country themes**, **Classic** veya **Neon**), harita stilini (**Globe** veya **Flat**), patlama efektini (**Shockwave**, **Embers** veya **Chain**), patlama sesini, ses ve dokunsal özellikleri ve görüntüleme dilinizi kapsar. **Your Record**, bulunduğunuz harita için galibiyetleri, mağlubiyetleri, kazanma oranını ve en iyi zamanları ülkeye göre, Expert'te ise ayrıca katmana göre gösterir. **Countries**, tamamlanan veya kalanlara göre filtrelenmiş olarak her ülkeye göz atmanıza ve arama yapmanıza olanak tanır.
+GeoSweeper, dört mod içeren bir menüyle, **Choose a Mode** ile açılır; her modun üst
+kısmındaki **Menu** sizi bu menüye geri götürür.
+
+- **Globe**, her biri o ülkenin gerçek sınırlarına göre kesilmiş bir Mayın Tarlası
+  tahtası olan 204 ülkeden oluşur ve ekranın üst kısmından aralarında geçiş yaptığınız
+  iki haritadan birinde oynanır: her ülkenin aynı düşük mayın oranına sahip olduğu ve
+  hiçbir tahtanın tahmin gerektirmediği **Normal** ve ülkelerin boyuta göre dört
+  seviyeye ayrıldığı **Expert**: **Beginner**, **Intermediate**, **Expert** ve **Mega**.
+- **Classic**, sade dikdörtgen bir tahtada serbest biçimli Mayın Tarlası'dır; tahta
+  boyutunu kendiniz seçersiniz ve **Easy**'den **Insane**'e kadar beş zorluktan birini
+  belirlersiniz; tamamlanan oyunlarınız **History**'de tutulur.
+- **Infinite Tower**, **Normal** ya da **Expert** bir kulede, haritasız, sıra sıra
+  ilerleyen sonsuz bir tırmanıştır.
+- **Reverse Minesweeper** oyunu tersine çevirir: her ülke, sayıları zaten görünen bir
+  bulmacadır ve siz mayınları her sayı doğru olacak şekilde yerleştirirsiniz.
+
+Settings; tahta temasını (**Country themes**, **Classic** veya **Neon**), harita stilini
+(**Globe** veya **Flat**), patlama efektini (**Shockwave**, **Embers** veya **Chain**),
+patlama sesini, ses ve dokunsal geri bildirimi ve görüntüleme dilinizi kapsar. **Your
+Record**, bulunduğunuz harita için galibiyetleri, mağlubiyetleri, kazanma oranını ve en
+iyi süreleri gösterir — ülkeye göre, Expert'te ayrıca seviyeye göre. **Countries**, her
+ülkeye göz atmanızı ve arama yapmanızı sağlar; liste tamamlananlara veya kalanlara göre
+filtrelenebilir ve üst kısımda **Continue**, **Try next** ve **Surprise me** kısayolları
+bulunur.
 
 ### Cihazlar ve yönler
 
-GeoSweeper, iOS 17 veya sonraki bir sürümünü gerektirir ve iPhone ve iPad'de dikey ve yatay olarak çalışır.
+GeoSweeper iOS 17 veya sonrasını gerektirir ve iPhone ile iPad'de, dikey ve yatay yönde
+çalışır.
 
 ### Fiyatı ne kadar?
 
-Üç dünyanın her birinin kendi ücretsiz denemesi vardır. İki haritadan herhangi birinde ve Beginner de dahil olmak üzere herhangi bir seviyede oynadığınız ilk 10 ülke ücretsizdir ve bir ülkeyi bir kez oynadığınızda, bu deneme bittikten sonra bile her iki haritada da tekrar oynanabilir durumda kalır. Aynı ülkeyi hem Normal'de hem de Expert'te oynamak bir kez sayılır. Classic modu da aynı şekilde size 10 ücretsiz oyun verir. Infinite Tower'in ilk 10 satırı da ücretsizdir. Bu noktaların ötesindeki her şey ayrı, tek seferlik bir satın almadır; GeoSweeper'teki hiçbir şey otomatik olarak yenilenmez veya faturalandırılmaz ve satın almadığınız hiçbir şey, önce Apple'dan satın alma onayı olmadan asla faturalandırılmaz.
+Dört modun her birinin kendi ücretsiz denemesi vardır:
+
+- **Globe** — iki haritadan herhangi birinde ve Beginner dahil herhangi bir seviyede
+  oynadığınız ilk 5 ülke ücretsizdir ve bir ülkeyi bir kez oynadığınızda, bu deneme
+  bittikten sonra bile her iki haritada da kalıcı olarak yeniden oynanabilir kalır. Aynı
+  ülkeyi hem Normal'de hem Expert'te oynamak bir kez sayılır.
+- **Classic** — ilk 5 oyununuz ücretsizdir.
+- **Infinite Tower** — ilk 5 sıra, Normal kulede de Expert kulede de ücretsizdir.
+- **Reverse Minesweeper** — 2 farklı bulmacayı ücretsiz açabilirsiniz ve açtığınız bir
+  bulmaca kalıcı olarak yeniden oynanabilir kalır.
+
+Bu noktaların ötesindeki her şey tek seferlik bir satın almadır — GeoSweeper'daki hiçbir
+şey otomatik olarak yenilenmez veya faturalandırılmaz ve satın almadığınız hiçbir şey,
+önce Apple'dan bir satın alma onayı gelmeden asla faturalandırılmaz.
 
 ### Haritanın geri kalanının kilidini açma
 
-**All Countries**, 10 ücretsiz ülkeniz bittikten sonra hem Normal hem de Expert haritasında her ülkenin kilidini kalıcı olarak açan tek seferlik bir satın alma işlemidir. Yenilenmez ve bir abonelik değildir; bir kez satın alırsınız ve sizin olur.
+**All Countries**, 5 ücretsiz ülkeniz bittiğinde hem Normal hem de Expert haritasında
+her ülkenin kilidini kalıcı olarak açan tek seferlik tek bir satın almadır. Yenilenmez
+ve abonelik değildir — bir kez satın alırsınız ve sizin olur.
 
 ### Classic modunun kilidini açma
 
-**Classic Lifetime**, 10 ücretsiz oyununuz bittikten sonra sınırsız Classic oyununun kilidini kalıcı olarak açan tek seferlik bir satın alma işlemidir. Yenilenmez ve bir abonelik değildir; bir kez satın alırsınız ve sizin olur.
+**Classic Lifetime**, 5 ücretsiz oyununuz bittiğinde sınırsız Classic oyununun kilidini
+kalıcı olarak açan tek seferlik tek bir satın almadır. Yenilenmez ve abonelik değildir —
+bir kez satın alırsınız ve sizin olur.
 
-### Infinite Tower'in kilidini açma
+### Infinite Tower'ın kilidini açma
 
-**Infinite Tower Lifetime**, 10. sırayı geçmenin kilidini kalıcı olarak açan tek seferlik bir satın alma işlemidir. Yenilenmez ve bir abonelik değildir; bir kez satın alırsınız ve tamamen sizin olur. GeoSweeper, Tower veya başka herhangi bir şey için abonelik sunmaz.
+**Infinite Tower Lifetime**, hem Normal hem de Expert kulede 5. sıranın ötesine
+tırmanmanın kilidini kalıcı olarak açan tek seferlik tek bir satın almadır. Yenilenmez
+ve abonelik değildir — bir kez satın alırsınız ve temelli sizin olur.
+
+### Reverse Minesweeper'ın kilidini açma
+
+**Unlock Reverse**, 2 ücretsiz bulmacanızı açtıktan sonra her ülke için bir Reverse
+Minesweeper bulmacasının kilidini kalıcı olarak açan tek seferlik tek bir satın almadır.
+Yenilenmez ve abonelik değildir.
+
+### Her şeyin kilidini birden açma
+
+**Unlock Everything**, All Countries, Classic Lifetime, Infinite Tower Lifetime ve
+Unlock Reverse'ü bir arada veren tek bir satın almadır. Settings'te ve her satın alma
+ekranında yalnızca bu dördünden hiçbirine sahip değilken sunulur; bunlardan herhangi
+birini satın aldığınızda diğerleri ayrı ayrı satın alınabilir olmaya devam eder.
+Diğerleri gibi tek seferliktir ve GeoSweeper hiçbir şey için abonelik sunmaz.
 
 ### Ödeme yaptım ama hâlâ kilitli
 
-Settings'te **Restore Purchases**'e dokunun. Bu, Apple Account cihazınızın neye sahip olduğunu yeniden kontrol eder ve kilidini tekrar açar; ücretsizdir ve yeniden yükleme de dahil olmak üzere aynı Apple Account'te oturum açan tüm cihazlarda çalışır. Daha sonra hala kilitli görünüyorsa, cihazınızla birlikte ve hangi satın alma işlemi olduğunu bize yazın.
+Settings'te **Restore Purchases**'a dokunun. Bu, Apple Account'unuzun nelere sahip
+olduğunu yeniden kontrol eder ve kilidi yeniden açar — ücretsizdir ve yeniden yükleme
+dahil, aynı Apple Account ile oturum açılmış her cihazda çalışır. Bundan sonra hâlâ
+kilitli görünüyorsa, cihazınızı ve hangi satın alma olduğunu belirterek bize yazın.
 
-### Yeniden yükleme satın aldığım herhangi bir şeyi sıfırlar mı?
+### Yeniden yükleme satın aldığım bir şeyi sıfırlar mı?
 
-Hayır. Satın alma işlemleri uygulamanın yerel dosyalarına değil Apple Account cihazınıza bağlıdır; dolayısıyla Restore Purchases bunları yeni bir kurulumda geri getirir. Öte yandan, her haritadaki ülke başına kaydınız ve Infinite Tower ilerlemeniz cihazda yereldir; yeniden yükleme, herhangi bir dosyayı silmekle aynı şekilde bunları temizler.
+Hayır. Satın almalar uygulamanın yerel dosyalarına değil Apple Account'unuza bağlıdır;
+bu yüzden Restore Purchases bunları yeni bir kurulumda geri getirir. Öte yandan her
+haritadaki ülke bazında kaydınız, Classic geçmişiniz, Reverse Minesweeper ilerlemeniz ve
+Infinite Tower tırmanışlarınız cihaza özgüdür — yeniden yükleme, herhangi bir dosyayı
+silmenin yapacağı gibi bunları temizler.
 
 ### Geri ödemeler
 
-App Store aracılığıyla yapılan satın alma işlemlerine ilişkin tüm geri ödemeleri Apple üstlenir; GeoSweeper'in doğrudan geri ödeme yapması mümkün değildir. [reportaproblem.apple.com](https://reportaproblem.apple.com) adresinden bir tane isteyin.
+App Store üzerinden yapılan satın almaların tüm geri ödemelerini Apple yürütür —
+GeoSweeper'ın doğrudan geri ödeme yapma imkânı yoktur. Geri ödemeyi
+[reportaproblem.apple.com](https://reportaproblem.apple.com) adresinden isteyin.
 
 ### Gizlilik
 
-GeoSweeper, ayarlarınızı ve ilerleme durumunuzu yalnızca cihazınızda saklar. Hesabı yok, reklamı yok, analizi yok ve herhangi bir türde üçüncü taraf kodu yok. Tüm ayrıntıyı [Gizlilik Politikası](../../privacy/tr/) adresinde bulabilirsiniz.
+GeoSweeper ayarlarınızı ve ilerlemenizi yalnızca cihazınızda saklar. Hesap, reklam,
+analitik ve hiçbir türde üçüncü taraf kodu yoktur. Tüm ayrıntılar [Gizlilik
+Politikası](../../privacy/tr/) sayfasındadır.
 
 ### Çocuklar ve sınıflar
 
-GeoSweeper genel izleyici yaş derecelendirmesine sahiptir. Uygulamanın hiçbir yerinde sohbet, paylaşım, sosyal özellik ve reklam yoktur.
+GeoSweeper genel kitleye uygun bir yaş derecelendirmesine sahiptir. Uygulamanın hiçbir
+yerinde sohbet, paylaşım, sosyal özellik veya reklam yoktur.
 
 ### Normal ve Expert
 
-Harita iki zorlukta gelir ve haritanın üst kısmındaki anahtarla istediğiniz zaman ikisi arasında geçiş yapabilirsiniz. Her ikisinde de bir ülkenin tahtası, kesildiği kara parçası kadar büyüktür; bu yüzden Rusya yine geniş bir alan, Andorra ise bir avuç döşemeden ibarettir. **Normal** her ülkeye aynı hafif mayın oranını verir, böylece yalnızca boyut değişir ve her Normal tahtası yalnızca mantıkla temizlenebilir. **Expert**, haritanın ilk yayımlandığı hâlidir: mayınlar ülkenin katmanıyla birlikte artar, bu nedenle en büyük ülkeler aynı zamanda en yoğun mayınlanmış olanlardır. Her harita kendi ilerlemesini tutar: Normal'deki bir galibiyet ülkeyi yalnızca Normal haritasında aydınlatır ve Expert kaydınıza dokunulmaz. Yeni oyuncular Normal'de, kendi ülkelerinin yakınındaki küçük bir ülkede başlar; Normal var olmadan önce oynadıysanız, siz geçiş yapana kadar Expert'te kalırsınız.
+Harita iki zorlukta gelir ve haritanın üst kısmındaki anahtarla istediğiniz zaman ikisi
+arasında geçiş yapabilirsiniz. Her ikisinde de bir ülkenin tahtası, kesildiği kara
+parçası kadar büyüktür; bu yüzden Rusya yine geniş bir alan, Andorra ise bir avuç
+kareden ibarettir. **Normal** her ülkeye aynı düşük mayın oranını verir, böylece
+yalnızca boyut değişir ve her Normal tahta yalnızca mantıkla temizlenebilir. **Expert**,
+haritanın ilk yayımlandığı hâlidir: mayınlar ülkenin seviyesiyle birlikte artar, bu
+nedenle en büyük ülkeler aynı zamanda en yoğun mayınlı olanlardır. Her harita kendi
+ilerlemesini tutar — Normal'deki bir galibiyet ülkeyi yalnızca Normal haritasında
+aydınlatır ve Expert kaydınız olduğu gibi kalır. Yeni oyuncular Normal'de, kendi
+ülkelerine yakın küçük bir ülkede başlar; Normal var olmadan önce oynadıysanız, siz
+geçiş yapana kadar Expert'te kalırsınız.
 
-### Ülke şekilleri ve zorlukları nasıl işler?
+### Ülke şekilleri ve zorluk nasıl işler?
 
-Her ülkenin tahtası gerçek taslağından oluşturulur; döşemeler yalnızca arazinin olduğu yerde bulunur, kıyı şeritleri tahtayı büker ve en küçük adalar zaten manzara olarak açıktır. Seviye (Beginner, Intermediate, Expert veya Mega), sizin tarafınızdan seçilmemiş, ülkenin büyüklüğüne göre belirlenir. Her Normal tahtası ve neredeyse her Expert tahtası bir çözücü tarafından kontrol edilir, böylece yalnızca mantıkla temizlenebilir ve ilk musluğunuz her zaman güvenli zemine açılır; altında asla bir mayın beklemez.
+Her ülkenin tahtası gerçek sınırlarından oluşturulur — kareler yalnızca kara olan
+yerlerde bulunur, kıyı şeritleri tahtayı büker ve en küçük adalar dekor olarak zaten
+açık gelir. Seviye (Beginner, Intermediate, Expert veya Mega) sizin tarafınızdan
+seçilmez, ülkenin büyüklüğüne göre belirlenir. Her Normal tahta ve neredeyse her Expert
+tahta, yalnızca mantıkla temizlenebilmesi için bir çözücü tarafından kontrol edilir ve
+ilk dokunuşunuz her zaman güvenli bir alanı açar — altında asla bir mayın beklemez.
 
 ### Classic modu nasıl çalışır?
 
-Classic, kendi tarzınızda oynanan sade Mayın Tarlasıdır. Panonun genişliğini ve yüksekliğini kendiniz ayarlarsınız ve panonun ne kadar yoğun mayınlanacağını belirleyen beş zorluktan birini seçersiniz — **Easy**, **Medium**, **Hard**, **Expert** veya **Insane**. Haritada olduğu gibi, her pano yalnızca mantıkla temizlenebilecek şekilde oluşturulur ve ilk musluğunuz her zaman güvenli zemine açılır. **History**, tamamlanan her oyunun boyutunu, zorluğunu, süresini ve sonucunu yalnızca cihazınızda saklayarak tutar. İlk 10 Classic oyununuz ücretsizdir; **Classic Lifetime** bundan sonra sınırsız oyunun kilidini açar.
+Classic, kendi tarzınızda oynanan sade Mayın Tarlası'dır. Tahtanın genişliğini ve
+yüksekliğini kendiniz ayarlarsınız ve tahtanın ne kadar yoğun mayınlanacağını belirleyen
+beş zorluktan birini seçersiniz — **Easy**, **Medium**, **Hard**, **Expert** veya
+**Insane**. Haritada olduğu gibi, her tahta yalnızca mantıkla temizlenebilecek şekilde
+oluşturulur ve ilk dokunuşunuz her zaman güvenli bir alanı açar. **History**, tamamlanan
+her oyunun boyutunu, zorluğunu, süresini ve sonucunu yalnızca cihazınızda saklayarak
+tutar. İlk 5 Classic oyununuz ücretsizdir; **Classic Lifetime** bundan sonra sınırsız
+oyunun kilidini açar.
 
 ### Infinite Tower gerçekte nasıl çalışır?
 
-Yukarıdaki satırın kilidini açmak için arka arkaya tüm güvenli döşemeleri açın; mayına çarparsan sıra baştan başlar. 100. sıradan itibaren, bir mayına çarpmak sizi sadece mevcut sıranın en üstüne değil, birkaç sıra geriye düşürür; bu burada açıklanmıştır çünkü bu gerçekleşene kadar gözden kaçırılması kolaydır. Yükseklere tırmandıkça mayın yoğunluğu artıyor. Sıranız, görünüm pencereniz ve temizlenmiş satırlarınız her satırdan sonra kaydedilir, bu nedenle uygulamayı kapatmak hiçbir zaman önceden kaydettiğiniz ilerlemeye zarar vermez.
+Bir sıradaki tüm güvenli kareleri açarak üstteki sıranın kilidini açın; bir mayına
+basarsanız o sıra baştan başlar. 100. sıradan itibaren mayına basmak sizi yalnızca
+mevcut sıranın başına değil, birkaç sıra aşağıya da düşürür — bu burada belirtiliyor,
+çünkü başınıza gelene kadar fark etmesi kolay değildir. Yükseldikçe mayın yoğunluğu
+artar. Tower'ın üst kısmındaki anahtar iki ayrı tırmanış arasında seçim yapar: her
+sıranın 12 kare genişliğinde olduğu **Normal** ve her sıranın 24 kare genişliğinde
+olduğu **Expert**. Her biri kendi ilerlemesini tutar, bu yüzden geçiş yapmak diğerinde
+size asla bir sıra kaybettirmez. Yeni oyuncular Normal'de başlar; Normal var olmadan
+önce zaten tırmanıyorsanız, siz geçiş yapana kadar Expert'te kalırsınız. Sıranız,
+görünümünüz ve temizlediğiniz sıralar siz oynadıkça kaydedilir; bu yüzden uygulamayı
+kapatmak, zaten kaydedilmiş ilerlemenizi asla kaybettirmez.
+
+### Reverse Minesweeper nasıl çalışır?
+
+Her bulmaca, sayıları zaten görünen bir ülke tahtasıdır. Her sayı, çaprazlar dahil, ona
+değen sekiz karedeki mayınları sayar. Bir kareye mayın yerleştirmek için dokunun, mayını
+kaldırmak için yeniden dokunun. Sayacın gösterdiği kadar mayın yerleştirdiğinizde
+**Check mines**'a dokunun: her sayı tutuyorsa bulmaca çözülmüştür; tutmuyorsa, uyuşmayan
+sayılar kırmızıya döner, böylece hangi ipuçlarını düzeltmeniz gerektiğini görürsünüz.
+Kaybetmek yoktur — bir bulmaca yalnızca çözülmemiş ya da çözülmüştür. **How to play**
+sizi bir örnek üzerinden adım adım götürür. **Continue** sizi yarım kalan son
+bulmacanıza geri götürür, **Try next** henüz açmadığınız bir bulmaca önerir ve
+**Surprise me** rastgele bir tane seçer. Listeyi **All**, **Unsolved** veya
+**Completed** ile filtreleyin ya da tüm ülkeler arasında ada göre arama yapın.
+
+### Hatırlatıcılar
+
+GeoSweeper'ı ilk açtığınızda, karşılama ekranında iOS uygulamanın bildirim gönderip
+gönderemeyeceğini sorar. İzin verirseniz GeoSweeper, oynamayı bırakırsanız en fazla iki
+hatırlatıcı gönderir: biri üç gün sonra, biri yedi gün sonra, akşam saatinde; sonrasında
+başka bir şey göndermez. Uygulamayı açarsanız ikisi de ileri ertelenir. Kapatmak için
+cihazınızda **Settings → Notifications → GeoSweeper** bölümüne gidin — uygulama bir daha
+sormaz.
+
+### Güncelleme mevcut
+
+GeoSweeper günde bir kez App Store'da daha yeni bir sürüm olup olmadığını kontrol eder.
+Varsa Settings düğmesinde bir nokta belirir ve Settings, App Store'u açan bir **Update**
+düğmesiyle birlikte bir **Update available** bildirimi gösterir. Bildirimi
+gizleyebilirsiniz; yalnızca daha sonraki bir sürüm yayımlandığında geri gelir. Kontrol,
+sizinle veya ilerlemenizle ilgili hiçbir şey göndermez — bkz. [Gizlilik
+Politikası](../../privacy/tr/).
 
 ### Veriler nereye gitti?
 
-Aktif olarak çözdüğünüz tahta (her taş ve bayrak) yalnızca siz onun üzerindeyken, üç dünyanın tamamında hafızanızda kalır. Uygulamayı bir panonun ortasında kapatın ve o pano tamamen kaybolur; kaydınıza veya Classic geçmişine yalnızca bitmiş bir kazanç veya kayıp kaydedilir. Tasarım gereği, kartın ortasında geri alma veya otomatik kaydetme yoktur.
+Aktif olarak çözdüğünüz tahta — her kare ve bayrak — yalnızca siz onun başındayken
+bellekte bulunur; bu haritada, Classic'te ve Reverse Minesweeper'da geçerlidir. Bir
+tahtanın ortasında uygulamayı kapatırsanız o tahta tamamen kaybolur; kaydınıza veya
+Classic geçmişine yalnızca tamamlanmış bir galibiyet ya da mağlubiyet kaydedilir ve
+yalnızca çözülmüş bir Reverse Minesweeper bulmacası çözülmüş olarak işaretlenir. Tasarım
+gereği tahtanın ortasında geri alma veya otomatik kayıt yoktur. Infinite Tower
+istisnadır: siz tırmandıkça kaydeder.
 
-### Settings ve erişilebilirlik
+### Ayarlar ve erişilebilirlik
 
-Cihazınızın sessiz anahtarından ve Reduce Motion ayarından bağımsız olarak, Settings'te ses ve dokunsal özelliklerin her birinin kendi anahtarı vardır. Tahta teması, patlama efekti ve patlama sesi tamamen kozmetiktir; bir döşemenin altındakini asla değiştirmezler. Uygulama içi dil seçici, cihazınızın sistem dilinden özel olarak ayrıdır: Bir kez seçtikten sonra telefonunuzun dilini değiştirmek, GeoSweeper'i altınızdan çıkarmayacaktır.
+Ses ve dokunsal geri bildirimin Settings'te, cihazınızın sessiz anahtarından ve Reduce
+Motion ayarından bağımsız olarak, her birinin kendi anahtarı vardır. Tahta teması,
+patlama efekti ve patlama sesi tamamen görseldir — bir karenin altında ne olduğunu asla
+değiştirmez. Uygulama içi dil seçici, bilerek cihazınızın sistem dilinden ayrıdır: bir
+kez seçtikten sonra telefonunuzun dilini değiştirmek GeoSweeper'ın dilini habersizce
+değiştirmez.
 
 ### Yeniden yükleme ve veri kaybı
 
-GeoSweeper'i silmek, ayarlarınızı, her iki haritadaki ülke bazında kaydınızı, Classic mod geçmişinizi ve o cihazdaki Infinite Tower ilerleme durumunuzu siler; daha sonra geri yüklenecek bir sunucu kopyası yoktur. Satın alma işlemleri istisnadır: Apple Account'inize bağlanırlar ve yeniden yüklenmiş olsun veya olmasın, oturum açtığınız herhangi bir cihazda **Restore Purchases** ile geri gelirler.
+GeoSweeper'ı silmek, o cihazdaki ayarlarınızı, her iki haritadaki ülke bazında
+kaydınızı, Classic geçmişinizi, Reverse Minesweeper ilerlemenizi ve her iki Infinite
+Tower tırmanışınızı siler — sonrasında geri yüklenecek bir sunucu kopyası yoktur. Satın
+almalar istisnadır: Apple Account'unuza bağlıdırlar ve yeniden yükleme olsun ya da
+olmasın, o hesapla oturum açılmış her cihazda **Restore Purchases** ile geri gelirler.
 
 ## Hatalar ve özellik istekleri
 
-Yukarıdaki İletişim bölümündeki ayrıntıları belirterek **ivnsjdev@gmail.com** adresine yazın; bu, bir hatanın incelenmesinin veya bir özelliğin dikkate alınmasının en hızlı yoludur.
+Yukarıdaki İletişim bölümündeki ayrıntılarla **ivnsjdev@gmail.com** adresine yazın — bir
+hatanın incelenmesinin veya bir özelliğin değerlendirilmesinin en hızlı yolu budur.
 
 ## Kullanım Koşulları
 
-GeoSweeper'teki satın alma işlemleri Apple'ın [Standard License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) ve [Media Services Terms](https://www.apple.com/legal/internet-services/itunes/) hükümlerine tabidir.
+GeoSweeper'daki satın almalar Apple'ın [Standard License
+Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) ve [Media
+Services Terms](https://www.apple.com/legal/internet-services/itunes/) belgelerine
+tabidir.
 
 ## Gizlilik Politikası
 
-[Gizlilik Politikasının](../../privacy/tr/) tamamına bakın.
+[Gizlilik Politikası](../../privacy/tr/) metninin tamamına bakın.

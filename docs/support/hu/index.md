@@ -1,100 +1,265 @@
 # GeoSweeper támogatás
 
-**Utolsó frissítés:** 2026. október 20
+**Utolsó frissítés:** 2026. december 8.
 
-Az GeoSweeper egy klasszikus Aknakereső, amelyet 204 ország valódi formájára vágott táblákon játszanak, egy Normal vagy egy Expert térképen, plusz két további világ: a Classic mód, szabad formájú Aknakereső bármilyen táblaméreten és nehézségen, valamint az Infinite Tower, egy végtelen mászás. Teljesen offline módban játszik, az előrehaladást csak az eszközön tartja, és nem kér fiókot és személyes adatokat – a részletekért lásd az [Adatvédelmi szabályzatot](../../privacy/hu/).
+A GeoSweeper klasszikus Aknakereső, amelyet 204 ország valódi formájára kivágott
+táblákon játszhat, egy Normal vagy egy Expert térképen, és mellette még három mód: a
+Classic, szabad Aknakereső bármilyen táblaméreten és nehézségen; az Infinite Tower, egy
+végtelen mászás; és a Reverse Minesweeper, ahol Ön rakja le az aknákat ahelyett, hogy
+kikerülné őket. Teljesen offline működik, az előrehaladását csak az Ön eszközén tárolja,
+és nem kér sem fiókot, sem személyes adatot — a részletekért lásd az [Adatvédelmi
+szabályzatot](../../privacy/hu/).
 
 <a id="contact"></a>
 ## Kapcsolat
 
-Írjon a **ivnsjdev@gmail.com** címre, és 2-3 munkanapon belül válaszolunk. Ha hasznos választ szeretne kapni az első válaszra, írja be:
+Írjon az **ivnsjdev@gmail.com** címre, és 2–3 munkanapon belül válaszolunk. Hogy már az
+első válaszunk hasznos legyen, kérjük, adja meg:
 
-- az eszköz modellje és iOS verziója (**Settings → Általános → Névjegy**)
-- az GeoSweeper verzió, amely a **Settings → Névjegy** alján látható
-- melyik képernyőn vagy módban voltál – egy adott ország a Normal vagy az Expert térképen, a Classic mód vagy az Infinite Tower
-- mire számítottál, és mi történt helyette
+- az eszköz típusát és az iOS verzióját (**Settings → General → About**)
+- a GeoSweeper verzióját, amely a **Settings → About** alján látható
+- melyik módban volt — egy adott ország a Normal vagy az Expert térképen, Classic,
+  Infinite Tower (Normal vagy Expert), vagy egy Reverse Minesweeper rejtvény
+- mire számított, és mi történt helyette
 
 ## Gyakran ismételt kérdések
 
-### Amit tartalmaz
+### Mit tartalmaz az alkalmazás
 
-Az GeoSweeper-nek három világa van. Az **Globe** 204 országból áll, mindegyik egy Aknakereső tábla az ország valódi körvonalaira vágva, és két térkép egyikén játszható, amelyek között a képernyő tetején válthatsz: **Normal**, ahol minden ország ugyanolyan kis aknaarányt kap, és egyetlen tábla sem igényel soha találgatást, valamint **Expert**, ahol az országok négy méretalapú rétegbe vannak csoportosítva: **Beginner**, **Intermediate**, **Expert** és **Mega**. A **Classic** egy második világ: szabad formájú Aknakereső egyszerű téglalap alakú táblán, ahol magad választod meg a tábla méretét és az öt nehézség egyikét, **Easy**-től **Insane**-ig, a befejezett játékaid **History** előzményeivel. Az **Infinite Tower** egy harmadik, külön világ: végtelen mászás, soronként, térkép nélkül. Az Settings alatt kiválaszthatja a tábla témáját (**Country themes**, **Classic** vagy **Neon**), a térkép stílusát (**Globe** vagy **Flat**), a robbanási effektust (**Shockwave**, **Embers** vagy **Chain**), valamint a robbanás hangját, a hangokat, a haptikus visszajelzést és a megjelenítés nyelvét. Az **Your Record** a győzelmeket, a veszteségeket, a nyerési arányt és a legjobb időket mutatja az aktuális térképre – országonként, az Expert térképen pedig szintenként is. Az **Countries** segítségével böngészhet és kereshet minden országban, a befejezett vagy a fennmaradó országok szerint szűrve.
+A GeoSweeper egy menüvel, a **Choose a Mode** képernyővel nyílik meg, amely négy módot
+kínál; a mindegyik mód tetején lévő **Menu** gomb visszaviszi ide.
+
+- A **Globe** 204 országból áll, mindegyik egy, az ország valódi körvonalára kivágott
+  Aknakereső-tábla, és két térkép egyikén játszható, amelyek között a képernyő tetején
+  válthat: **Normal**, ahol minden ország ugyanolyan kis arányban tartalmaz aknát, és
+  egyetlen tábla sem igényel soha találgatást, valamint **Expert**, ahol az országok
+  négy méret szerinti szintbe vannak sorolva: **Beginner**, **Intermediate**, **Expert**
+  és **Mega**.
+- A **Classic** szabad Aknakereső egy egyszerű téglalap alakú táblán, ahol Ön választja
+  ki a tábla méretét és az öt nehézség egyikét, az **Easy** szinttől az **Insane**
+  szintig, a befejezett játékok **History** listájával.
+- Az **Infinite Tower** végtelen mászás, soronként, térkép nélkül, egy **Normal** vagy
+  egy **Expert** toronyban.
+- A **Reverse Minesweeper** megfordítja a játékot: minden ország egy rejtvény, amelynek
+  számai már láthatók, és Ön úgy rakja le az aknákat, hogy minden szám helyes legyen.
+
+A Settings alatt beállítható a táblatéma (**Country themes**, **Classic** vagy
+**Neon**), a térképstílus (**Globe** vagy **Flat**), a robbanási effektus
+(**Shockwave**, **Embers** vagy **Chain**), a robbanás hangja, a hang és a haptika,
+valamint a megjelenítési nyelv. A **Your Record** a győzelmeket, vereségeket, a győzelmi
+arányt és a legjobb időket mutatja az aktuális térképre — országonként, az Expert
+térképen pedig szintenként is. A **Countries** képernyőn minden országot böngészhet és
+kereshet, a teljesített vagy a hátralévő országokra szűrve, a tetején a **Continue**,
+**Try next** és **Surprise me** gyorsgombokkal.
 
 ### Eszközök és tájolások
 
-Az GeoSweeper-hez iOS 17 vagy újabb verzió szükséges, és iPhone és iPad készülékeken fut álló és fekvő módban.
+A GeoSweeper iOS 17 vagy újabb rendszert igényel, és iPhone-on és iPaden fut, álló és
+fekvő tájolásban.
 
-### Mibe kerül?
+### Mennyibe kerül?
 
-Mindhárom világnak saját ingyenes próbaidőszaka van. Az első 10 ország, ahol játszol, bármelyik térképen és bármely szintről, beleértve az Beginner-et is, ingyenes – és ha már játszottál egy országgal, az örökre újrajátszható marad, mindkét térképen, még e próbaidőszak elteltével is. Ha ugyanazzal az országgal a Normal és az Expert térképen is játszol, az egyszer számít. A Classic mód ugyanígy 10 ingyenes játékot ad. Az Infinite Tower első 10 sora is ingyenes. Az e pontokon túlmenő minden egy különálló, egyszeri vásárlás – az GeoSweeper-ben semmi sem újul meg vagy számláz automatikusan, és semmi olyan dolog, amit nem vásárolt, soha nem kerül számlázásra az Apple előzetes vásárlási visszaigazolása nélkül.
+Mind a négy módnak saját ingyenes próbaidőszaka van:
+
+- **Globe** — az első 5 ország, amellyel játszik, bármelyik térképen és bármelyik
+  szintről, a Beginner szintet is beleértve, ingyenes, és ha egyszer játszott egy
+  országgal, az végleg újrajátszható marad mindkét térképen, még a próbaidőszak
+  kimerülése után is. Ha ugyanazzal az országgal a Normal és az Expert térképen is
+  játszik, az egyszer számít.
+- **Classic** — az első 5 játéka ingyenes.
+- **Infinite Tower** — az első 5 sor ingyenes, a Normal és az Expert toronyban is.
+- **Reverse Minesweeper** — 2 különböző rejtvényt nyithat meg ingyen, és egy megnyitott
+  rejtvény végleg újrajátszható marad.
+
+Minden, ami ezeken túl van, egyszeri vásárlás — a GeoSweeper alkalmazásban semmi sem
+újul meg és semmit nem számlázunk automatikusan, és semmiért, amit nem vásárolt meg,
+soha nem kell fizetnie az Apple előzetes vásárlási megerősítése nélkül.
 
 ### A térkép többi részének feloldása
 
-Az **All Countries** egyetlen egyszeri vásárlás, amely véglegesen feloldja az összes országot a Normal és az Expert térképen egyaránt, miután a 10 ingyenes országod elfogyott. Nem újul meg, és nem is előfizetés – egyszer megvásárolja, és a tiéd.
+Az **All Countries** egyetlen egyszeri vásárlás, amely véglegesen felold minden országot
+a Normal és az Expert térképen egyaránt, miután az 5 ingyenes országát felhasználta. Nem
+újul meg, és nem előfizetés — egyszer veszi meg, és az Öné.
 
 ### A Classic mód feloldása
 
-Az **Classic Lifetime** egyetlen egyszeri vásárlás, amely véglegesen feloldja a korlátlan Classic játékokat, miután a 10 ingyenes játékod elfogyott. Nem újul meg, és nem is előfizetés – egyszer megvásárolja, és a tiéd.
+A **Classic Lifetime** egyetlen egyszeri vásárlás, amely véglegesen feloldja a korlátlan
+Classic játékot, miután az 5 ingyenes játékát felhasználta. Nem újul meg, és nem
+előfizetés — egyszer veszi meg, és az Öné.
 
 ### Az Infinite Tower feloldása
 
-Az **Infinite Tower Lifetime** egy egyszeri vásárlás, amely véglegesen feloldja a 10. soron túli felkapaszkodást. Nem újul meg, és nem előfizetés – ha egyszer megvásárolja, és végleg a tiéd. Az GeoSweeper nem kínál előfizetést a Towerre vagy bármi másra.
+Az **Infinite Tower Lifetime** egyetlen egyszeri vásárlás, amely véglegesen feloldja
+az 5. soron túli mászást a Normal és az Expert toronyban egyaránt. Nem újul meg, és nem
+előfizetés — egyszer veszi meg, és végleg az Öné.
+
+### A Reverse Minesweeper feloldása
+
+Az **Unlock Reverse** egyetlen egyszeri vásárlás, amely véglegesen felold egy Reverse
+Minesweeper rejtvényt minden országhoz, miután a 2 ingyenes rejtvényét megnyitotta. Nem
+újul meg, és nem előfizetés.
+
+### Minden feloldása egyszerre
+
+Az **Unlock Everything** egyetlen vásárlás, amely együtt adja meg az All Countries, a
+Classic Lifetime, az Infinite Tower Lifetime és az Unlock Reverse tételt. A Settings
+alatt és minden vásárlási képernyőn csak addig kínáljuk, amíg e négy közül egyik sem az
+Öné; amint bármelyiket megvásárolta, a többi továbbra is külön elérhető. A többihez
+hasonlóan ez is egyszeri, és a GeoSweeper semmire nem kínál előfizetést.
 
 ### Fizettem, de még mindig zárolva van
 
-Koppintson az **Restore Purchases** elemre az Settings-ben. Ez újra ellenőrzi, hogy az Apple Account tulajdonában van-e, és újra feloldja – ingyenes, és minden olyan eszközön működik, amely ugyanabba az Apple Account-be van bejelentkezve, beleértve az újratelepítést is. Ha ezután is zárolva jelenik meg, írja meg nekünk a készülékét és azt, hogy melyik vásárlás volt.
+Koppintson a **Restore Purchases** gombra a Settings alatt. Ez újra ellenőrzi, mi
+tartozik az Ön Apple Accountjához, és ismét feloldja — ingyenes, és bármely eszközön
+működik, amely ugyanabba az Apple Accountba van bejelentkezve, újratelepítés után is. Ha
+ezután is zároltként jelenik meg, írjon nekünk, és adja meg az eszközét, valamint hogy
+melyik vásárlásról van szó.
 
-### Az újratelepítés visszaállít valamit, amit vásároltam?
+### Az újratelepítés visszaállítja, amit megvásároltam?
 
-Nem. A vásárlások az Apple Account-hez vannak kötve, nem pedig az alkalmazás helyi fájljaihoz, így az Restore Purchases új telepítéskor visszahozza őket. Az egyes térképeken vezetett országonkénti rekord és az Infinite Tower előrehaladásod viszont az eszközön belüli – az újratelepítés törli ezeket, ugyanúgy, mint bármely fájl törlése.
+Nem. A vásárlások az Apple Accountjához kötődnek, nem az alkalmazás helyi fájljaihoz,
+így a Restore Purchases friss telepítés után visszahozza őket. Az országonkénti
+eredményei az egyes térképeken, a Classic előzményei, a Reverse Minesweeper
+előrehaladása és az Infinite Tower mászásai viszont az eszközön tárolódnak — az
+újratelepítés ezeket törli, ugyanúgy, ahogy bármely fájl törlése tenné.
 
 ### Visszatérítések
 
-Az Apple kezeli az App Store-en keresztül vásárolt vásárlások visszatérítését – az GeoSweeper-nek nincs módja közvetlenül kiállítani. Kérjen egyet a [reportaproblem.apple.com](https://reportaproblem.apple.com) címen.
+Az App Store-on keresztül végzett vásárlások minden visszatérítését az Apple intézi — a
+GeoSweeper közvetlenül nem tud visszatérítést adni. Kérelmezze a
+[reportaproblem.apple.com](https://reportaproblem.apple.com) oldalon.
 
 ### Adatvédelem
 
-Az GeoSweeper csak az eszközén tárolja a beállításait és az előrehaladást. Nincs fiókja, nincsenek hirdetései, nincs elemzése, és nincs semmilyen harmadik féltől származó kód. A részleteket az [Adatvédelmi szabályzat](../../privacy/hu/) tartalmazza.
+A GeoSweeper a beállításait és az előrehaladását csak az Ön eszközén tárolja. Nincs
+benne fiók, hirdetés, analitika, sem semmilyen harmadik féltől származó kód. A
+részleteket az [Adatvédelmi szabályzat](../../privacy/hu/) tartalmazza.
 
 ### Gyermekek és osztálytermek
 
-Az GeoSweeper általános közönség korhatár-besorolást tartalmaz. Nincs csevegés, nincs megosztás, nincs közösségi funkció és nincs reklám sehol az alkalmazásban.
+A GeoSweeper általános közönségnek szóló korhatár-besorolással rendelkezik. Az
+alkalmazásban sehol nincs csevegés, megosztás, közösségi funkció vagy hirdetés.
 
 ### Normal és Expert
 
-A térkép két nehézségi szinten érhető el, és a térkép tetején lévő kapcsolóval bármikor válthatsz közöttük. Mindkettőn egy ország táblája akkora, mint a szárazföld, amelyből kivágták, így Oroszország továbbra is széles mező, Andorra pedig csak egy maréknyi lapka. A **Normal** minden országnak ugyanolyan kis aknaarányt ad, így csak a méret változik, és minden Normal tábla pusztán logikával megoldható. Az **Expert** a térkép abban a formában, ahogyan eredetileg megjelent: az aknák az ország szintjével együtt szaporodnak, így a legnagyobb országok egyben a legsűrűbben aknásítottak is. Mindkét térkép saját előrehaladást tárol – egy Normal győzelem csak a Normal térképen világítja ki az országot, az Expert rekordod pedig érintetlen marad. Az új játékosok a Normal térképen kezdenek, egy saját országukhoz közeli kis országban; ha már a Normal megjelenése előtt is játszottál, az Expert térképen maradsz, amíg át nem váltasz.
+A térkép két nehézségi szinten érhető el, és a térkép tetején lévő kapcsolóval bármikor
+válthat közöttük. Mindkettőn akkora egy ország táblája, mint a szárazföld, amelyből ki
+van vágva, így Oroszország továbbra is hatalmas terület, Andorra pedig egy maréknyi
+mező. A **Normal** minden országnak ugyanolyan kis aknaarányt ad, így csak a méret
+változik, és minden Normal tábla pusztán logikával teljesíthető. Az **Expert** a térkép
+eredeti, első kiadásbeli formája: az aknák száma az ország szintjével nő, így a
+legnagyobb országok egyben a legsűrűbben aknásítottak is. Mindkét térkép saját
+előrehaladást tárol — egy Normal győzelem csak a Normal térképen jelöli az országot, az
+Expert eredményei pedig érintetlenek maradnak. Az új játékosok a Normal térképen
+kezdenek, egy saját országukhoz közeli kis országban; ha már a Normal megjelenése előtt
+is játszott, az Expert térképen marad, amíg át nem vált.
 
-### Hogyan működnek az országformák és a nehézségek
+### Hogyan működnek az országformák és a nehézség
 
-Minden ország táblája a valódi körvonalaiból jön létre – lapkák csak ott léteznek, ahol a szárazföld van, a partvonalak meghajlítják a táblát, és a legkisebb szigetek már díszletként megnyílnak. A szintet (Beginner, Intermediate, Expert vagy Mega) az ország mérete határozza meg, nem Ön választotta. Minden Normal táblát és szinte minden Expert táblát egy megoldó ellenőriz, így pusztán a logika segítségével törölhető, és az első csap mindig biztonságos talajra nyílik – akna soha nem vár alatta.
+Minden ország táblája a valódi körvonalából készül — mezők csak ott vannak, ahol
+szárazföld van, a partvonalak meghajlítják a táblát, a legkisebb szigetek pedig eleve
+felfedve, díszletként jelennek meg. A szintet (Beginner, Intermediate, Expert vagy Mega)
+az ország mérete határozza meg, nem Ön választja. Minden Normal táblát és szinte minden
+Expert táblát egy megoldóprogram ellenőriz, hogy pusztán logikával teljesíthető legyen,
+és az első koppintása mindig biztonságos területet nyit meg — alatta soha nem vár akna.
 
 ### Hogyan működik a Classic mód
 
-A Classic egyszerű Aknakereső, a saját módodon játszva. Magad állítod be a tábla szélességét és magasságát, és az öt nehézség egyikét választod – **Easy**, **Medium**, **Hard**, **Expert** vagy **Insane** –, amely meghatározza, milyen sűrűn aknásított a tábla. Akárcsak a térképen, minden tábla úgy épül fel, hogy pusztán logikával megoldható legyen, és az első csapod mindig biztonságos talajra nyílik. A **History** megőrzi minden befejezett játék méretét, nehézségét, idejét és eredményét, kizárólag az eszközödön tárolva. Az első 10 Classic játékod ingyenes; ezután a **Classic Lifetime** oldja fel a korlátlan játékot.
+A Classic egyszerű Aknakereső, a saját elképzelése szerint. A tábla szélességét és
+magasságát Ön állítja be, és kiválasztja az öt nehézség egyikét — **Easy**, **Medium**,
+**Hard**, **Expert** vagy **Insane** —, amely meghatározza, milyen sűrűn vannak aknák a
+táblán. A térképhez hasonlóan minden tábla úgy készül, hogy pusztán logikával
+teljesíthető legyen, és az első koppintása mindig biztonságos területet nyit meg. A
+**History** minden befejezett játék méretét, nehézségét, idejét és eredményét megőrzi,
+kizárólag az Ön eszközén. Az első 5 Classic játéka ingyenes; a **Classic Lifetime**
+ezután korlátlan játékot old fel.
 
-### Hogyan működik az Infinite Tower valójában
+### Hogyan működik valójában az Infinite Tower
 
-Nyissa meg az összes biztonságos lapkát egymás után a fenti sor feloldásához; aknát talál, és a sor kezdődik elölről. A 100. sortól felfelé az aknának való ütközés is visszaüt néhány sort, nem csak az aktuális sor tetejére – ezt itt közöljük, mert könnyen kihagyható, amíg meg nem történik. Az aknásűrűség annál nagyobb, minél magasabbra mássz. A sor, a nézetablak és a törölt sorok minden sor után mentésre kerülnek, így az alkalmazás bezárása soha nem kerül a már előrehaladásba.
+Fedje fel egy sor összes biztonságos mezőjét, hogy feloldja a fölötte lévő sort; ha
+aknára lép, az a sor elölről kezdődik. A 100. sortól felfelé az aknára lépés néhány
+sorral lejjebb is visszavet, nem csak az aktuális sor elejére — ezt azért írjuk le itt,
+mert könnyű nem észrevenni, amíg meg nem történik. Minél magasabbra mászik, annál
+nagyobb az aknasűrűség. A Tower tetején lévő kapcsoló két külön mászás között választ:
+**Normal**, ahol minden sor 12 mező széles, és **Expert**, ahol minden sor 24 mező
+széles. Mindkettő saját előrehaladást tárol, így a váltás soha nem kerül egy sorába a
+másikon. Az új játékosok a Normal toronyban kezdenek; ha már a Normal megjelenése előtt
+is mászott, az Expert toronyban marad, amíg át nem vált. A sora, a nézete és a
+teljesített sorai játék közben mentődnek, így az alkalmazás bezárása soha nem kerül a
+már megszerzett előrehaladásába.
 
-### Hová tűntek az adatok
+### Hogyan működik a Reverse Minesweeper
 
-Az aktívan megoldott tábla – minden lapka és zászló – csak a memóriában létezik, amíg rajta vagy, mindhárom világban. Zárja be az alkalmazást egy tábla közepén, és a tábla végleg eltűnik; csak a befejezett győzelem vagy veszteség kerül mentésre a rekordjába vagy a Classic előzményekbe. Nincs visszavonás és nincs automatikus mentés a középső táblán.
+Minden rejtvény egy ország táblája, amelynek számai már láthatók. Minden szám a vele
+érintkező nyolc mezőben lévő aknákat számolja, az átlósakat is beleértve. Koppintson egy
+mezőre, hogy aknát rakjon oda, és koppintson rá újra, hogy elvegye az aknát. Ha annyi
+aknát rakott le, amennyit a számláló mutat, koppintson a **Check mines** gombra: ha
+minden szám stimmel, a rejtvény megoldva; ha nem, az eltérő számok pirosra váltanak, így
+látja, mely jelzéseket kell javítania. Veszíteni nem lehet — egy rejtvény mindig csak
+megoldatlan vagy megoldott. A **How to play** egy példán vezeti végig. A **Continue**
+visszaviszi a legutóbbi befejezetlen rejtvényéhez, a **Try next** olyat javasol, amelyet
+még nem nyitott meg, a **Surprise me** pedig véletlenszerűen választ egyet. Szűrje a
+listát az **All**, **Unsolved** vagy **Completed** szerint, vagy keressen név szerint az
+összes ország között.
 
-### Settings és a kisegítő lehetőségek
+### Emlékeztetők
 
-A hangoknak és a tapintóknak külön kapcsolója van az Settings-ben, függetlenül az eszköz néma kapcsolójától és az Reduce Motion beállításától. A tábla témája, a robbanáshatás és a robbanás hangja mind kozmetikai hatású – soha nem változtatják meg azt, ami egy lapka alatt van. Az alkalmazáson belüli nyelvválasztó szándékosan elkülönül az eszköz rendszernyelvétől: miután kiválasztott egyet, a telefon nyelvének későbbi megváltoztatása nem fogja kimozdítani alóla az GeoSweeper-et.
+A GeoSweeper első megnyitásakor az üdvözlőképernyőn az iOS megkérdezi, hogy az
+alkalmazás küldhet-e értesítéseket. Ha engedélyezi, a GeoSweeper legfeljebb két
+emlékeztetőt küld, ha abbahagyja a játékot: egyet három nap, egyet hét nap után, este,
+és utána semmit. Ha megnyitja az alkalmazást, mindkettő későbbre tolódik. A
+kikapcsolásukhoz nyissa meg az eszközén a **Settings → Notifications → GeoSweeper**
+menüpontot — az alkalmazás többé nem kérdez rá.
+
+### Elérhető frissítés
+
+A GeoSweeper naponta egyszer ellenőrzi az App Store-ban, hogy van-e újabb verzió. Ha
+van, egy pötty jelenik meg a Settings gombon, a Settings pedig egy **Update available**
+értesítést mutat egy **Update** gombbal, amely megnyitja az App Store-t. Az értesítést
+elrejtheti; csak akkor jelenik meg újra, ha egy még későbbi verzió jelenik meg. Az
+ellenőrzés semmit nem küld Önről vagy az előrehaladásáról — lásd az [Adatvédelmi
+szabályzatot](../../privacy/hu/).
+
+### Hová lettek az adatok
+
+Az éppen megoldás alatt álló tábla — minden mező és zászló — csak addig létezik a
+memóriában, amíg rajta van, a térképen, a Classic módban és a Reverse Minesweeper
+módban. Ha egy tábla közepén bezárja az alkalmazást, az a tábla végleg elvész; csak egy
+befejezett győzelem vagy vereség kerül mentésre az eredményei vagy a Classic előzményei
+közé, és csak egy megoldott Reverse Minesweeper rejtvény lesz megoldottként megjelölve.
+Visszavonás és tábla közbeni automatikus mentés szándékosan nincs. Az Infinite Tower a
+kivétel: mászás közben ment.
+
+### Beállítások és kisegítő lehetőségek
+
+A hangnak és a haptikának külön-külön saját kapcsolója van a Settings alatt, függetlenül
+az eszköz némítókapcsolójától és a Mozgás csökkentése beállítástól. A táblatéma, a
+robbanási effektus és a robbanás hangja pusztán esztétikai — soha nem változtatják meg,
+mi van egy mező alatt. Az alkalmazáson belüli nyelvválasztó szándékosan független az
+eszköz rendszernyelvétől: ha egyszer kiválasztott egy nyelvet, a telefon nyelvének
+későbbi módosítása nem állítja át a GeoSweeper nyelvét az Ön tudta nélkül.
 
 ### Újratelepítés és adatvesztés
 
-Az GeoSweeper törlése törli a beállításait, az országonkénti rekordot mindkét térképen, a Classic mód előzményeit és az Infinite Tower előrehaladását az eszközről – nincs utólag visszaállítandó szervermásolat. A vásárlások kivételek: ezek az Apple Account-hez vannak kötve, és az **Restore Purchases**-szal visszatérnek minden olyan eszközön, amelyre bejelentkeztek, akár újratelepítik, akár nem.
+A GeoSweeper törlése az adott eszközről törli a beállításait, az országonkénti
+eredményeit mindkét térképen, a Classic előzményeit, a Reverse Minesweeper
+előrehaladását és mindkét Infinite Tower mászását — utána nincs szerveren tárolt
+példány, amelyből vissza lehetne állítani őket. Kivételt a vásárlások jelentenek: ezek
+az Apple Accountjához kötődnek, és a **Restore Purchases** segítségével bármely, abba
+bejelentkezett eszközön visszatérnek, akár újratelepítés után, akár anélkül.
 
 ## Hibák és funkciókra vonatkozó kérések
 
-Írjon az **ivnsjdev@gmail.com** címre a fenti Kapcsolat szakaszban található részletekkel – ez a leggyorsabb módja annak, hogy megvizsgálják a hibákat vagy megvizsgálják a funkciót.
+Írjon az **ivnsjdev@gmail.com** címre a fenti Kapcsolat részben felsorolt részletekkel —
+ez a leggyorsabb módja annak, hogy egy hibát megvizsgáljunk, vagy egy funkciót
+mérlegeljünk.
 
 ## Használati feltételek
 
-Az GeoSweeper-ben történő vásárlásokra az Apple [Standard License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) és [Media Services Terms](https://www.apple.com/legal/internet-services/itunes/) szabványa vonatkozik.
+A GeoSweeper alkalmazásban történő vásárlásokra az Apple [Standard License
+Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) és [Media
+Services Terms](https://www.apple.com/legal/internet-services/itunes/) dokumentuma
+vonatkozik.
 
 ## Adatvédelmi szabályzat
 

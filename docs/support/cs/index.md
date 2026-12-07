@@ -1,100 +1,249 @@
 # Podpora GeoSweeper
 
-**Poslední aktualizace:** 20. října 2026
+**Poslední aktualizace:** 8. prosince 2026
 
-GeoSweeper je klasický Hledání min hraný na deskách vyřezaných do skutečné podoby 204 zemí, na mapě Normal nebo Expert, plus dva další světy: režim Classic, volné Hledání min na jakékoli velikosti desky a obtížnosti, a Infinite Tower, nekonečné stoupání. Hraje se plně offline, uchovává váš pokrok pouze na vašem zařízení a nevyžaduje žádný účet ani žádné osobní údaje – úplné podrobnosti naleznete v [Zásadách ochrany osobních údajů](../../privacy/cs/).
+GeoSweeper je klasické Hledání min hrané na hracích plochách vyříznutých do skutečného
+tvaru 204 zemí, na mapě Normal nebo Expert, a k tomu tři další režimy: Classic, volné
+Hledání min na ploše libovolné velikosti a obtížnosti; Infinite Tower, nekonečné
+stoupání; a Reverse Minesweeper, kde miny rozmisťujete, místo abyste se jim vyhýbali.
+Funguje zcela offline, váš postup uchovává pouze ve vašem zařízení a nežádá žádný účet
+ani žádné osobní údaje — všechny podrobnosti najdete v [Zásadách ochrany osobních
+údajů](../../privacy/cs/).
 
 <a id="contact"></a>
 ## Kontakt
 
-Napište na **ivnsjdev@gmail.com** a my vám odpovíme do 2–3 pracovních dnů. Chcete-li získat užitečnou odpověď na první odpověď, uveďte:
+Napište na **ivnsjdev@gmail.com** a odpovíme do 2–3 pracovních dnů. Abyste dostali
+užitečnou odpověď hned napoprvé, uveďte:
 
-- model vašeho zařízení a verze iOS (**Settings → Obecné → Informace**)
-- verze GeoSweeper, zobrazená v dolní části **Settings → About**
-- na které obrazovce nebo režimu jste se nacházeli – konkrétní zemi na mapě Normal nebo Expert, režim Classic nebo Infinite Tower
+- model zařízení a verzi iOS (**Settings → General → About**)
+- verzi GeoSweeper, zobrazenou dole v **Settings → About**
+- ve kterém režimu jste byli — konkrétní země na Normal nebo Expert, Classic, Infinite
+  Tower (Normal nebo Expert), nebo hlavolam Reverse Minesweeper
 - co jste očekávali, že se stane, a co se stalo místo toho
 
 ## Často kladené otázky
 
-### Co je zahrnuto
+### Co aplikace obsahuje
 
-GeoSweeper má tři světy. **Globe** je 204 zemí, z nichž každá se skládá z desky Hledání min podle skutečných obrysů dané země, hraných na jedné ze dvou map, mezi kterými přepínáte v horní části obrazovky: **Normal**, kde má každá země stejně malý podíl min a žádná deska nikdy nevyžaduje hádání, a **Expert**, kde jsou země seskupeny do čtyř úrovní podle velikosti: **Beginner**, **Intermediate**, **Expert** a **Mega**. **Classic** je druhý svět: volné Hledání min na obyčejné obdélníkové desce, kde si sami zvolíte velikost desky a jednu z pěti obtížností, od **Easy** po **Insane**, s **History** vašich dokončených her. **Infinite Tower** je třetí, samostatný svět: nekonečné stoupání, jedna řada po druhé, bez mapy. V Settings lze nastavit motiv hrací desky (**Country themes**, **Classic** nebo **Neon**), styl mapy (**Globe** nebo **Flat**), efekt výbuchu (**Shockwave**, **Embers** nebo **Chain**), zvuk výbuchu, zvuky a haptickou odezvu i jazyk zobrazení. **Your Record** zobrazuje výhry, prohry, míru výher a nejlepší časy pro mapu, na které jste – podle země a na mapě Expert také podle úrovně. **Countries** vám umožňuje procházet a hledat každou zemi, filtrovanou podle dokončených nebo zbývajících.
+GeoSweeper se otevírá v nabídce **Choose a Mode** se čtyřmi režimy; tlačítko **Menu**
+nahoře v každém z nich vás do ní vrátí.
+
+- **Globe** tvoří 204 zemí, každá jako hrací plocha Hledání min vyříznutá podle
+  skutečného obrysu dané země, hraných na jedné ze dvou map, mezi kterými přepínáte
+  nahoře na obrazovce: **Normal**, kde má každá země stejně malý podíl min a žádná
+  plocha nikdy nevyžaduje hádání, a **Expert**, kde jsou země seskupeny do čtyř úrovní
+  podle velikosti: **Beginner**, **Intermediate**, **Expert** a **Mega**.
+- **Classic** je volné Hledání min na obyčejné obdélníkové ploše, kde si sami zvolíte
+  velikost plochy a jednu z pěti obtížností, od **Easy** po **Insane**, s **History**
+  vašich dokončených her.
+- **Infinite Tower** je nekonečné stoupání, řada po řadě, bez mapy, na věži **Normal**
+  nebo **Expert**.
+- **Reverse Minesweeper** hru obrací: každá země je hlavolam, jehož čísla jsou už
+  zobrazena, a vy rozmisťujete miny tak, aby každé číslo sedělo.
+
+Settings zahrnuje motiv hrací plochy (**Country themes**, **Classic** nebo **Neon**),
+styl mapy (**Globe** nebo **Flat**), efekt výbuchu (**Shockwave**, **Embers** nebo
+**Chain**), zvuk výbuchu, zvuk a haptiku a jazyk zobrazení. **Your Record** zobrazuje
+výhry, prohry, procento výher a nejlepší časy pro mapu, na které jste — podle zemí a na
+Expert také podle úrovní. **Countries** umožňuje procházet a vyhledávat všechny země,
+filtrované podle dokončených nebo zbývajících, se zkratkami **Continue**, **Try next** a
+**Surprise me** nahoře.
 
 ### Zařízení a orientace
 
-GeoSweeper potřebuje iOS 17 nebo novější a běží na iPhone a iPadu na výšku i na šířku.
+GeoSweeper vyžaduje iOS 17 nebo novější a běží na iPhonu a iPadu, na výšku i na šířku.
 
 ### Kolik to stojí?
 
-Každý ze tří světů má vlastní bezplatnou zkušební verzi. Prvních 10 zemí, ve kterých hrajete, na kterékoli z map a z jakékoli úrovně včetně Beginner, je zdarma – a jakmile si zahrajete zemi, zůstane hratelná navždy, na obou mapách, dokonce i po uplynutí této zkušební verze. Hraní stejné země na Normal a na Expert se počítá jednou. Režim Classic vám stejným způsobem dává 10 her zdarma. Prvních 10 řádků Infinite Tower je také volných. Vše nad rámec těchto bodů je samostatný, jednorázový nákup – nic v GeoSweeper se neobnovuje ani neúčtuje automaticky a nic, co jste si nekoupili, není nikdy účtováno bez předchozího potvrzení nákupu od společnosti Apple.
+Každý ze čtyř režimů má vlastní bezplatnou zkušební verzi:
+
+- **Globe** — prvních 5 zemí, které hrajete, na kterékoli mapě a z jakékoli úrovně
+  včetně Beginner, je zdarma, a jakmile zemi jednou zahrajete, zůstane navždy znovu
+  hratelná, na obou mapách, i po vyčerpání této zkušební verze. Hraní stejné země na
+  Normal i na Expert se počítá jednou.
+- **Classic** — vašich prvních 5 her je zdarma.
+- **Infinite Tower** — prvních 5 řad je zdarma, na věži Normal i na věži Expert.
+- **Reverse Minesweeper** — můžete zdarma otevřít 2 různé hlavolamy a otevřený hlavolam
+  zůstane navždy znovu hratelný.
+
+Vše nad tyto hranice je jednorázový nákup — nic v GeoSweeper se neobnovuje ani neúčtuje
+automaticky a nic, co jste nekoupili, se nikdy neúčtuje bez předchozího potvrzení nákupu
+od Apple.
 
 ### Odemknutí zbytku mapy
 
-**All Countries** je jediný jednorázový nákup, který trvale odemkne každou zemi, na mapě Normal i na mapě Expert, jakmile vyčerpáte svých 10 zemí zdarma. Neobnovuje se a není předplatným – koupíte jej jednou a je vaše.
+**All Countries** je jediný jednorázový nákup, který trvale odemkne všechny země, na
+mapě Normal i na mapě Expert, jakmile vyčerpáte svých 5 bezplatných zemí. Neobnovuje se
+a není to předplatné — koupíte ho jednou a je váš.
 
 ### Odemknutí režimu Classic
 
-**Classic Lifetime** je jediný jednorázový nákup, který trvale odemkne neomezené hry Classic, jakmile vyčerpáte svých 10 her zdarma. Neobnovuje se a není předplatným – koupíte jej jednou a je vaše.
+**Classic Lifetime** je jediný jednorázový nákup, který trvale odemkne neomezené hry
+Classic, jakmile vyčerpáte svých 5 bezplatných. Neobnovuje se a není to předplatné —
+koupíte ho jednou a je váš.
 
-### Odblokování Infinite Tower
+### Odemknutí Infinite Tower
 
-**Infinite Tower Lifetime** je jednorázový nákup, který trvale odemkne lezení za 10. řadu. Neobnovuje se a není předplatným – koupíte jej jednou a je navždy vaše. GeoSweeper nenabízí žádné předplatné pro Tower ani nic jiného.
+**Infinite Tower Lifetime** je jediný jednorázový nákup, který trvale odemkne stoupání
+nad řadu 5, na věži Normal i na věži Expert. Neobnovuje se a není to předplatné —
+koupíte ho jednou a je navždy váš.
 
-### Zaplatil jsem, ale stále je zamčeno
+### Odemknutí Reverse Minesweeper
 
-Klepněte na **Restore Purchases** v Settings. Tím se znovu zkontroluje, co váš Apple Account vlastní, a znovu ho odemkne – je to zdarma a funguje na jakémkoli zařízení přihlášeném ke stejnému Apple Account, včetně přeinstalace. Pokud se i poté zobrazuje zamčeno, napište nám se svým zařízením a o jaký nákup se jednalo.
+**Unlock Reverse** je jediný jednorázový nákup, který trvale odemkne hlavolam Reverse
+Minesweeper pro každou zemi, jakmile otevřete své 2 bezplatné hlavolamy. Neobnovuje se a
+není to předplatné.
 
-### Reinstaluje přeinstalace něco, co jsem si koupil?
+### Odemknutí všeho najednou
 
-Ne. Nákupy jsou svázány s vaším Apple Account, nikoli s místními soubory aplikace, takže je Restore Purchases přináší zpět po nové instalaci. Na druhou stranu váš záznam podle země na každé mapě a váš postup Infinite Tower jsou pro zařízení místní – přeinstalace je vymaže, stejně jako smazání jakéhokoli souboru.
+**Unlock Everything** je jeden nákup, který poskytne All Countries, Classic Lifetime,
+Infinite Tower Lifetime a Unlock Reverse dohromady. Nabízí se v Settings a na každé
+nákupní obrazovce jen tehdy, když nevlastníte žádný z těchto čtyř; jakmile si koupíte
+kterýkoli z nich, ostatní zůstávají k dispozici samostatně. Stejně jako ostatní je
+jednorázový a GeoSweeper nenabízí předplatné na nic.
+
+### Zaplatil jsem, ale stále je to zamčené
+
+Klepněte na **Restore Purchases** v Settings. Znovu se tím ověří, co vlastní váš Apple
+Account, a znovu se to odemkne — je to zdarma a funguje to na každém zařízení
+přihlášeném ke stejnému Apple Account, i po přeinstalaci. Pokud se poté stále zobrazuje
+jako zamčené, napište nám, jaké máte zařízení a o který nákup šlo.
+
+### Resetuje přeinstalace něco, co jsem si koupil?
+
+Ne. Nákupy jsou vázány na váš Apple Account, ne na místní soubory aplikace, takže je
+Restore Purchases po nové instalaci vrátí. Vaše výsledky pro jednotlivé země na každé
+mapě, historie Classic, postup v Reverse Minesweeper a stoupání v Infinite Tower jsou
+naopak uloženy místně v zařízení — přeinstalace je vymaže, stejně jako by to udělalo
+smazání jakéhokoli souboru.
 
 ### Vrácení peněz
 
-Apple zpracovává všechny refundace za nákupy provedené prostřednictvím App Store – GeoSweeper nemá žádný způsob, jak je vydat přímo. Požádejte o jeden na [reportaproblem.apple.com](https://reportaproblem.apple.com).
+Všechna vrácení peněz za nákupy uskutečněné přes App Store vyřizuje Apple — GeoSweeper
+nemá žádnou možnost je provést přímo. Požádejte o ně na
+[reportaproblem.apple.com](https://reportaproblem.apple.com).
 
 ### Soukromí
 
-GeoSweeper ukládá vaše nastavení a pokrok pouze ve vašem zařízení. Nemá žádný účet, žádné reklamy, žádné analýzy a žádný kód třetích stran jakéhokoli druhu. Úplné podrobnosti jsou uvedeny v [Zásadách ochrany osobních údajů](../../privacy/cs/).
+GeoSweeper ukládá vaše nastavení a postup pouze ve vašem zařízení. Nemá žádný účet,
+žádné reklamy, žádnou analytiku ani žádný kód třetích stran jakéhokoli druhu. Všechny
+podrobnosti najdete v [Zásadách ochrany osobních údajů](../../privacy/cs/).
 
 ### Děti a třídy
 
-GeoSweeper má věkové hodnocení pro běžné publikum. V aplikaci není žádný chat, žádné sdílení, žádná sociální funkce a žádná reklama.
+GeoSweeper má věkové hodnocení pro širokou veřejnost. Nikde v aplikaci není chat,
+sdílení, sociální funkce ani reklama.
 
 ### Normal a Expert
 
-Mapa má dvě obtížnosti a přepínač v horní části mapy mezi nimi kdykoli přepíná. Na obou je deska země stejně velká jako území, ze kterého je vyřezána, takže Rusko je stále širokým polem a Andorra hrstkou dlaždic. **Normal** dává každé zemi stejně malý podíl min, takže se mění pouze velikost, a každou desku Normal lze vyčistit pouze logikou. **Expert** je mapa v podobě, v jaké původně vyšla: miny přibývají s úrovní země, takže největší země jsou zároveň nejhustěji zaminované. Každá mapa si uchovává vlastní pokrok – výhra na Normal rozsvítí zemi pouze na mapě Normal a váš záznam Expert zůstane nedotčen. Noví hráči začínají na Normal, v malé zemi poblíž své vlastní; pokud jste hráli dříve, než Normal existoval, zůstanete na Expert, dokud nepřepnete.
+Mapa má dvě obtížnosti a přepínač nahoře na mapě mezi nimi kdykoli přepne. Na obou je
+hrací plocha země tak velká jako pevnina, ze které je vyříznuta, takže Rusko je stále
+široké pole a Andorra hrstka políček. **Normal** dává každé zemi stejně malý podíl min,
+takže se mění jen velikost, a každou plochu Normal lze dohrát čistě logikou. **Expert**
+je mapa v podobě, v jaké původně vyšla: miny přibývají s úrovní země, takže největší
+země jsou zároveň nejhustěji zaminované. Každá mapa má vlastní postup — výhra na Normal
+rozsvítí zemi jen na mapě Normal a vaše výsledky na Expert zůstanou nedotčené. Noví
+hráči začínají na Normal, na malé zemi poblíž své vlastní; pokud jste hráli dřív, než
+Normal existoval, zůstáváte na Expert, dokud nepřepnete.
 
-### Jak tvary země a obtížnost fungují
+### Jak fungují tvary zemí a obtížnost
 
-Deska každé země je generována z jejího skutečného obrysu – dlaždice existují pouze tam, kde je pevnina, pobřeží ohýbají desku a nejmenší ostrůvky jsou již otevřené jako scenérie. Úroveň (Beginner, Intermediate, Expert nebo Mega) je nastavena podle velikosti země, nikoli vámi zvolenou. Každá hrací plocha Normal a téměř každá hrací plocha Expert je zkontrolována řešitelem, takže ji lze vyčistit pouze logikou a vaše první klepnutí vždy otevře na bezpečnou půdu – mina pod ní nikdy nečeká.
+Hrací plocha každé země se generuje z jejího skutečného obrysu — políčka existují jen
+tam, kde je pevnina, pobřeží plochu ohýbají a nejmenší ostrovy jsou rovnou odkryté jako
+kulisa. Úroveň (Beginner, Intermediate, Expert nebo Mega) určuje velikost země, ne vy.
+Každá plocha Normal a téměř každá plocha Expert je zkontrolována řešičem, aby šla dohrát
+čistě logikou, a vaše první klepnutí vždy odkryje bezpečný terén — pod ním nikdy nečeká
+mina.
 
 ### Jak funguje režim Classic
 
-Classic je obyčejné Hledání min, hrané po vašem. Sami nastavíte šířku a výšku desky a vyberete jednu z pěti obtížností – **Easy**, **Medium**, **Hard**, **Expert** nebo **Insane** – která určuje, jak hustě je deska zaminovaná. Stejně jako na mapě je každá deska sestavena tak, aby ji bylo možné vyřešit pouze logikou, a vaše první klepnutí vždy otevře na bezpečnou půdu. **History** uchovává velikost, obtížnost, čas a výsledek každé dokončené hry, uložené pouze ve vašem zařízení. Prvních 10 her Classic je zdarma; poté **Classic Lifetime** odemkne neomezené hraní.
+Classic je obyčejné Hledání min hrané po vašem. Sami nastavíte šířku a výšku plochy a
+zvolíte jednu z pěti obtížností — **Easy**, **Medium**, **Hard**, **Expert** nebo
+**Insane** — která určuje, jak hustě je plocha zaminovaná. Stejně jako na mapě je každá
+plocha sestavena tak, aby šla dohrát čistě logikou, a vaše první klepnutí vždy odkryje
+bezpečný terén. **History** uchovává velikost, obtížnost, čas a výsledek každé dokončené
+hry, uložené pouze ve vašem zařízení. Vašich prvních 5 her Classic je zdarma;
+**Classic Lifetime** poté odemkne neomezené hraní.
 
-### Jak Infinite Tower vlastně funguje
+### Jak Infinite Tower doopravdy funguje
 
-Otevřete každou bezpečnou destičku v řadě, abyste odemkli řadu výše; trefit minu a ta řada začíná znovu. Od řady 100 nahoru vás zásah do miny také srazí o několik řad zpět dolů, nejen na vrchol aktuálního řádku – to je zde uvedeno, protože je snadné minout, dokud se to nestane. Hustota dolu se zvyšuje, čím výše stoupáte. Váš řádek, zobrazovaná oblast a vymazané řádky se ukládají po každém řádku, takže zavření aplikace vás nikdy nebude stát pokrok, který jste již nastavili.
+Odkryjte všechna bezpečná políčka v řadě, abyste odemkli řadu nad ní; šlápnete na minu a
+ta řada začíná znovu. Od řady 100 výš vás šlápnutí na minu také srazí o několik řad
+dolů, ne jen na začátek aktuální řady — uvádíme to zde, protože je snadné to
+přehlédnout, dokud se to nestane. Hustota min roste, čím výš stoupáte. Přepínač nahoře v
+Tower vybírá mezi dvěma samostatnými stoupáními: **Normal**, kde je každá řada široká 12
+políček, a **Expert**, kde je každá řada široká 24. Každé má vlastní postup, takže vás
+přepnutí nikdy nestojí řadu na tom druhém. Noví hráči začínají na Normal; pokud jste už
+stoupali dřív, než Normal existoval, zůstáváte na Expert, dokud nepřepnete. Vaše řada,
+výřez zobrazení a dokončené řady se ukládají průběžně během hraní, takže vás zavření
+aplikace nikdy nepřipraví o postup, který už máte.
 
-### Kam šla data
+### Jak funguje Reverse Minesweeper
 
-Deska, kterou aktivně řešíte – každá destička a vlajka – existuje pouze v paměti, když jste na ní, ve všech třech světech. Zavřete aplikaci uprostřed desky a tato deska je navždy pryč; do vašeho záznamu nebo historie Classic se uloží pouze dokončená výhra nebo prohra. Designově neexistuje žádné vrácení a žádné automatické ukládání střední desky.
+Každý hlavolam je hrací plocha země s již zobrazenými čísly. Každé číslo udává počet min
+v osmi políčkách, která se ho dotýkají, včetně úhlopříčných. Klepnutím na políčko na něj
+umístíte minu a dalším klepnutím ji odeberete. Jakmile umístíte tolik min, kolik ukazuje
+počítadlo, klepněte na **Check mines**: pokud každé číslo sedí, hlavolam je vyřešen;
+pokud ne, čísla, která nesedí, zčervenají, abyste viděli, které nápovědy opravit.
+Prohrát nelze — hlavolam je vždy jen nevyřešený, nebo vyřešený. **How to play** vás
+provede příkladem. **Continue** vás vrátí k poslednímu nedokončenému hlavolamu,
+**Try next** navrhne takový, který jste ještě neotevřeli, a **Surprise me** vybere
+náhodný. Seznam filtrujte podle **All**, **Unsolved** nebo **Completed**, nebo hledejte
+mezi všemi zeměmi podle názvu.
 
-### Settings a dostupnost
+### Připomenutí
 
-Zvuk a haptika mají v Settings každý svůj vlastní přepínač, nezávislý na tichém přepínači vašeho zařízení a nastavení Reduce Motion. Motiv desky, efekt exploze a zvuk výbuchu jsou kosmetické – nikdy nemění to, co je pod dlaždicí. Nástroj pro výběr jazyka v aplikaci je záměrně oddělený od systémového jazyka vašeho zařízení: jakmile si jazyk vyberete, následná změna jazyka telefonu GeoSweeper nevysune zpod vás.
+Na uvítací obrazovce při prvním otevření GeoSweeper se iOS zeptá, zda aplikace smí
+posílat oznámení. Pokud je povolíte, GeoSweeper pošle nejvýše dvě připomenutí, když
+přestanete hrát: jedno po třech dnech, jedno po sedmi, večer, a pak už nic. Otevřete
+aplikaci a obě se odloží. Chcete-li je vypnout, přejděte ve svém zařízení do
+**Settings → Notifications → GeoSweeper** — aplikace se už znovu nezeptá.
+
+### Dostupná aktualizace
+
+Jednou denně GeoSweeper zkontroluje, zda je v App Storu novější verze. Když je, objeví
+se na tlačítku Settings tečka a Settings zobrazí oznámení **Update available** s
+tlačítkem **Update**, které otevře App Store. Oznámení můžete skrýt; vrátí se, až když
+vyjde další verze. Kontrola o vás ani o vašem postupu nic neposílá — viz [Zásady ochrany
+osobních údajů](../../privacy/cs/).
+
+### Kam se poděla data
+
+Hrací plocha, kterou právě řešíte — každé políčko a vlajka — existuje jen v paměti,
+dokud na ní jste, na mapě, v Classic i v Reverse Minesweeper. Zavřete aplikaci uprostřed
+plochy a ta plocha je navždy pryč; do vašich výsledků nebo historie Classic se uloží jen
+dokončená výhra nebo prohra a jen vyřešený hlavolam Reverse Minesweeper se označí jako
+vyřešený. Vrácení tahu ani automatické ukládání uprostřed plochy záměrně neexistuje.
+Výjimkou je Infinite Tower: ukládá průběžně během stoupání.
+
+### Nastavení a přístupnost
+
+Zvuk a haptika mají v Settings každý svůj vlastní přepínač, nezávislý na přepínači
+ztišení vašeho zařízení a na nastavení Omezit pohyb. Motiv hrací plochy, efekt výbuchu a
+zvuk výbuchu jsou čistě kosmetické — nikdy nemění, co je pod políčkem. Výběr jazyka v
+aplikaci je záměrně oddělený od systémového jazyka zařízení: jakmile si jazyk zvolíte,
+pozdější změna jazyka telefonu GeoSweeper nepřepne bez vašeho vědomí.
 
 ### Přeinstalace a ztráta dat
 
-Smazáním GeoSweeper smažete z tohoto zařízení vaše nastavení, váš záznam pro zemi na obou mapách, vaši historii režimu Classic a váš pokrok v Infinite Tower – neexistuje žádná kopie serveru, kterou by bylo možné později obnovit. Výjimkou jsou nákupy: jsou svázány s vaším Apple Account a vrátí se s **Restore Purchases** na libovolném zařízení, které je k němu přihlášeno, bez ohledu na to, zda je znovu nainstalováno nebo ne.
+Smazáním GeoSweeper se z daného zařízení smažou vaše nastavení, výsledky pro jednotlivé
+země na obou mapách, historie Classic, postup v Reverse Minesweeper a obě stoupání v
+Infinite Tower — neexistuje žádná kopie na serveru, ze které by je šlo poté obnovit.
+Výjimkou jsou nákupy: jsou vázány na váš Apple Account a vrátí se přes
+**Restore Purchases** na každém zařízení k němu přihlášeném, ať už po přeinstalaci, nebo
+ne.
 
 ## Chyby a požadavky na funkce
 
-Napište na **ivnsjdev@gmail.com** s podrobnostmi ze sekce Kontakt výše – to je nejrychlejší způsob, jak zjistit chybu nebo zvážit funkci.
+Napište na **ivnsjdev@gmail.com** s podrobnostmi z oddílu Kontakt výše — je to
+nejrychlejší způsob, jak nechat chybu prověřit nebo funkci zvážit.
 
 ## Podmínky použití
 
-Nákupy v GeoSweeper se řídí [Standard License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) a [Media Services Terms](https://www.apple.com/legal/internet-services/itunes/) společnosti Apple.
+Nákupy v GeoSweeper se řídí dokumenty Apple [Standard License
+Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) a [Media
+Services Terms](https://www.apple.com/legal/internet-services/itunes/).
 
 ## Zásady ochrany osobních údajů
 

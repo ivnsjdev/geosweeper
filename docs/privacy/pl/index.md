@@ -1,103 +1,258 @@
 # Polityka prywatności dla GeoSweeper
 
-**Data wejścia w życie:** 26 września 2026 r
+**Data wejścia w życie:** 7 grudnia 2026 r.
 
-**Ostatnia aktualizacja:** 20 października 2026 r
+**Ostatnia aktualizacja:** 8 grudnia 2026 r.
 
 ## Krótka wersja
 
-GeoSweeper nie gromadzi, nie przekazuje, nie sprzedaje ani nie udostępnia żadnych danych osobowych. Każda plansza, na której grasz, każde wybrane ustawienie i każdy wyczyszczony kraj są przechowywane tylko na Twoim urządzeniu. Nic nie jest do nas przesyłane i nie ma w ogóle konta, które można by utworzyć. Jedyny ruch sieciowy, jaki kiedykolwiek generuje GeoSweeper, to rozmowa StoreKit z Apple podczas dokonywania lub przywracania zakupu oraz strony, które celowo otwierasz z łącza w aplikacji (ta witryna lub własne strony prawne Apple) — oba zostały omówione poniżej i żadne z nich nie wiąże się z niczym innym.
+GeoSweeper nie gromadzi, nie przekazuje, nie sprzedaje ani nie udostępnia żadnych danych
+osobowych. Każda plansza, na której grasz, każde wybrane ustawienie i każdy ukończony
+kraj są przechowywane tylko na Twoim urządzeniu. Nic nie jest do nas wysyłane i w ogóle
+nie ma konta do założenia. GeoSweeper łączy się z czymkolwiek tylko w trzech
+przypadkach: gdy StoreKit komunikuje się z Apple podczas dokonywania lub przywracania
+zakupu, gdy raz dziennie sprawdzany jest App Store pod kątem nowszej wersji GeoSweeper,
+oraz gdy celowo otwierasz strony z linku w aplikacji (tę witrynę, App Store lub strony
+prawne samego Apple). Wszystkie trzy przypadki opisano poniżej i żaden z nich nie
+przenosi Twoich postępów ani żadnego Twojego identyfikatora. Dwa przypomnienia, które
+GeoSweeper może wysłać, są planowane na Twoim urządzeniu i nigdy nie przechodzą przez
+serwer.
 
 ## Kim jesteśmy
 
-GeoSweeper został opracowany przez Ivana Cayabyaba. Pytania dotyczące tych zasad lub aplikacji można przesyłać na adres ivnsjdev@gmail.com.
+GeoSweeper tworzy Ivan Cayabyab. Pytania dotyczące tej polityki lub aplikacji można
+wysyłać na adres ivnsjdev@gmail.com.
 
 ## Co i gdzie przechowuje aplikacja
 
-Wszystko poniżej znajduje się tylko na Twoim urządzeniu, w jednym z trzech miejsc: „UserDefaults” (małe wartości ustawień), plik JSON w folderze Application Support aplikacji lub lokalna baza danych SQLite.
+Wszystko, co wymieniono poniżej, znajduje się tylko na Twoim urządzeniu, w jednym z
+trzech miejsc: `UserDefaults` (niewielkie wartości ustawień), pliki JSON we własnym
+folderze Application Support aplikacji lub lokalne bazy danych SQLite.
 
-| Co | Magazyn podstawowy | Wysłane automatycznie do nas? |
+| Co | Główne miejsce przechowywania | Wysyłane automatycznie do nas? |
 |---|---|---|
-| Ustawienia wyświetlania — motyw planszy, kolor neonu, efekt eksplozji, dźwięk wybuchu, projekcja mapy (kula lub płaska), poziom trudności mapy (Normal lub Expert), włączenie/wyłączenie dźwięku i elementów dotykowych | `UserDefaults` | Nie |
-| Language wybrałeś w aplikacji | `UserDefaults` | Nie |
-| Księgowanie z podpowiedzią oceny — daty, w których GeoSweeper poprosił system iOS o wyświetlenie natywnego arkusza ocen oraz który kamień milowy spowodował wyświetlenie ostatniego | `UserDefaults` | Nie |
-| Liczniki darmowych gier — ile z Twoich 10 darmowych krajów na mapie i 10 darmowych gier Classic zostało wykorzystanych | `UserDefaults` | Nie |
-| Rekord w poszczególnych krajach — zwycięstwa, porażki, najlepszy czas i moment odblokowania, dla każdego kraju, w którym grałeś, prowadzony osobno dla każdej mapy | Dwa pliki JSON w folderze Application Support aplikacji: `progress.json` dla Expert i `progress-normal.json` dla Normal | Nie |
+| Ustawienia wyświetlania — motyw planszy, kolor neonu, efekt eksplozji, dźwięk wybuchu, projekcja mapy (globus lub płaska), poziom trudności mapy (Normal lub Expert), poziom trudności Infinite Tower (Normal lub Expert), dźwięk i haptyka wł./wył. | `UserDefaults` | Nie |
+| Język wybrany w aplikacji | `UserDefaults` | Nie |
+| Tryb, w który grałeś ostatnio, oraz które ekrany powitalne i ekrany z zasadami gry już widziałeś | `UserDefaults` | Nie |
+| Kraj, który ostatnio zacząłeś na każdej mapie, aby skrót **Continue** mógł Cię do niego zabrać | `UserDefaults` | Nie |
+| Rozmiar planszy i poziom trudności, które ostatnio wybrałeś w trybie Classic | `UserDefaults` | Nie |
+| Postępy w Reverse Minesweeper — które łamigłówki otworzyłeś, które rozwiązałeś i którą otworzyłeś ostatnio | `UserDefaults` | Nie |
+| Dane prośby o ocenę — daty, w których GeoSweeper poprosił iOS o wyświetlenie systemowego okna oceny, oraz który kamień milowy wywołał ostatnie z nich | `UserDefaults` | Nie |
+| Dane sprawdzania aktualizacji — kiedy GeoSweeper ostatnio sprawdzał App Store, najnowszy numer wersji, jaki tam zobaczył, oraz które powiadomienie o aktualizacji już widziałeś lub ukryłeś | `UserDefaults` | Nie |
+| Liczniki okresu próbnego — ile z Twoich 5 darmowych krajów na mapie i 5 darmowych gier Classic już wykorzystałeś | `UserDefaults` | Nie |
+| Wyniki dla każdego kraju — wygrane, przegrane, najlepszy czas i moment odblokowania, dla każdego kraju, w który grałeś, prowadzone osobno dla każdej mapy | Dwa pliki JSON w folderze Application Support aplikacji: `progress.json` dla Expert i `progress-normal.json` dla Normal | Nie |
 | Historia trybu Classic — rozmiar planszy, poziom trudności, liczba min, czas oraz wygrana lub przegrana każdej ukończonej gry Classic | Plik JSON (`Classic/history.json`) w folderze Application Support aplikacji | Nie |
-| Postęp Infinite Tower — osiągnięty wiersz, zapisana rzutnia i wyczyszczone wiersze | Lokalna baza danych SQLite | Nie |
+| Postępy w Infinite Tower — osiągnięty rząd, zapisany widok i ukończone rzędy, prowadzone osobno dla każdej wieży | Dwie lokalne bazy danych SQLite: `Tower/world.sqlite` dla Expert i `Tower/world-normal.sqlite` dla Normal | Nie |
+| Przypomnienia, na które się zgodziłeś — dwa zaplanowane powiadomienia opisane poniżej | Własny harmonogram powiadomień iOS na Twoim urządzeniu | Nie |
 
-Żadna z tych informacji nie jest przesyłana, sprzedawana ani udostępniana nikomu, w tym nam. Własny ruch StoreKit (poniżej) i linki zewnętrzne, na które klikasz (również poniżej), nie przenoszą żadnego z nich. Kopia zapasowa urządzenia iOS może zawierać te pliki w ramach kopii zapasowej aplikacji jako całości — ta kopia zapasowa jest inicjowana przez Ciebie lub przez iOS, a nie przez GeoSweeper i pozostaje wszędzie tam, gdzie ją wyślesz (iCloud lub Twój komputer), a nie u nas.
+Nic z tego nie jest przesyłane, sprzedawane ani udostępniane nikomu, w tym nam. Własny
+ruch StoreKit, sprawdzanie aktualizacji i linki zewnętrzne, w które stukasz (wszystko
+opisane poniżej), nie przenoszą niczego z tych danych. Kopia zapasowa urządzenia iOS
+może zawierać te pliki w ramach tworzenia kopii zapasowej całej aplikacji — taką kopię
+inicjujesz Ty lub iOS, nigdy GeoSweeper, i pozostaje ona tam, dokąd ją wyślesz (iCloud
+lub Twój komputer), a nie u nas.
 
 ## Bez konta, bez logowania, bez chmury
 
-GeoSweeper nigdy nie pyta o imię i nazwisko, adres e-mail, numer telefonu, datę urodzenia ani inne dane identyfikujące — nie ma się czym logować, bo nie ma konta. Twoje postępy nie są synchronizowane za pośrednictwem iCloud, CloudKit ani żadnej innej usługi: są dostępne tylko na urządzeniu, na którym grasz. Zagraj w ten sam kraj na drugim urządzeniu i tam wszystko zacznie się od nowa, ponieważ nie ma nigdzie kopii serwera, z której można by przeprowadzić synchronizację.
+GeoSweeper nigdy nie prosi o imię, adres e-mail, numer telefonu, datę urodzenia ani
+żadne inne dane identyfikujące — nie ma się do czego logować, bo nie ma konta. Twoje
+postępy nie są synchronizowane przez iCloud, CloudKit ani żadną inną usługę: istnieją
+tylko na urządzeniu, na którym grasz. Zagraj w ten sam kraj na drugim urządzeniu, a
+zacznie się tam od nowa, ponieważ nigdzie nie ma kopii na serwerze, z której można by
+synchronizować.
 
-## Wszystko, co celowo nie zostało zachowane
+## Co celowo nie jest zapisywane
 
-Plansza, na której się znajdujesz – każda otwarta płytka, każda umieszczona flaga – jest przechowywana tylko w pamięci podczas gry. Dotyczy to wszystkich trzech światów: mapy (Normal lub Expert), trybu Classic i Infinite Tower. Zamknij aplikację w połowie gry, a plansza zniknie; nigdy nie jest zapisywany na dysku i nie ma funkcji automatycznego zapisywania, z której można wznowić niedokończoną planszę. Tylko *dokończony* mecz (wygrana lub przegrana) aktualizuje opisany powyżej rekord w podziale na kraje lub historię trybu Classic.
+Plansza, na której właśnie grasz — każde odkryte pole, każda postawiona flaga — jest
+przechowywana tylko w pamięci podczas gry. Dotyczy to mapy (Normal lub Expert), trybu
+Classic oraz Reverse Minesweeper, gdzie miny postawione na nierozwiązanej łamigłówce nie
+są zapisywane. Zamknij aplikację w trakcie gry, a ta plansza zniknie; nigdy nie jest
+zapisywana na dysku i nie ma automatycznego zapisu, z którego można by wznowić
+niedokończoną planszę. Tylko *ukończona* gra (wygrana lub przegrana) aktualizuje wyniki
+dla kraju lub historię Classic i tylko rozwiązana łamigłówka oznacza łamigłówkę Reverse
+Minesweeper jako rozwiązaną. Infinite Tower jest jedynym wyjątkiem, celowo: rząd, na
+którym jesteś, jest zapisywany po każdym ruchu, jak opisano powyżej.
 
-## Jedna rzecz, która brzmi, jakby nie była lokalna
+## Jedyna rzecz, która brzmi, jakby nie była lokalna
 
-Przy pierwszym uruchomieniu aplikacji mapa otwiera się w pobliżu Twojego kraju — na nim lub na małym kraju niedaleko, tak aby pierwsza plansza poszła szybko. Pochodzi to z **ustawień regionu** Twojego urządzenia (kraju powiązanego z Twoim językiem i ustawieniami regionalnymi, tego samego, którego iOS używa do wybierania klawiatury i kalendarza), a nie z GPS, Wi-Fi lub jakiejkolwiek innej formy śledzenia lokalizacji. GeoSweeper nie żąda dostępu do lokalizacji i nie może odczytać współrzędnych, nawet gdyby chciał.
+Przy pierwszym uruchomieniu aplikacji mapa otwiera się w pobliżu Twojego kraju — na nim
+albo na małym kraju w pobliżu, aby pierwsza plansza poszła szybko. Wynika to z
+**ustawienia regionu** na Twoim urządzeniu (kraju powiązanego z Twoim językiem i
+ustawieniami regionalnymi, tego samego, którego iOS używa do wyboru klawiatury i
+kalendarza), a nie z GPS, Wi-Fi ani żadnej innej formy śledzenia lokalizacji. GeoSweeper
+nie prosi o dostęp do lokalizacji i nie mógłby odczytać Twoich współrzędnych, nawet
+gdyby chciał.
+
+## Przypomnienia
+
+Na ekranie powitalnym, przy pierwszym otwarciu GeoSweeper, iOS pyta, czy aplikacja może
+wysyłać Ci powiadomienia. To jedyny raz, kiedy GeoSweeper o to pyta, i możesz odmówić;
+aplikacja działa dokładnie tak samo w obu przypadkach. Jeśli się zgodzisz, GeoSweeper
+zaplanuje najwyżej dwa przypomnienia: jedno trzy dni po ostatnim otwarciu aplikacji i
+jedno siedem dni po nim, każde dostarczane o 19:00 Twojego czasu lokalnego. Za każdym
+razem, gdy otwierasz aplikację, oba są przesuwane, więc ktoś, kto dalej gra, nigdy nie
+zobaczy żadnego z nich, a po drugim nie ma już kolejnych.
+
+Przypomnienia są powiadomieniami lokalnymi: planuje je na Twoim urządzeniu sam iOS, nie
+są wysyłane z serwera, a GeoSweeper nie ma usługi powiadomień push, tokenu urządzenia
+ani żadnego sposobu, by wysłać Ci cokolwiek spoza aplikacji. Ich treść jest stała —
+krótkie zaproszenie do powrotu na mapę — i nie zawiera żadnych danych o postępach ani
+niczego promocyjnego. Możesz je w każdej chwili wyłączyć w
+**Settings → Notifications → GeoSweeper** na swoim urządzeniu; aplikacja nie zapyta
+ponownie.
+
+## Sprawdzanie aktualizacji
+
+Najwyżej raz dziennie, gdy otwierasz GeoSweeper, aplikacja pyta publiczną usługę
+wyszukiwania App Store firmy Apple (`itunes.apple.com/lookup`), która wersja GeoSweeper
+jest obecnie w App Store. Zapytanie zawiera tylko własny identyfikator App Store
+aplikacji GeoSweeper, który jest taki sam dla wszystkich — żadnego konta, żadnego
+identyfikatora urządzenia, żadnych postępów i niczego o tym, jak grasz. Odpowiedzią jest
+numer wersji. Jeśli jest nowszy niż ten, którego używasz, na przycisku Settings pojawia
+się kropka, a w Settings powiadomienie z linkiem do strony aplikacji w App Store. Numer
+wersji jest przechowywany na Twoim urządzeniu, aby powiadomienie mogło samo zniknąć po
+aktualizacji.
+
+Jak przy każdym zapytaniu w internecie, serwer Apple widzi adres IP Twojego urządzenia,
+gdy odpowiada. Zajmuje się tym Apple zgodnie z [Polityką prywatności
+Apple](https://www.apple.com/legal/privacy/), a nie my: GeoSweeper nigdy nie otrzymuje
+Twojego adresu IP, a my nie mamy serwera, do którego zapytanie mogłoby trafić. Jeśli
+sprawdzenie się nie powiedzie, na przykład dlatego, że jesteś offline, nic się nie
+dzieje, a aplikacja spróbuje ponownie później.
 
 ## Uprawnienia
 
-GeoSweeper nie żąda żadnych uprawnień systemowych. Nigdy nie prosi o aparat, bibliotekę zdjęć, mikrofon, lokalizację, kontakty, kalendarz, dane dotyczące zdrowia, dane o ruchu ani powiadomienia push i nigdy nie pojawia się żaden monit o pozwolenie. Odpowiada to dokładnie plikowi „Info.plist” aplikacji: nie ma w nim ani jednego wpisu opisu użycia.
+Jedynym uprawnieniem, o które GeoSweeper kiedykolwiek prosi, jest wysyłanie powiadomień,
+na potrzeby dwóch opisanych wyżej przypomnień. Nigdy nie prosi o dostęp do aparatu,
+biblioteki zdjęć, mikrofonu, lokalizacji, kontaktów, kalendarza, danych o zdrowiu ani
+danych o ruchu. Odpowiada to plikowi `Info.plist` aplikacji: nie ma w nim ani jednego
+wpisu z opisem użycia, ponieważ uprawnienie do powiadomień go nie wymaga.
 
 ## Zakupy
 
-GeoSweeper można pobrać bezpłatnie, a każdy z jego trzech światów ma własny bezpłatny okres próbny. Twoje pierwsze 10 krajów — na dowolnej z map, dowolny poziom, w tym Beginner — jest bezpłatne, a gdy już zagrasz w dany kraj, będzie można w nim grać na stałe, na obu mapach, nawet po zakończeniu tego okresu próbnego. Tryb Classic daje Ci w ten sam sposób 10 darmowych gier. Infinite Tower jest bezpłatny do wiersza 10. Poza tymi punktami istnieją trzy niezależne zakupy, wszystkie jednorazowe, nie podlegające zużyciu, oferowane za pośrednictwem StoreKit firmy Apple i przetwarzane w całości przez firmę Apple:
+GeoSweeper można pobrać za darmo, a każdy z jego czterech trybów ma własny darmowy okres
+próbny. Twoje pierwsze 5 krajów — na dowolnej mapie, z dowolnego poziomu, łącznie z
+Beginner — jest darmowych, a gdy już zagrasz w dany kraj, pozostaje on dostępny do
+ponownej gry na zawsze, na obu mapach, nawet po wyczerpaniu tego okresu próbnego. Tryb
+Classic daje Ci w ten sam sposób 5 darmowych gier. Infinite Tower jest darmowy do rzędu
+5, zarówno na wieży Normal, jak i na wieży Expert. Reverse Minesweeper pozwala za darmo
+otworzyć 2 różne łamigłówki, a każda otwarta łamigłówka pozostaje dostępna do ponownej
+gry na zawsze. Poza tymi limitami istnieją cztery niezależne zakupy i jeden pakiet,
+wszystkie jednorazowe, niekonsumpcyjne, oferowane przez StoreKit firmy Apple i w całości
+przetwarzane przez Apple:
 
-- **All Countries** — jednorazowy zakup niekonsumpcyjny, który na stałe odblokowuje
-  wszystkie 204 kraje zarówno na mapie Normal, jak i na mapie Expert. Nic w tym nie jest odnawialne.
-- **Classic Lifetime** — jednorazowy zakup niekonsumpcyjny, który na stałe odblokowuje
-  nieograniczone gry Classic po wykorzystaniu Twoich 10 darmowych. Nic w tym nie jest odnawialne.
-- **Infinite Tower Lifetime** — jednorazowy zakup niekonsumpcyjny, który na stałe odblokowuje
-  wspinaczkę powyżej rzędu 10. Nic w tym zakresie również nie jest odnawiane, a GeoSweeper nie oferuje żadnego rodzaju subskrypcji.
+- **All Countries** — na stałe odblokowuje wszystkie 204 kraje zarówno na mapie Normal,
+  jak i na mapie Expert.
+- **Classic Lifetime** — na stałe odblokowuje nieograniczone gry Classic po
+  wykorzystaniu Twoich 5 darmowych.
+- **Infinite Tower Lifetime** — na stałe odblokowuje wspinaczkę powyżej rzędu 5 na obu
+  wieżach.
+- **Unlock Reverse** — na stałe odblokowuje łamigłówkę Reverse Minesweeper dla każdego
+  kraju.
+- **Unlock Everything** — jeden zakup, który daje naraz wszystkie cztery powyższe. Jest
+  oferowany tylko wtedy, gdy nie posiadasz żadnego z tych czterech.
 
-Każdą płatność przetwarza Apple, a nie GeoSweeper. Żaden numer karty, adres rozliczeniowy ani dane uwierzytelniające Apple Account nie są dla nas nigdy widoczne — StoreKit informuje jedynie aplikację, czego potrzebuje, aby wyświetlić zaporę płatniczą i udzielić dostępu: cenę do wyświetlenia oraz informację, czy aktualnie posiadasz każdy przedmiot. Odpowiedzi te pozostają na Twoim urządzeniu; GeoSweeper nie prowadzi własnego serwera zakupów i nie ma dokąd ich wysyłać. Przywrócenie zakupów wymaga od Apple ponownego potwierdzenia, co posiada Twój Apple Account i zastosowania odpowiedzi lokalnie — nie tworzy ani nie przesyła żadnego nowego rekordu.
+Żaden z nich się nie odnawia, a GeoSweeper nie oferuje żadnej subskrypcji.
 
-Zobacz także [App Store & Privacy](https://www.apple.com/legal/privacy/data/en/appstore/), [Media Services Terms](https://www.apple.com/legal/internet-services/itunes/) i [Standardową umowę EULA](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) firmy Apple, które regulują sam zakup.
+Każdą płatność przetwarza Apple, a nie GeoSweeper. Żaden numer karty, adres
+rozliczeniowy ani dane logowania do Apple Account nie są dla nas nigdy widoczne —
+StoreKit przekazuje aplikacji tylko to, czego potrzebuje, by wyświetlić ekran zakupu i
+przyznać dostęp: cenę do wyświetlenia oraz to, czy obecnie posiadasz każdy z produktów.
+Te odpowiedzi pozostają na Twoim urządzeniu; GeoSweeper nie prowadzi własnego serwera
+zakupów i nie ma ich dokąd wysłać. Przywracanie zakupów prosi Apple o ponowne
+potwierdzenie, co posiada Twój Apple Account, i stosuje odpowiedź lokalnie — nie tworzy
+ani nie przesyła żadnego nowego rekordu.
 
-## Wsparcie komunikacji
+Zobacz też dokumenty Apple [App Store &
+Privacy](https://www.apple.com/legal/privacy/data/en/appstore/), [Media Services
+Terms](https://www.apple.com/legal/internet-services/itunes/) oraz [Standard
+EULA](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/), które regulują
+sam zakup.
 
-Jeśli wyślesz e-mail do ivnsjdev@gmail.com, otrzymamy Twój adres e-mail, niezależnie od tego, co napiszesz, i każdy załącznik, który zdecydujesz się dodać. Używamy ich wyłącznie w celu udzielenia Ci odpowiedzi i rozwiązania problemu, o którym napisałeś – naszą podstawą prawną jest nasz prawnie uzasadniony interes polegający na odpowiadaniu osobom, które się z nami kontaktują. Ta skrzynka pocztowa to standardowe konto Gmail, przetwarzane przez firmę Google LLC zgodnie z [Polityką prywatności Google](https://policies.google.com/privacy) i hostowane w infrastrukturze, która może znajdować się poza Twoim krajem, dlatego też ten transfer został tutaj ujawniony. Przechowujemy e-maile dotyczące pomocy technicznej przez okres do 24 miesięcy, a następnie je usuwamy; w każdej chwili możesz poprosić nas o wcześniejsze usunięcie konkretnego e-maila, pisząc na ten sam adres.
+## Korespondencja z pomocą techniczną
+
+Jeśli napiszesz na ivnsjdev@gmail.com, otrzymamy Twój adres e-mail, wszystko, co
+napiszesz, oraz każdy załącznik, który zdecydujesz się dodać. Używamy tego wyłącznie,
+aby Ci odpowiedzieć i rozwiązać problem, w sprawie którego piszesz — naszą podstawą
+prawną jest nasz prawnie uzasadniony interes w odpowiadaniu osobom, które się z nami
+kontaktują. Ta skrzynka to zwykłe konto Gmail, przetwarzane przez Google LLC zgodnie z
+[Polityką prywatności Google](https://policies.google.com/privacy) i utrzymywane na
+infrastrukturze, która może znajdować się poza Twoim krajem, dlatego ten transfer jest
+tu ujawniony. Przechowujemy e-maile do pomocy technicznej przez maksymalnie 24 miesiące,
+a następnie je usuwamy; w każdej chwili możesz poprosić o wcześniejsze usunięcie
+konkretnego e-maila, pisząc na ten sam adres.
 
 ## Linki zewnętrzne
 
-Zapory GeoSweeper zawierają łącza do polityki prywatności tej witryny i standardowej umowy EULA firmy Apple; Settings może zawierać łącze do strony z recenzją App Store. Do żadnego z tych linków nie są dołączane żadne dane użytkownika ani identyfikator aplikacji — są to zwykłe adresy URL, takie same dla wszystkich.
+Ekrany zakupu w GeoSweeper zawierają linki do polityki prywatności tej witryny i do
+Standard EULA firmy Apple. Settings może zawierać link do strony pisania recenzji w App
+Store oraz, gdy dostępna jest aktualizacja, do strony GeoSweeper w App Store. Do żadnego
+z tych linków nie są dołączane żadne dane użytkownika ani identyfikator specyficzny dla
+aplikacji — to zwykłe adresy URL, takie same dla wszystkich.
 
-## Nie ma nic do stawiania
+## Nic do obstawiania
 
-GeoSweeper nie ma waluty w aplikacji, nie ma łupów, nie ma losowań nagród ani nie ma funkcji umożliwiającej obstawianie lub obstawianie wyniku. Każdy zakup to stała, ujawniona cena za stały lub ograniczony czasowo dostęp do treści; nic nie można wygrać, przegrać ani postawić.
+GeoSweeper nie ma waluty w aplikacji, łupów, losowań nagród ani żadnej funkcji, w której
+stawia się lub obstawia wynik. Każdy zakup to stała, jawna cena za stały dostęp do
+treści; niczego nie można wygrać, przegrać ani postawić.
 
 ## Czego NIE robimy
 
-- Żadnych analiz, raportów o awariach ani jakiejkolwiek telemetrii
-- Brak reklam, brak sieci reklamowych i brak identyfikatorów reklamowych
-- Brak śledzenia między aplikacjami i witrynami oraz brak brokerów danych
-- Żadnych kont, żadnego logowania, żadnych haseł
-- Brak aparatu, biblioteki zdjęć, mikrofonu, kontaktów, dokładnej lub przybliżonej lokalizacji ani danych zdrowotnych
-- Brak uczenia modeli uczenia maszynowego na Twoich danych
-- Żadnych zewnętrznych zestawów SDK — jedyny kod w tej aplikacji jest nasz własny
+- Żadnej analityki, raportowania awarii ani telemetrii jakiegokolwiek rodzaju
+- Żadnych reklam, sieci reklamowych ani identyfikatorów reklamowych
+- Żadnego śledzenia między aplikacjami lub witrynami i żadnych brokerów danych
+- Żadnych kont, logowania ani haseł
+- Żadnego serwera powiadomień push — dwa przypomnienia są planowane na Twoim urządzeniu
+- Żadnego aparatu, biblioteki zdjęć, mikrofonu, kontaktów, dokładnej ani przybliżonej
+  lokalizacji, ani danych o zdrowiu
+- Żadnego trenowania modeli uczenia maszynowego na Twoich danych
+- Żadnych zewnętrznych SDK jakiegokolwiek rodzaju — jedyny kod w tej aplikacji jest nasz
 
-Odpowiada to etykiecie „Data Not Collected (dane nie są zbierane)”, którą GeoSweeper znajduje się na App Store.
+Odpowiada to etykiecie **Data Not Collected (dane nie są zbierane)**, którą GeoSweeper ma
+w App Store.
 
 ## Przechowywanie i usuwanie
 
-Usunięcie aplikacji powoduje natychmiastowe i całkowite usunięcie wszystkich plików przechowywanych na Twoim urządzeniu — ustawień, danych dotyczących poszczególnych krajów na obu mapach, historii trybu Classic i postępów w aplikacji Infinite Tower — ponieważ nigdy nie mieliśmy kopii serwerowej, którą moglibyśmy zatrzymać lub usunąć z naszej strony. Kopia zapasowa urządzenia iCloud wykonana przed usunięciem może nadal zawierać kopię; ta kopia zapasowa jest całkowicie pod Twoją kontrolą poprzez **Settings → Twoje imię i nazwisko → iCloud → Zarządzaj przechowywaniem konta** na Twoim urządzeniu. E-maile dotyczące pomocy technicznej są przechowywane i usuwane osobno, jak opisano powyżej.
+Usunięcie aplikacji usuwa każdy plik, który zapisała na Twoim urządzeniu — ustawienia,
+Twoje wyniki dla krajów na obu mapach, historię Classic, postępy w Reverse Minesweeper i
+obie wspinaczki w Infinite Tower — oraz anuluje wszystkie wciąż zaplanowane
+przypomnienia, natychmiast i całkowicie, ponieważ nigdy nie istniała kopia na serwerze,
+którą moglibyśmy przechowywać lub usuwać po naszej stronie. Kopia zapasowa urządzenia w
+iCloud wykonana przed usunięciem może nadal zawierać kopię; ta kopia zapasowa jest w
+pełni pod Twoją kontrolą poprzez
+**Settings → your name → iCloud → Manage Account Storage** na Twoim urządzeniu. E-maile
+do pomocy technicznej są przechowywane i usuwane osobno, jak opisano powyżej.
 
 ## Twoje prawa
 
-Ponieważ GeoSweeper nie przechowuje kopii Twoich danych w aplikacji, prawa dostępu, poprawiania, eksportowania i usuwania opisane w RODO, brytyjskim RODO i CCPA/CPRA to te, z których korzystasz już bezpośrednio na swoim własnym urządzeniu — nie ma tu żadnych zapisów, które moglibyśmy sporządzić lub usunąć w Twoim imieniu. Jedyne miejsce, w którym coś przechowujemy, to e-mail pomocy technicznej, który nam wysłałeś. Możesz poprosić o jego przejrzenie, poprawienie lub usunięcie w dowolnym momencie, pisząc na adres ivnsjdev@gmail.com. Nie sprzedajemy ani nie udostępniamy danych osobowych na potrzeby wielokontekstowej reklamy behawioralnej i nigdy tego nie robiliśmy. Jeśli uważasz, że źle obchodziliśmy się z Twoimi danymi, masz prawo złożyć skargę do lokalnego organu ochrony danych.
+Ponieważ GeoSweeper nie przechowuje żadnej kopii Twoich danych z aplikacji, prawa
+dostępu, sprostowania, eksportu i usunięcia opisane w RODO, brytyjskim RODO (UK GDPR) i
+CCPA/CPRA wykonujesz już bezpośrednio, na własnym urządzeniu — nie ma tu żadnego
+rekordu, który moglibyśmy udostępnić lub usunąć w Twoim imieniu. Jedynym miejscem, w
+którym coś przechowujemy, jest e-mail, który wysłałeś do pomocy technicznej, i w każdej
+chwili możesz poprosić o wgląd w niego, jego poprawienie lub usunięcie, pisząc na
+ivnsjdev@gmail.com. Nie sprzedajemy ani nie udostępniamy danych osobowych na potrzeby
+reklamy behawioralnej opartej na różnych kontekstach i nigdy tego nie robiliśmy. Jeśli
+uważasz, że niewłaściwie obeszliśmy się z Twoimi danymi, masz prawo złożyć skargę do
+lokalnego organu ochrony danych.
 
 ## Dzieci
 
-GeoSweeper ma klasyfikację wiekową odpowiednią dla ogółu odbiorców i nie jest skierowany specjalnie do dzieci. Nie zbieramy świadomie danych osobowych od nikogo, w tym od dzieci poniżej 13 roku życia, a w aplikacji nie ma niczego, co mogłoby to zrobić – czatu, udostępniania, funkcji społecznościowych, reklam i konta, za pośrednictwem którego osoba trzecia mogłaby skontaktować się z dzieckiem.
+GeoSweeper ma klasyfikację wiekową odpowiednią dla ogółu odbiorców i nie jest skierowany
+konkretnie do dzieci. Nie zbieramy świadomie danych osobowych od nikogo, w tym od dzieci
+poniżej 13. roku życia, a w aplikacji nie ma niczego, co by to umożliwiało — żadnego
+czatu, udostępniania, funkcji społecznościowych, reklam ani konta, przez które osoba
+trzecia mogłaby dotrzeć do dziecka.
 
 ## Zmiany w tej polityce
 
-Jeśli ta polityka ulegnie zmianie, data u góry zmieni się wraz z nią, a istotna zmiana w sposobie, w jaki GeoSweeper robi z danymi, zostanie również odnotowana w uwagach do wydania tej aktualizacji.
+Jeśli ta polityka się zmieni, data na górze zmieni się razem z nią, a istotna zmiana w
+tym, co GeoSweeper robi z danymi, zostanie również odnotowana w informacjach o wydaniu
+tej aktualizacji.
+
+Aktualizacja z 7 grudnia 2026 r. dodaje dwa opcjonalne przypomnienia i codzienne
+sprawdzanie aktualizacji oraz obejmuje Reverse Minesweeper, wieże Normal i Expert oraz
+pakiet Unlock Everything.
 
 ## Kontakt
 
